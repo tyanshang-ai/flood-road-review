@@ -1,0 +1,57 @@
+{
+  "training_orthos": [
+    "0827-B-02",
+    "1001-San-Carlos-Island",
+    "1002-Boca-Grande.5",
+    "1002-Boca-Grande.6",
+    "1002-Sanibel-Causeway-North",
+    "20210831-LA-DIV-01"
+  ],
+  "training_segments": 6369,
+  "features_four": [
+    "water",
+    "L20",
+    "a20",
+    "b20"
+  ],
+  "central_mean": {
+    "mean": [
+      -3.111596539192524,
+      56.14650996401073,
+      0.05228717224054023,
+      4.26282461924949
+    ],
+    "scale": [
+      3.2894020070795174,
+      15.429364248374446,
+      8.892770537956885,
+      10.781953978163466
+    ],
+    "coef": [
+      1.9145799481335026,
+      -1.4659432510370023,
+      0.7278740104695324,
+      1.9001942360271806
+    ],
+    "intercept": -5.178263897843251
+  },
+  "smoothing": {
+    "alpha": 0.35,
+    "decay": 0.6,
+    "max_k": 5,
+    "group_by": [
+      "ortho",
+      "road_line"
+    ]
+  },
+  "ranking": "descending smoothed decision score, then ascending seg_id; ceil(0.05*N) and ceil(0.10*N)",
+  "water_checkpoint_sha256": "9253fbb2d6a78e6599c0ca25017e219c6b927052843298518d10c7690ebdce40",
+  "feature_units": [
+    "natural log odds of floodwater proxy clipped to [0.000001,0.999999] before taking log odds",
+    "mean lightness L* in the 10 by 5 m road window",
+    "mean a* in the same window",
+    "mean b* in the same window"
+  ],
+  "base_model": "DeepLabV3 with ResNet-101 backbone trained using 477 FWISD tiles",
+  "source": "road_budget_joint_probe/round7_direct_covariance/frozen_six_for_harvey.json"
+}

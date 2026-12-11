@@ -1,0 +1,475 @@
+{
+  "protocol_doc": "README.md",
+  "n_bootstrap_draws": 5000,
+  "event_seeds": {
+    "Laura": 202612031,
+    "Ida": 202612032,
+    "Ian": 202612033,
+    "Harvey": 202612034
+  },
+  "software_versions": {
+    "python": "3.12.2",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit_learn": "1.4.2"
+  },
+  "table2_reproduction_20_rows": "Matched the 20 available five-percent method-event rows and the 17 available ten-percent rows. The remaining three ten-percent development Water + L* rows were calculated from full-pool scores.",
+  "synthetic_repeated_unit_test": {
+    "case1_repeated_unit_dedup": {
+      "hits_5": 2,
+      "units_5": 2,
+      "p_hits_5": 2,
+      "t_hits_5": 0,
+      "hits_10": 3,
+      "units_10": 2,
+      "p_hits_10": 3,
+      "t_hits_10": 0,
+      "ap_full": 1.0,
+      "ap_partial": 1.0,
+      "ap_total": 1.0
+    },
+    "case2_boundary_copy_split": {
+      "hits_5": 0,
+      "units_5": 0,
+      "p_hits_5": 0,
+      "t_hits_5": 0,
+      "hits_10": 1,
+      "units_10": 1,
+      "p_hits_10": 1,
+      "t_hits_10": 0,
+      "ap_full": 0.5,
+      "ap_partial": 0.5,
+      "ap_total": null
+    },
+    "status": "PASSED"
+  },
+  "ian_total_flood_zero_draw_check": {
+    "sanibel_units_total": 60,
+    "sanibel_total_flood_units": 2,
+    "sanibel_total_flood_segments_per_unit": [
+      4,
+      2
+    ],
+    "theoretical_zero_prob": 0.130799,
+    "observed_zero_draws": 678,
+    "observed_zero_rate": 0.1356
+  },
+  "events": {
+    "Laura": {
+      "seed": 202612031,
+      "n_eligible_orig": 1837,
+      "n_units_total": 115,
+      "n_units_flooded": 11,
+      "n_partial_orig": 29,
+      "n_total_flood_orig": 41,
+      "draw_N_summary": {
+        "min": 1464,
+        "median": 1835.0,
+        "max": 2242
+      },
+      "draws_zero_any_pos": 0,
+      "draws_zero_partial": 0,
+      "draws_zero_total_flood": 2,
+      "draws_zero_total_flood_rate": 0.0004,
+      "bruteforce_crosschecks": 25,
+      "bruteforce_max_ap_err": 3.3306690738754696e-16,
+      "orthos": [
+        {
+          "orthomosaic": "0827-A-01",
+          "n_segments": 1580,
+          "n_units_total": 92,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "0827-B-02",
+          "n_segments": 257,
+          "n_units_total": 23,
+          "n_units_pos": 11,
+          "n_units_partial": 8,
+          "n_units_total_flood": 7,
+          "n_partial": 29,
+          "n_total_flood": 41
+        }
+      ],
+      "elapsed_sec": 2.43
+    },
+    "Ida": {
+      "seed": 202612032,
+      "n_eligible_orig": 1974,
+      "n_units_total": 122,
+      "n_units_flooded": 46,
+      "n_partial_orig": 100,
+      "n_total_flood_orig": 406,
+      "draw_N_summary": {
+        "min": 1436,
+        "median": 1969.0,
+        "max": 2744
+      },
+      "draws_zero_any_pos": 0,
+      "draws_zero_partial": 0,
+      "draws_zero_total_flood": 0,
+      "draws_zero_total_flood_rate": 0.0,
+      "bruteforce_crosschecks": 25,
+      "bruteforce_max_ap_err": 3.3306690738754696e-16,
+      "orthos": [
+        {
+          "orthomosaic": "20210831-LA-DIV-01",
+          "n_segments": 1974,
+          "n_units_total": 122,
+          "n_units_pos": 46,
+          "n_units_partial": 31,
+          "n_units_total_flood": 32,
+          "n_partial": 100,
+          "n_total_flood": 406
+        }
+      ],
+      "elapsed_sec": 2.85
+    },
+    "Ian": {
+      "seed": 202612033,
+      "n_eligible_orig": 7413,
+      "n_units_total": 898,
+      "n_units_flooded": 24,
+      "n_partial_orig": 120,
+      "n_total_flood_orig": 6,
+      "draw_N_summary": {
+        "min": 6438,
+        "median": 7409.0,
+        "max": 8380
+      },
+      "draws_zero_any_pos": 0,
+      "draws_zero_partial": 0,
+      "draws_zero_total_flood": 678,
+      "draws_zero_total_flood_rate": 0.1356,
+      "bruteforce_crosschecks": 25,
+      "bruteforce_max_ap_err": 3.3306690738754696e-16,
+      "orthos": [
+        {
+          "orthomosaic": "1001-San-Carlos-Island",
+          "n_segments": 1597,
+          "n_units_total": 219,
+          "n_units_pos": 4,
+          "n_units_partial": 4,
+          "n_units_total_flood": 0,
+          "n_partial": 8,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Boca-Grande.4",
+          "n_segments": 1230,
+          "n_units_total": 135,
+          "n_units_pos": 2,
+          "n_units_partial": 2,
+          "n_units_total_flood": 0,
+          "n_partial": 12,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Boca-Grande.5",
+          "n_segments": 1609,
+          "n_units_total": 139,
+          "n_units_pos": 16,
+          "n_units_partial": 16,
+          "n_units_total_flood": 0,
+          "n_partial": 100,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Boca-Grande.6",
+          "n_segments": 529,
+          "n_units_total": 37,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Ft-Myers-Beach-LCSO",
+          "n_segments": 2045,
+          "n_units_total": 308,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Sanibel-Causeway-North",
+          "n_segments": 403,
+          "n_units_total": 60,
+          "n_units_pos": 2,
+          "n_units_partial": 0,
+          "n_units_total_flood": 2,
+          "n_partial": 0,
+          "n_total_flood": 6
+        }
+      ],
+      "elapsed_sec": 5.24
+    },
+    "Harvey": {
+      "seed": 202612034,
+      "n_eligible_orig": 2960,
+      "n_units_total": 333,
+      "n_units_flooded": 117,
+      "n_partial_orig": 318,
+      "n_total_flood_orig": 785,
+      "draw_N_summary": {
+        "min": 2349,
+        "median": 2955.0,
+        "max": 3629
+      },
+      "draws_zero_any_pos": 0,
+      "draws_zero_partial": 0,
+      "draws_zero_total_flood": 0,
+      "draws_zero_total_flood_rate": 0.0,
+      "bruteforce_crosschecks": 25,
+      "bruteforce_max_ap_err": 2.220446049250313e-16,
+      "orthos": [
+        {
+          "orthomosaic": "090302-Pecan-Grove-Levee",
+          "n_segments": 1435,
+          "n_units_total": 188,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "090401-DMS-Assessment-Westpark",
+          "n_segments": 115,
+          "n_units_total": 5,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "090402-DMS-Assessment-Sienna-Village",
+          "n_segments": 177,
+          "n_units_total": 18,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "090403-Lancaster-Canyon-Gate",
+          "n_segments": 1233,
+          "n_units_total": 122,
+          "n_units_pos": 117,
+          "n_units_partial": 58,
+          "n_units_total_flood": 89,
+          "n_partial": 318,
+          "n_total_flood": 785
+        }
+      ],
+      "elapsed_sec": 3.94
+    }
+  },
+  "input_files_sha256": [
+    {
+      "path": "road_budget_joint_probe/round7_direct_covariance/frozen_six_for_harvey.json",
+      "sha256": "f1c7b7c12a42f59d1f3cb4d08b6428f802b4091b7924b8e8dcf992f66db10286"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_spatial_coloc_5x5/ortho_data/0827-A-01/b3_and_meta_nolabel.csv",
+      "sha256": "c384952b25356078251b6cce65224254bba06e75721b6ca96b6609e1733e7a44"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/0827-A-01/color_features_nolabel.csv",
+      "sha256": "41f90dfc09ddf5d52cddbaef5a6969c3d6bb072b82c2ddc18cb800e467ec76c0"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/0827-A-01/color_labels_private.csv",
+      "sha256": "6911eba0aafba1e1acd9927909c694c083264773df45bd5e4255a002c6f6f188"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_spatial_coloc_5x5/ortho_data/0827-B-02/b3_and_meta_nolabel.csv",
+      "sha256": "f5b5059aee6671397d3f3211958c67e5a9b57fc5891450be3b5dda1575b9a9c2"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/0827-B-02/color_features_nolabel.csv",
+      "sha256": "e7cc4ce8a791d097713e8b5a0e8ff17709f69d310531ef4b254efa0ee034a69b"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/0827-B-02/color_labels_private.csv",
+      "sha256": "c8cc361e37711f53f0c187b99b020d011ed791c09c77b44d244f2d1c6aca7277"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_spatial_coloc_5x5/ortho_data/1001-San-Carlos-Island/b3_and_meta_nolabel.csv",
+      "sha256": "65ca104d1dc43d429b36f1a512f20469fd09ecdeac6a8ed7ce567caa29a64075"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1001-San-Carlos-Island/color_features_nolabel.csv",
+      "sha256": "a9e5520dc1d431fabf9f7481f17b130eeff4b67cc2906aec061d2ecea162264c"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1001-San-Carlos-Island/color_labels_private.csv",
+      "sha256": "ddb1f03088934d216444ce8b63dd9653648ea14f58dcd03de1f330fbb6c69901"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_spatial_coloc_5x5/ortho_data/1002-Boca-Grande.4/b3_and_meta_nolabel.csv",
+      "sha256": "7b0dbff50fc9c468a51e0bf63d9495fb944b84ec73a15b12b3bd9edbdf0a76a4"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Boca-Grande.4/color_features_nolabel.csv",
+      "sha256": "fe6e74b268278924e036ffbdc7f984b2c1d096e6cdcc5ffd3bdf9edc95d8a609"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Boca-Grande.4/color_labels_private.csv",
+      "sha256": "a4d4c0f773d9bc7b310824088000acdf56146c15b075ac81632e86f7a8ac63ea"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_spatial_coloc_5x5/ortho_data/1002-Boca-Grande.5/b3_and_meta_nolabel.csv",
+      "sha256": "7dc71f2ad06a66c7f50786f8a95f233e6d388a0dc03090d76e5a3bd18a5e5695"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Boca-Grande.5/color_features_nolabel.csv",
+      "sha256": "e69a93c8c326cf7bc5cf47816e7012543c3eb97feda3c702a035d570a2832ada"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Boca-Grande.5/color_labels_private.csv",
+      "sha256": "667539cb3260126331d3e3be85d95f927b6c1fb3344653b1ec6d6a03192791ac"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_spatial_coloc_5x5/ortho_data/1002-Boca-Grande.6/b3_and_meta_nolabel.csv",
+      "sha256": "470d1543f248e1730338c3c923364c59c73aa43148b5812dd87a2331cd8bf7b5"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Boca-Grande.6/color_features_nolabel.csv",
+      "sha256": "7357f75dbbd03fe3364a077695925d27324828a11cb8ebc3d6fe7f22a8dda2f3"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Boca-Grande.6/color_labels_private.csv",
+      "sha256": "3a863346fcd5574a7fb6d76832881ef1fc41d87c1dbeaef70ef819f63e09baa4"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_spatial_coloc_5x5/ortho_data/1002-Ft-Myers-Beach-LCSO/b3_and_meta_nolabel.csv",
+      "sha256": "edf091ba973093c084744c37c4586b442aafa0458f6534264813fb7552fffb7d"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Ft-Myers-Beach-LCSO/color_features_nolabel.csv",
+      "sha256": "3ba8dbf980e4a011225201308e1c33b4be85b66398356c8d1f276ca5f0236b38"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Ft-Myers-Beach-LCSO/color_labels_private.csv",
+      "sha256": "9c94c7b0d50e2c9e90f32be3d3adbf4f68958bf15534a499b2b2e57441e7ee94"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_spatial_coloc_5x5/ortho_data/1002-Sanibel-Causeway-North/b3_and_meta_nolabel.csv",
+      "sha256": "f8d7662c9457a31de75da76171b5236a44a6548cecbf458484557c9e8a2c40c7"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Sanibel-Causeway-North/color_features_nolabel.csv",
+      "sha256": "a0599d348879c11eb0dd100f982491934d2b6d9cfc5072e22f7a93a9b9a02fd3"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Sanibel-Causeway-North/color_labels_private.csv",
+      "sha256": "c70d0ffc6f1fcf55cd9e07af86ebe46e52b40dcaa5d4ca828bec6a764d6e25ee"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_spatial_coloc_5x5/ortho_data/20210831-LA-DIV-01/b3_and_meta_nolabel.csv",
+      "sha256": "415aa73e99f9d7a27b0732e5fe2014e86196f6d6171d2f7ba7453cfa35936c12"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/20210831-LA-DIV-01/color_features_nolabel.csv",
+      "sha256": "cabf772c8386a9a9c02264b0f4e853a8a544b7838e892995222fcd9ab57c033e"
+    },
+    {
+      "path": "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/20210831-LA-DIV-01/color_labels_private.csv",
+      "sha256": "8dea028c03641cd4fdf402e94778337d971033d7f180a876b4c175c6f21a586e"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_direct_covariance/Hurricane_Laura_scores.npz",
+      "sha256": "08b02404d1cbd5cecad560e2923adcbe73572804f89778b4fcc79c0e3ae36bab"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_direct_covariance/Hurricane_Ida_scores.npz",
+      "sha256": "6b02c4a93a302e5653b319164bc55b4d24e3a1de5c3b59ae334b2d4e954843f7"
+    },
+    {
+      "path": "road_budget_joint_probe/round7_direct_covariance/Hurricane_Ian_scores.npz",
+      "sha256": "0731e2055f0915090b39c575d0ef71dfcfaec41135e8348629ea7b3895f1cc96"
+    },
+    {
+      "path": "road_budget_joint_probe/round8_harvey_frozen_verify/stage1_locked_scores_nolabel.csv",
+      "sha256": "b125c08195eaa174afb6f5aa959d3d9af38cb467b12666938aa5e626fcdcbce5"
+    },
+    {
+      "path": "road_budget_joint_probe/round8_harvey_frozen_verify/stage1_locked_manifest.json",
+      "sha256": "0fcaa9f2358485824bad17d8d4af39e608303e47b7f23d9ad03ff161a59904ab"
+    },
+    {
+      "path": "road_budget_joint_probe/round8_harvey_frozen_verify/ortho_data/090302-Pecan-Grove-Levee/harvey_labels_private.csv",
+      "sha256": "6f4f63c6d6dcb6aa5d7b8ef27d7022d70e6775c740e235233a21fe893139fc85"
+    },
+    {
+      "path": "road_budget_joint_probe/round8_harvey_frozen_verify/ortho_data/090401-DMS-Assessment-Westpark/harvey_labels_private.csv",
+      "sha256": "25ab597685381e6740c3d2eaf23b7c093dd6e270a07c9c5c74b91b21e2acc106"
+    },
+    {
+      "path": "road_budget_joint_probe/round8_harvey_frozen_verify/ortho_data/090402-DMS-Assessment-Sienna-Village/harvey_labels_private.csv",
+      "sha256": "52538ede2de20e3068d215504831b35f7ba4069b2d0a46c3ade6b21fe51b51fb"
+    },
+    {
+      "path": "road_budget_joint_probe/round8_harvey_frozen_verify/ortho_data/090403-Lancaster-Canyon-Gate/harvey_labels_private.csv",
+      "sha256": "5e61ccccc83ae7a28ff04074fdf1b667dc98fb7d924708da5b1c355bb1276df0"
+    }
+  ],
+  "total_elapsed_sec": 16.18,
+  "archive_source_sha256": "8529e661987e777c593006c352bfc0bb1dba9d9535c1270630ee5af168bb3d23",
+  "source_check": {
+    "project_input_hashes_verified": 37,
+    "additional_geometry_input_hashes": [
+      {
+        "project_relative_path": "road_budget_joint_probe/round2_swap3/raw_road_lines/1001-San-Carlos-Island.geo.tif.json",
+        "sha256": "2a65617626ed748cb9ef15d522efb271ee13de0c01117bccc3c9971a6e88b37d"
+      },
+      {
+        "project_relative_path": "road_budget_joint_probe/round2_swap3/raw_road_lines/1002-Boca-Grande.4.geo.tif.json",
+        "sha256": "3ac74e68c653de120fb655ecaeabbd4fe6980b72bb7bc21eb98ce160bd32608d"
+      },
+      {
+        "project_relative_path": "road_budget_joint_probe/round2_swap3/raw_road_lines/1002-Boca-Grande.5.geo.tif.json",
+        "sha256": "bd438664e6e5524e2f7da8f79201f0ec73c13b7a216d92fabccd8811dc1b30d4"
+      },
+      {
+        "project_relative_path": "road_budget_joint_probe/round2_swap3/raw_road_lines/1002-Boca-Grande.6.geo.tif.json",
+        "sha256": "3171878f87c4ba3571ec5279f874251f86866b954528b95cf2ec19dcfb566b52"
+      },
+      {
+        "project_relative_path": "road_budget_joint_probe/round2_swap3/raw_road_lines/1002-Ft-Myers-Beach-LCSO.geo.tif.json",
+        "sha256": "253532ff89b4cf0bfccf1193fb997b93cee6471ed3a7066a77d6fd9c6dd9e402"
+      },
+      {
+        "project_relative_path": "road_budget_joint_probe/round2_swap3/raw_road_lines/1002-Sanibel-Causeway-North.geo.tif.json",
+        "sha256": "599f618b37056e994b1720ab24a1e3523f6eb11d61f0bfa608cfece5ccbcc027"
+      },
+      {
+        "project_relative_path": "road_budget_joint_probe/round2_swap3/raw_road_lines/20210831-LA-DIV-01.geo.tif.json",
+        "sha256": "5b0b592a3eba6e607f99c907451542d95e0e01de1b953ceff9e783c67702711f"
+      },
+      {
+        "project_relative_path": "road_budget_joint_probe/round3_laura_verify/raw_road_lines/0827-A-01.geo.tif.json",
+        "sha256": "86b5365504f0b56acbc5c6e645df45c50761a7fec5aa9847af4ec91d0cd2b2e8"
+      },
+      {
+        "project_relative_path": "road_budget_joint_probe/round3_laura_verify/raw_road_lines/0827-B-02.geo.tif.json",
+        "sha256": "3cd8f8ead56a7d864e2f54657cc83c4f50f25dcea5ed50f9c96ca1dfe656ddd8"
+      }
+    ],
+    "archived_method_rows_matched_by_budget_percent": {
+      "5": 20,
+      "10": 17
+    },
+    "five_method_score_file_sha256": "8c005a1bb11a76a7cfd3ea3b418101d16bd3028941be9fe67b6567430ac578e5"
+  }
+}

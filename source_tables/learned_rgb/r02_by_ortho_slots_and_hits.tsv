@@ -1,0 +1,505 @@
+pool	budget_percent	method	ortho	n_eligible	pos_denom	slots	hits	u2_hit
+Laura	5	Water	0827-A-01	1580	0	8	0	0
+Laura	5	Water	0827-B-02	257	70	84	64	11
+Laura	10	Water	0827-A-01	1580	0	96	0	0
+Laura	10	Water	0827-B-02	257	70	88	65	11
+Laura	5	B3 raw	0827-A-01	1580	0	9	0	0
+Laura	5	B3 raw	0827-B-02	257	70	83	65	11
+Laura	10	B3 raw	0827-A-01	1580	0	95	0	0
+Laura	10	B3 raw	0827-B-02	257	70	89	65	11
+Laura	5	B3 smoothed	0827-A-01	1580	0	8	0	0
+Laura	5	B3 smoothed	0827-B-02	257	70	84	64	11
+Laura	10	B3 smoothed	0827-A-01	1580	0	95	0	0
+Laura	10	B3 smoothed	0827-B-02	257	70	89	65	11
+Laura	5	Water + Lab	0827-A-01	1580	0	11	0	0
+Laura	5	Water + Lab	0827-B-02	257	70	81	64	11
+Laura	10	Water + Lab	0827-A-01	1580	0	95	0	0
+Laura	10	Water + Lab	0827-B-02	257	70	89	66	11
+Laura	5	Water + L*	0827-A-01	1580	0	10	0	0
+Laura	5	Water + L*	0827-B-02	257	70	82	64	11
+Laura	10	Water + L*	0827-A-01	1580	0	92	0	0
+Laura	10	Water + L*	0827-B-02	257	70	92	67	11
+Laura	5	RGB	0827-A-01	1580	0	6	0	0
+Laura	5	RGB	0827-B-02	257	70	86	69	11
+Laura	10	RGB	0827-A-01	1580	0	64	0	0
+Laura	10	RGB	0827-B-02	257	70	120	70	11
+Laura	5	Water + RGB	0827-A-01	1580	0	6	0	0
+Laura	5	Water + RGB	0827-B-02	257	70	86	67	11
+Laura	10	Water + RGB	0827-A-01	1580	0	88	0	0
+Laura	10	Water + RGB	0827-B-02	257	70	96	70	11
+Ida	5	Water	20210831-LA-DIV-01	1974	506	99	85	17
+Ida	10	Water	20210831-LA-DIV-01	1974	506	198	171	24
+Ida	5	B3 raw	20210831-LA-DIV-01	1974	506	99	99	20
+Ida	10	B3 raw	20210831-LA-DIV-01	1974	506	198	197	25
+Ida	5	B3 smoothed	20210831-LA-DIV-01	1974	506	99	99	18
+Ida	10	B3 smoothed	20210831-LA-DIV-01	1974	506	198	197	21
+Ida	5	Water + Lab	20210831-LA-DIV-01	1974	506	99	98	18
+Ida	10	Water + Lab	20210831-LA-DIV-01	1974	506	198	195	24
+Ida	5	Water + L*	20210831-LA-DIV-01	1974	506	99	99	18
+Ida	10	Water + L*	20210831-LA-DIV-01	1974	506	198	195	24
+Ida	5	RGB	20210831-LA-DIV-01	1974	506	99	98	15
+Ida	10	RGB	20210831-LA-DIV-01	1974	506	198	197	25
+Ida	5	Water + RGB	20210831-LA-DIV-01	1974	506	99	99	18
+Ida	10	Water + RGB	20210831-LA-DIV-01	1974	506	198	197	24
+Ian	5	Water	1001-San-Carlos-Island	1597	8	68	4	3
+Ian	5	Water	1002-Boca-Grande.4	1230	12	17	11	2
+Ian	5	Water	1002-Boca-Grande.5	1609	100	226	100	16
+Ian	5	Water	1002-Boca-Grande.6	529	0	5	0	0
+Ian	5	Water	1002-Ft-Myers-Beach-LCSO	2045	0	9	0	0
+Ian	5	Water	1002-Sanibel-Causeway-North	403	6	46	3	1
+Ian	10	Water	1001-San-Carlos-Island	1597	8	172	7	4
+Ian	10	Water	1002-Boca-Grande.4	1230	12	85	12	2
+Ian	10	Water	1002-Boca-Grande.5	1609	100	330	100	16
+Ian	10	Water	1002-Boca-Grande.6	529	0	36	0	0
+Ian	10	Water	1002-Ft-Myers-Beach-LCSO	2045	0	20	0	0
+Ian	10	Water	1002-Sanibel-Causeway-North	403	6	99	3	1
+Ian	5	B3 raw	1001-San-Carlos-Island	1597	8	73	4	3
+Ian	5	B3 raw	1002-Boca-Grande.4	1230	12	22	12	2
+Ian	5	B3 raw	1002-Boca-Grande.5	1609	100	217	100	16
+Ian	5	B3 raw	1002-Boca-Grande.6	529	0	4	0	0
+Ian	5	B3 raw	1002-Ft-Myers-Beach-LCSO	2045	0	10	0	0
+Ian	5	B3 raw	1002-Sanibel-Causeway-North	403	6	45	3	1
+Ian	10	B3 raw	1001-San-Carlos-Island	1597	8	172	7	4
+Ian	10	B3 raw	1002-Boca-Grande.4	1230	12	84	12	2
+Ian	10	B3 raw	1002-Boca-Grande.5	1609	100	326	100	16
+Ian	10	B3 raw	1002-Boca-Grande.6	529	0	38	0	0
+Ian	10	B3 raw	1002-Ft-Myers-Beach-LCSO	2045	0	17	0	0
+Ian	10	B3 raw	1002-Sanibel-Causeway-North	403	6	105	4	2
+Ian	5	B3 smoothed	1001-San-Carlos-Island	1597	8	69	3	2
+Ian	5	B3 smoothed	1002-Boca-Grande.4	1230	12	21	12	2
+Ian	5	B3 smoothed	1002-Boca-Grande.5	1609	100	217	100	16
+Ian	5	B3 smoothed	1002-Boca-Grande.6	529	0	4	0	0
+Ian	5	B3 smoothed	1002-Ft-Myers-Beach-LCSO	2045	0	12	0	0
+Ian	5	B3 smoothed	1002-Sanibel-Causeway-North	403	6	48	3	1
+Ian	10	B3 smoothed	1001-San-Carlos-Island	1597	8	158	7	4
+Ian	10	B3 smoothed	1002-Boca-Grande.4	1230	12	81	12	2
+Ian	10	B3 smoothed	1002-Boca-Grande.5	1609	100	340	100	16
+Ian	10	B3 smoothed	1002-Boca-Grande.6	529	0	39	0	0
+Ian	10	B3 smoothed	1002-Ft-Myers-Beach-LCSO	2045	0	19	0	0
+Ian	10	B3 smoothed	1002-Sanibel-Causeway-North	403	6	105	5	2
+Ian	5	Water + Lab	1001-San-Carlos-Island	1597	8	56	4	3
+Ian	5	Water + Lab	1002-Boca-Grande.4	1230	12	18	12	2
+Ian	5	Water + Lab	1002-Boca-Grande.5	1609	100	213	99	16
+Ian	5	Water + Lab	1002-Boca-Grande.6	529	0	11	0	0
+Ian	5	Water + Lab	1002-Ft-Myers-Beach-LCSO	2045	0	20	0	0
+Ian	5	Water + Lab	1002-Sanibel-Causeway-North	403	6	53	6	2
+Ian	10	Water + Lab	1001-San-Carlos-Island	1597	8	159	4	3
+Ian	10	Water + Lab	1002-Boca-Grande.4	1230	12	42	12	2
+Ian	10	Water + Lab	1002-Boca-Grande.5	1609	100	341	100	16
+Ian	10	Water + Lab	1002-Boca-Grande.6	529	0	66	0	0
+Ian	10	Water + Lab	1002-Ft-Myers-Beach-LCSO	2045	0	32	0	0
+Ian	10	Water + Lab	1002-Sanibel-Causeway-North	403	6	102	6	2
+Ian	5	Water + L*	1001-San-Carlos-Island	1597	8	55	2	1
+Ian	5	Water + L*	1002-Boca-Grande.4	1230	12	12	10	2
+Ian	5	Water + L*	1002-Boca-Grande.5	1609	100	236	96	13
+Ian	5	Water + L*	1002-Boca-Grande.6	529	0	0	0	0
+Ian	5	Water + L*	1002-Ft-Myers-Beach-LCSO	2045	0	26	0	0
+Ian	5	Water + L*	1002-Sanibel-Causeway-North	403	6	42	6	2
+Ian	10	Water + L*	1001-San-Carlos-Island	1597	8	180	4	3
+Ian	10	Water + L*	1002-Boca-Grande.4	1230	12	32	12	2
+Ian	10	Water + L*	1002-Boca-Grande.5	1609	100	392	100	16
+Ian	10	Water + L*	1002-Boca-Grande.6	529	0	2	0	0
+Ian	10	Water + L*	1002-Ft-Myers-Beach-LCSO	2045	0	38	0	0
+Ian	10	Water + L*	1002-Sanibel-Causeway-North	403	6	98	6	2
+Ian	5	RGB	1001-San-Carlos-Island	1597	8	48	3	2
+Ian	5	RGB	1002-Boca-Grande.4	1230	12	10	2	1
+Ian	5	RGB	1002-Boca-Grande.5	1609	100	197	90	16
+Ian	5	RGB	1002-Boca-Grande.6	529	0	55	0	0
+Ian	5	RGB	1002-Ft-Myers-Beach-LCSO	2045	0	32	0	0
+Ian	5	RGB	1002-Sanibel-Causeway-North	403	6	29	6	2
+Ian	10	RGB	1001-San-Carlos-Island	1597	8	125	4	3
+Ian	10	RGB	1002-Boca-Grande.4	1230	12	53	7	1
+Ian	10	RGB	1002-Boca-Grande.5	1609	100	327	94	16
+Ian	10	RGB	1002-Boca-Grande.6	529	0	93	0	0
+Ian	10	RGB	1002-Ft-Myers-Beach-LCSO	2045	0	72	0	0
+Ian	10	RGB	1002-Sanibel-Causeway-North	403	6	72	6	2
+Ian	5	Water + RGB	1001-San-Carlos-Island	1597	8	44	4	3
+Ian	5	Water + RGB	1002-Boca-Grande.4	1230	12	14	11	2
+Ian	5	Water + RGB	1002-Boca-Grande.5	1609	100	224	100	16
+Ian	5	Water + RGB	1002-Boca-Grande.6	529	0	17	0	0
+Ian	5	Water + RGB	1002-Ft-Myers-Beach-LCSO	2045	0	16	0	0
+Ian	5	Water + RGB	1002-Sanibel-Causeway-North	403	6	56	4	2
+Ian	10	Water + RGB	1001-San-Carlos-Island	1597	8	135	7	4
+Ian	10	Water + RGB	1002-Boca-Grande.4	1230	12	43	12	2
+Ian	10	Water + RGB	1002-Boca-Grande.5	1609	100	372	100	16
+Ian	10	Water + RGB	1002-Boca-Grande.6	529	0	58	0	0
+Ian	10	Water + RGB	1002-Ft-Myers-Beach-LCSO	2045	0	35	0	0
+Ian	10	Water + RGB	1002-Sanibel-Causeway-North	403	6	99	6	2
+Harvey	5	Water	090302-Pecan-Grove-Levee	1435	0	0	0	0
+Harvey	5	Water	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	5	Water	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	5	Water	090403-Lancaster-Canyon-Gate	1233	1103	148	145	54
+Harvey	10	Water	090302-Pecan-Grove-Levee	1435	0	0	0	0
+Harvey	10	Water	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	10	Water	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	10	Water	090403-Lancaster-Canyon-Gate	1233	1103	296	287	84
+Harvey	5	B3 raw	090302-Pecan-Grove-Levee	1435	0	2	0	0
+Harvey	5	B3 raw	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	5	B3 raw	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	5	B3 raw	090403-Lancaster-Canyon-Gate	1233	1103	146	141	53
+Harvey	10	B3 raw	090302-Pecan-Grove-Levee	1435	0	8	0	0
+Harvey	10	B3 raw	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	10	B3 raw	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	10	B3 raw	090403-Lancaster-Canyon-Gate	1233	1103	288	275	73
+Harvey	5	B3 smoothed	090302-Pecan-Grove-Levee	1435	0	1	0	0
+Harvey	5	B3 smoothed	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	5	B3 smoothed	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	5	B3 smoothed	090403-Lancaster-Canyon-Gate	1233	1103	147	142	43
+Harvey	10	B3 smoothed	090302-Pecan-Grove-Levee	1435	0	8	0	0
+Harvey	10	B3 smoothed	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	10	B3 smoothed	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	10	B3 smoothed	090403-Lancaster-Canyon-Gate	1233	1103	288	273	65
+Harvey	5	Water + Lab	090302-Pecan-Grove-Levee	1435	0	0	0	0
+Harvey	5	Water + Lab	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	5	Water + Lab	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	5	Water + Lab	090403-Lancaster-Canyon-Gate	1233	1103	148	140	39
+Harvey	10	Water + Lab	090302-Pecan-Grove-Levee	1435	0	0	0	0
+Harvey	10	Water + Lab	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	10	Water + Lab	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	10	Water + Lab	090403-Lancaster-Canyon-Gate	1233	1103	296	280	63
+Harvey	5	Water + L*	090302-Pecan-Grove-Levee	1435	0	0	0	0
+Harvey	5	Water + L*	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	5	Water + L*	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	5	Water + L*	090403-Lancaster-Canyon-Gate	1233	1103	148	148	50
+Harvey	10	Water + L*	090302-Pecan-Grove-Levee	1435	0	0	0	0
+Harvey	10	Water + L*	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	10	Water + L*	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	10	Water + L*	090403-Lancaster-Canyon-Gate	1233	1103	296	295	73
+Harvey	5	RGB	090302-Pecan-Grove-Levee	1435	0	17	0	0
+Harvey	5	RGB	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	5	RGB	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	5	RGB	090403-Lancaster-Canyon-Gate	1233	1103	131	130	34
+Harvey	10	RGB	090302-Pecan-Grove-Levee	1435	0	17	0	0
+Harvey	10	RGB	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	10	RGB	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	10	RGB	090403-Lancaster-Canyon-Gate	1233	1103	279	273	68
+Harvey	5	Water + RGB	090302-Pecan-Grove-Levee	1435	0	0	0	0
+Harvey	5	Water + RGB	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	5	Water + RGB	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	5	Water + RGB	090403-Lancaster-Canyon-Gate	1233	1103	148	146	41
+Harvey	10	Water + RGB	090302-Pecan-Grove-Levee	1435	0	0	0	0
+Harvey	10	Water + RGB	090401-DMS-Assessment-Westpark	115	0	0	0	0
+Harvey	10	Water + RGB	090402-DMS-Assessment-Sienna-Village	177	0	0	0	0
+Harvey	10	Water + RGB	090403-Lancaster-Canyon-Gate	1233	1103	296	290	72
+Official-12	5	Water	05-08-2020-MussettBayouFire-01	412	0	4	0	0
+Official-12	5	Water	05-08-2020-MussettBayouFire-NorthOf98	341	0	30	0	0
+Official-12	5	Water	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	67	0	0
+Official-12	5	Water	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	5	Water	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	1	0	0
+Official-12	5	Water	10132018-MexicoBeach	1536	8	19	5	2
+Official-12	5	Water	10142018-MexicoBeach	2525	0	46	0	0
+Official-12	5	Water	20211213-Candle-Factory-AO	1833	0	70	0	0
+Official-12	5	Water	20211214-Mayfield	5307	0	66	0	0
+Official-12	5	Water	20211215-Russelville-Middle	587	0	0	0	0
+Official-12	5	Water	20230830-SteinhatcheeRiver	2315	187	432	166	17
+Official-12	5	Water	20230831-Jena-SteinhatcheeRiverSouth	699	4	62	1	1
+Official-12	10	Water	05-08-2020-MussettBayouFire-01	412	0	43	0	0
+Official-12	10	Water	05-08-2020-MussettBayouFire-NorthOf98	341	0	53	0	0
+Official-12	10	Water	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	98	0	0
+Official-12	10	Water	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	10	Water	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	4	0	0
+Official-12	10	Water	10132018-MexicoBeach	1536	8	50	8	3
+Official-12	10	Water	10142018-MexicoBeach	2525	0	152	0	0
+Official-12	10	Water	20211213-Candle-Factory-AO	1833	0	127	0	0
+Official-12	10	Water	20211214-Mayfield	5307	0	216	0	0
+Official-12	10	Water	20211215-Russelville-Middle	587	0	2	0	0
+Official-12	10	Water	20230830-SteinhatcheeRiver	2315	187	695	178	19
+Official-12	10	Water	20230831-Jena-SteinhatcheeRiverSouth	699	4	154	4	1
+Official-12	5	B3 raw	05-08-2020-MussettBayouFire-01	412	0	1	0	0
+Official-12	5	B3 raw	05-08-2020-MussettBayouFire-NorthOf98	341	0	23	0	0
+Official-12	5	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	45	0	0
+Official-12	5	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	5	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	0	0	0
+Official-12	5	B3 raw	10132018-MexicoBeach	1536	8	23	5	2
+Official-12	5	B3 raw	10142018-MexicoBeach	2525	0	60	0	0
+Official-12	5	B3 raw	20211213-Candle-Factory-AO	1833	0	82	0	0
+Official-12	5	B3 raw	20211214-Mayfield	5307	0	101	0	0
+Official-12	5	B3 raw	20211215-Russelville-Middle	587	0	0	0	0
+Official-12	5	B3 raw	20230830-SteinhatcheeRiver	2315	187	413	163	17
+Official-12	5	B3 raw	20230831-Jena-SteinhatcheeRiverSouth	699	4	49	2	1
+Official-12	10	B3 raw	05-08-2020-MussettBayouFire-01	412	0	23	0	0
+Official-12	10	B3 raw	05-08-2020-MussettBayouFire-NorthOf98	341	0	46	0	0
+Official-12	10	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	76	0	0
+Official-12	10	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	3	0	0
+Official-12	10	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	1	0	0
+Official-12	10	B3 raw	10132018-MexicoBeach	1536	8	65	8	3
+Official-12	10	B3 raw	10142018-MexicoBeach	2525	0	165	0	0
+Official-12	10	B3 raw	20211213-Candle-Factory-AO	1833	0	129	0	0
+Official-12	10	B3 raw	20211214-Mayfield	5307	0	278	0	0
+Official-12	10	B3 raw	20211215-Russelville-Middle	587	0	1	0	0
+Official-12	10	B3 raw	20230830-SteinhatcheeRiver	2315	187	674	178	19
+Official-12	10	B3 raw	20230831-Jena-SteinhatcheeRiverSouth	699	4	133	4	1
+Official-12	5	B3 smoothed	05-08-2020-MussettBayouFire-01	412	0	0	0	0
+Official-12	5	B3 smoothed	05-08-2020-MussettBayouFire-NorthOf98	341	0	27	0	0
+Official-12	5	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	54	0	0
+Official-12	5	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	5	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	0	0	0
+Official-12	5	B3 smoothed	10132018-MexicoBeach	1536	8	18	5	2
+Official-12	5	B3 smoothed	10142018-MexicoBeach	2525	0	57	0	0
+Official-12	5	B3 smoothed	20211213-Candle-Factory-AO	1833	0	83	0	0
+Official-12	5	B3 smoothed	20211214-Mayfield	5307	0	87	0	0
+Official-12	5	B3 smoothed	20211215-Russelville-Middle	587	0	0	0	0
+Official-12	5	B3 smoothed	20230830-SteinhatcheeRiver	2315	187	422	170	18
+Official-12	5	B3 smoothed	20230831-Jena-SteinhatcheeRiverSouth	699	4	49	4	1
+Official-12	10	B3 smoothed	05-08-2020-MussettBayouFire-01	412	0	25	0	0
+Official-12	10	B3 smoothed	05-08-2020-MussettBayouFire-NorthOf98	341	0	48	0	0
+Official-12	10	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	83	0	0
+Official-12	10	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	1	0	0
+Official-12	10	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	1	0	0
+Official-12	10	B3 smoothed	10132018-MexicoBeach	1536	8	60	8	3
+Official-12	10	B3 smoothed	10142018-MexicoBeach	2525	0	168	0	0
+Official-12	10	B3 smoothed	20211213-Candle-Factory-AO	1833	0	135	0	0
+Official-12	10	B3 smoothed	20211214-Mayfield	5307	0	264	0	0
+Official-12	10	B3 smoothed	20211215-Russelville-Middle	587	0	1	0	0
+Official-12	10	B3 smoothed	20230830-SteinhatcheeRiver	2315	187	675	180	19
+Official-12	10	B3 smoothed	20230831-Jena-SteinhatcheeRiverSouth	699	4	133	4	1
+Official-12	5	Water + Lab	05-08-2020-MussettBayouFire-01	412	0	7	0	0
+Official-12	5	Water + Lab	05-08-2020-MussettBayouFire-NorthOf98	341	0	37	0	0
+Official-12	5	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	55	0	0
+Official-12	5	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	5	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	0	0	0
+Official-12	5	Water + Lab	10132018-MexicoBeach	1536	8	32	8	3
+Official-12	5	Water + Lab	10142018-MexicoBeach	2525	0	59	0	0
+Official-12	5	Water + Lab	20211213-Candle-Factory-AO	1833	0	91	0	0
+Official-12	5	Water + Lab	20211214-Mayfield	5307	0	117	0	0
+Official-12	5	Water + Lab	20211215-Russelville-Middle	587	0	0	0	0
+Official-12	5	Water + Lab	20230830-SteinhatcheeRiver	2315	187	349	170	18
+Official-12	5	Water + Lab	20230831-Jena-SteinhatcheeRiverSouth	699	4	50	4	1
+Official-12	10	Water + Lab	05-08-2020-MussettBayouFire-01	412	0	49	0	0
+Official-12	10	Water + Lab	05-08-2020-MussettBayouFire-NorthOf98	341	0	53	0	0
+Official-12	10	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	82	0	0
+Official-12	10	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	1	0	0
+Official-12	10	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	1	0	0
+Official-12	10	Water + Lab	10132018-MexicoBeach	1536	8	44	8	3
+Official-12	10	Water + Lab	10142018-MexicoBeach	2525	0	120	0	0
+Official-12	10	Water + Lab	20211213-Candle-Factory-AO	1833	0	165	0	0
+Official-12	10	Water + Lab	20211214-Mayfield	5307	0	382	0	0
+Official-12	10	Water + Lab	20211215-Russelville-Middle	587	0	0	0	0
+Official-12	10	Water + Lab	20230830-SteinhatcheeRiver	2315	187	585	184	19
+Official-12	10	Water + Lab	20230831-Jena-SteinhatcheeRiverSouth	699	4	112	4	1
+Official-12	5	Water + L*	05-08-2020-MussettBayouFire-01	412	0	10	0	0
+Official-12	5	Water + L*	05-08-2020-MussettBayouFire-NorthOf98	341	0	19	0	0
+Official-12	5	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	73	0	0
+Official-12	5	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	5	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	0	0	0
+Official-12	5	Water + L*	10132018-MexicoBeach	1536	8	17	5	2
+Official-12	5	Water + L*	10142018-MexicoBeach	2525	0	36	0	0
+Official-12	5	Water + L*	20211213-Candle-Factory-AO	1833	0	69	0	0
+Official-12	5	Water + L*	20211214-Mayfield	5307	0	97	0	0
+Official-12	5	Water + L*	20211215-Russelville-Middle	587	0	0	0	0
+Official-12	5	Water + L*	20230830-SteinhatcheeRiver	2315	187	430	174	19
+Official-12	5	Water + L*	20230831-Jena-SteinhatcheeRiverSouth	699	4	46	4	1
+Official-12	10	Water + L*	05-08-2020-MussettBayouFire-01	412	0	40	0	0
+Official-12	10	Water + L*	05-08-2020-MussettBayouFire-NorthOf98	341	0	47	0	0
+Official-12	10	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	105	0	0
+Official-12	10	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	10	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	0	0	0
+Official-12	10	Water + L*	10132018-MexicoBeach	1536	8	42	8	3
+Official-12	10	Water + L*	10142018-MexicoBeach	2525	0	109	0	0
+Official-12	10	Water + L*	20211213-Candle-Factory-AO	1833	0	138	0	0
+Official-12	10	Water + L*	20211214-Mayfield	5307	0	300	0	0
+Official-12	10	Water + L*	20211215-Russelville-Middle	587	0	3	0	0
+Official-12	10	Water + L*	20230830-SteinhatcheeRiver	2315	187	697	182	19
+Official-12	10	Water + L*	20230831-Jena-SteinhatcheeRiverSouth	699	4	113	4	1
+Official-12	5	RGB	05-08-2020-MussettBayouFire-01	412	0	57	0	0
+Official-12	5	RGB	05-08-2020-MussettBayouFire-NorthOf98	341	0	4	0	0
+Official-12	5	RGB	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	6	0	0
+Official-12	5	RGB	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	5	RGB	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	3	0	0
+Official-12	5	RGB	10132018-MexicoBeach	1536	8	15	5	2
+Official-12	5	RGB	10142018-MexicoBeach	2525	0	14	0	0
+Official-12	5	RGB	20211213-Candle-Factory-AO	1833	0	114	0	0
+Official-12	5	RGB	20211214-Mayfield	5307	0	221	0	0
+Official-12	5	RGB	20211215-Russelville-Middle	587	0	1	0	0
+Official-12	5	RGB	20230830-SteinhatcheeRiver	2315	187	302	148	19
+Official-12	5	RGB	20230831-Jena-SteinhatcheeRiverSouth	699	4	60	2	1
+Official-12	10	RGB	05-08-2020-MussettBayouFire-01	412	0	98	0	0
+Official-12	10	RGB	05-08-2020-MussettBayouFire-NorthOf98	341	0	12	0	0
+Official-12	10	RGB	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	15	0	0
+Official-12	10	RGB	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	10	RGB	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	13	0	0
+Official-12	10	RGB	10132018-MexicoBeach	1536	8	24	5	2
+Official-12	10	RGB	10142018-MexicoBeach	2525	0	33	0	0
+Official-12	10	RGB	20211213-Candle-Factory-AO	1833	0	278	0	0
+Official-12	10	RGB	20211214-Mayfield	5307	0	586	0	0
+Official-12	10	RGB	20211215-Russelville-Middle	587	0	11	0	0
+Official-12	10	RGB	20230830-SteinhatcheeRiver	2315	187	429	159	19
+Official-12	10	RGB	20230831-Jena-SteinhatcheeRiverSouth	699	4	95	3	1
+Official-12	5	Water + RGB	05-08-2020-MussettBayouFire-01	412	0	20	0	0
+Official-12	5	Water + RGB	05-08-2020-MussettBayouFire-NorthOf98	341	0	13	0	0
+Official-12	5	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	50	0	0
+Official-12	5	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	5	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	1	0	0
+Official-12	5	Water + RGB	10132018-MexicoBeach	1536	8	18	5	2
+Official-12	5	Water + RGB	10142018-MexicoBeach	2525	0	30	0	0
+Official-12	5	Water + RGB	20211213-Candle-Factory-AO	1833	0	67	0	0
+Official-12	5	Water + RGB	20211214-Mayfield	5307	0	97	0	0
+Official-12	5	Water + RGB	20211215-Russelville-Middle	587	0	0	0	0
+Official-12	5	Water + RGB	20230830-SteinhatcheeRiver	2315	187	417	181	19
+Official-12	5	Water + RGB	20230831-Jena-SteinhatcheeRiverSouth	699	4	84	2	1
+Official-12	10	Water + RGB	05-08-2020-MussettBayouFire-01	412	0	46	0	0
+Official-12	10	Water + RGB	05-08-2020-MussettBayouFire-NorthOf98	341	0	50	0	0
+Official-12	10	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	92	0	0
+Official-12	10	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12	10	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	5	0	0
+Official-12	10	Water + RGB	10132018-MexicoBeach	1536	8	42	7	3
+Official-12	10	Water + RGB	10142018-MexicoBeach	2525	0	121	0	0
+Official-12	10	Water + RGB	20211213-Candle-Factory-AO	1833	0	144	0	0
+Official-12	10	Water + RGB	20211214-Mayfield	5307	0	258	0	0
+Official-12	10	Water + RGB	20211215-Russelville-Middle	587	0	0	0	0
+Official-12	10	Water + RGB	20230830-SteinhatcheeRiver	2315	187	679	183	19
+Official-12	10	Water + RGB	20230831-Jena-SteinhatcheeRiverSouth	699	4	157	4	1
+Official-12 (no Steinhatchee)	5	Water	05-08-2020-MussettBayouFire-01	412	0	21	0	0
+Official-12 (no Steinhatchee)	5	Water	05-08-2020-MussettBayouFire-NorthOf98	341	0	46	0	0
+Official-12 (no Steinhatchee)	5	Water	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	90	0	0
+Official-12 (no Steinhatchee)	5	Water	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12 (no Steinhatchee)	5	Water	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	1	0	0
+Official-12 (no Steinhatchee)	5	Water	10132018-MexicoBeach	1536	8	37	8	3
+Official-12 (no Steinhatchee)	5	Water	10142018-MexicoBeach	2525	0	105	0	0
+Official-12 (no Steinhatchee)	5	Water	20211213-Candle-Factory-AO	1833	0	104	0	0
+Official-12 (no Steinhatchee)	5	Water	20211214-Mayfield	5307	0	151	0	0
+Official-12 (no Steinhatchee)	5	Water	20211215-Russelville-Middle	587	0	0	0	0
+Official-12 (no Steinhatchee)	5	Water	20230831-Jena-SteinhatcheeRiverSouth	699	4	127	4	1
+Official-12 (no Steinhatchee)	10	Water	05-08-2020-MussettBayouFire-01	412	0	60	0	0
+Official-12 (no Steinhatchee)	10	Water	05-08-2020-MussettBayouFire-NorthOf98	341	0	61	0	0
+Official-12 (no Steinhatchee)	10	Water	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	111	0	0
+Official-12 (no Steinhatchee)	10	Water	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	3	0	0
+Official-12 (no Steinhatchee)	10	Water	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	14	0	0
+Official-12 (no Steinhatchee)	10	Water	10132018-MexicoBeach	1536	8	90	8	3
+Official-12 (no Steinhatchee)	10	Water	10142018-MexicoBeach	2525	0	254	0	0
+Official-12 (no Steinhatchee)	10	Water	20211213-Candle-Factory-AO	1833	0	194	0	0
+Official-12 (no Steinhatchee)	10	Water	20211214-Mayfield	5307	0	373	0	0
+Official-12 (no Steinhatchee)	10	Water	20211215-Russelville-Middle	587	0	8	0	0
+Official-12 (no Steinhatchee)	10	Water	20230831-Jena-SteinhatcheeRiverSouth	699	4	195	4	1
+Official-12 (no Steinhatchee)	5	B3 raw	05-08-2020-MussettBayouFire-01	412	0	11	0	0
+Official-12 (no Steinhatchee)	5	B3 raw	05-08-2020-MussettBayouFire-NorthOf98	341	0	34	0	0
+Official-12 (no Steinhatchee)	5	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	67	0	0
+Official-12 (no Steinhatchee)	5	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	1	0	0
+Official-12 (no Steinhatchee)	5	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	0	0	0
+Official-12 (no Steinhatchee)	5	B3 raw	10132018-MexicoBeach	1536	8	49	8	3
+Official-12 (no Steinhatchee)	5	B3 raw	10142018-MexicoBeach	2525	0	118	0	0
+Official-12 (no Steinhatchee)	5	B3 raw	20211213-Candle-Factory-AO	1833	0	108	0	0
+Official-12 (no Steinhatchee)	5	B3 raw	20211214-Mayfield	5307	0	194	0	0
+Official-12 (no Steinhatchee)	5	B3 raw	20211215-Russelville-Middle	587	0	1	0	0
+Official-12 (no Steinhatchee)	5	B3 raw	20230831-Jena-SteinhatcheeRiverSouth	699	4	99	4	1
+Official-12 (no Steinhatchee)	10	B3 raw	05-08-2020-MussettBayouFire-01	412	0	38	0	0
+Official-12 (no Steinhatchee)	10	B3 raw	05-08-2020-MussettBayouFire-NorthOf98	341	0	53	0	0
+Official-12 (no Steinhatchee)	10	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	97	0	0
+Official-12 (no Steinhatchee)	10	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	5	0	0
+Official-12 (no Steinhatchee)	10	B3 raw	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	4	0	0
+Official-12 (no Steinhatchee)	10	B3 raw	10132018-MexicoBeach	1536	8	105	8	3
+Official-12 (no Steinhatchee)	10	B3 raw	10142018-MexicoBeach	2525	0	258	0	0
+Official-12 (no Steinhatchee)	10	B3 raw	20211213-Candle-Factory-AO	1833	0	173	0	0
+Official-12 (no Steinhatchee)	10	B3 raw	20211214-Mayfield	5307	0	436	0	0
+Official-12 (no Steinhatchee)	10	B3 raw	20211215-Russelville-Middle	587	0	6	0	0
+Official-12 (no Steinhatchee)	10	B3 raw	20230831-Jena-SteinhatcheeRiverSouth	699	4	188	4	1
+Official-12 (no Steinhatchee)	5	B3 smoothed	05-08-2020-MussettBayouFire-01	412	0	11	0	0
+Official-12 (no Steinhatchee)	5	B3 smoothed	05-08-2020-MussettBayouFire-NorthOf98	341	0	42	0	0
+Official-12 (no Steinhatchee)	5	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	72	0	0
+Official-12 (no Steinhatchee)	5	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12 (no Steinhatchee)	5	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	0	0	0
+Official-12 (no Steinhatchee)	5	B3 smoothed	10132018-MexicoBeach	1536	8	43	8	3
+Official-12 (no Steinhatchee)	5	B3 smoothed	10142018-MexicoBeach	2525	0	109	0	0
+Official-12 (no Steinhatchee)	5	B3 smoothed	20211213-Candle-Factory-AO	1833	0	115	0	0
+Official-12 (no Steinhatchee)	5	B3 smoothed	20211214-Mayfield	5307	0	180	0	0
+Official-12 (no Steinhatchee)	5	B3 smoothed	20211215-Russelville-Middle	587	0	1	0	0
+Official-12 (no Steinhatchee)	5	B3 smoothed	20230831-Jena-SteinhatcheeRiverSouth	699	4	109	4	1
+Official-12 (no Steinhatchee)	10	B3 smoothed	05-08-2020-MussettBayouFire-01	412	0	45	0	0
+Official-12 (no Steinhatchee)	10	B3 smoothed	05-08-2020-MussettBayouFire-NorthOf98	341	0	54	0	0
+Official-12 (no Steinhatchee)	10	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	97	0	0
+Official-12 (no Steinhatchee)	10	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	3	0	0
+Official-12 (no Steinhatchee)	10	B3 smoothed	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	8	0	0
+Official-12 (no Steinhatchee)	10	B3 smoothed	10132018-MexicoBeach	1536	8	98	8	3
+Official-12 (no Steinhatchee)	10	B3 smoothed	10142018-MexicoBeach	2525	0	263	0	0
+Official-12 (no Steinhatchee)	10	B3 smoothed	20211213-Candle-Factory-AO	1833	0	181	0	0
+Official-12 (no Steinhatchee)	10	B3 smoothed	20211214-Mayfield	5307	0	415	0	0
+Official-12 (no Steinhatchee)	10	B3 smoothed	20211215-Russelville-Middle	587	0	4	0	0
+Official-12 (no Steinhatchee)	10	B3 smoothed	20230831-Jena-SteinhatcheeRiverSouth	699	4	195	4	1
+Official-12 (no Steinhatchee)	5	Water + Lab	05-08-2020-MussettBayouFire-01	412	0	22	0	0
+Official-12 (no Steinhatchee)	5	Water + Lab	05-08-2020-MussettBayouFire-NorthOf98	341	0	48	0	0
+Official-12 (no Steinhatchee)	5	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	74	0	0
+Official-12 (no Steinhatchee)	5	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12 (no Steinhatchee)	5	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	1	0	0
+Official-12 (no Steinhatchee)	5	Water + Lab	10132018-MexicoBeach	1536	8	36	8	3
+Official-12 (no Steinhatchee)	5	Water + Lab	10142018-MexicoBeach	2525	0	79	0	0
+Official-12 (no Steinhatchee)	5	Water + Lab	20211213-Candle-Factory-AO	1833	0	120	0	0
+Official-12 (no Steinhatchee)	5	Water + Lab	20211214-Mayfield	5307	0	225	0	0
+Official-12 (no Steinhatchee)	5	Water + Lab	20211215-Russelville-Middle	587	0	0	0	0
+Official-12 (no Steinhatchee)	5	Water + Lab	20230831-Jena-SteinhatcheeRiverSouth	699	4	77	4	1
+Official-12 (no Steinhatchee)	10	Water + Lab	05-08-2020-MussettBayouFire-01	412	0	61	0	0
+Official-12 (no Steinhatchee)	10	Water + Lab	05-08-2020-MussettBayouFire-NorthOf98	341	0	58	0	0
+Official-12 (no Steinhatchee)	10	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	98	0	0
+Official-12 (no Steinhatchee)	10	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	2	0	0
+Official-12 (no Steinhatchee)	10	Water + Lab	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	2	0	0
+Official-12 (no Steinhatchee)	10	Water + Lab	10132018-MexicoBeach	1536	8	58	8	3
+Official-12 (no Steinhatchee)	10	Water + Lab	10142018-MexicoBeach	2525	0	168	0	0
+Official-12 (no Steinhatchee)	10	Water + Lab	20211213-Candle-Factory-AO	1833	0	212	0	0
+Official-12 (no Steinhatchee)	10	Water + Lab	20211214-Mayfield	5307	0	553	0	0
+Official-12 (no Steinhatchee)	10	Water + Lab	20211215-Russelville-Middle	587	0	1	0	0
+Official-12 (no Steinhatchee)	10	Water + Lab	20230831-Jena-SteinhatcheeRiverSouth	699	4	150	4	1
+Official-12 (no Steinhatchee)	5	Water + L*	05-08-2020-MussettBayouFire-01	412	0	29	0	0
+Official-12 (no Steinhatchee)	5	Water + L*	05-08-2020-MussettBayouFire-NorthOf98	341	0	41	0	0
+Official-12 (no Steinhatchee)	5	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	92	0	0
+Official-12 (no Steinhatchee)	5	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12 (no Steinhatchee)	5	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	0	0	0
+Official-12 (no Steinhatchee)	5	Water + L*	10132018-MexicoBeach	1536	8	32	8	3
+Official-12 (no Steinhatchee)	5	Water + L*	10142018-MexicoBeach	2525	0	68	0	0
+Official-12 (no Steinhatchee)	5	Water + L*	20211213-Candle-Factory-AO	1833	0	109	0	0
+Official-12 (no Steinhatchee)	5	Water + L*	20211214-Mayfield	5307	0	220	0	0
+Official-12 (no Steinhatchee)	5	Water + L*	20211215-Russelville-Middle	587	0	2	0	0
+Official-12 (no Steinhatchee)	5	Water + L*	20230831-Jena-SteinhatcheeRiverSouth	699	4	89	4	1
+Official-12 (no Steinhatchee)	10	Water + L*	05-08-2020-MussettBayouFire-01	412	0	48	0	0
+Official-12 (no Steinhatchee)	10	Water + L*	05-08-2020-MussettBayouFire-NorthOf98	341	0	61	0	0
+Official-12 (no Steinhatchee)	10	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	123	0	0
+Official-12 (no Steinhatchee)	10	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	1	0	0
+Official-12 (no Steinhatchee)	10	Water + L*	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	6	0	0
+Official-12 (no Steinhatchee)	10	Water + L*	10132018-MexicoBeach	1536	8	80	8	3
+Official-12 (no Steinhatchee)	10	Water + L*	10142018-MexicoBeach	2525	0	172	0	0
+Official-12 (no Steinhatchee)	10	Water + L*	20211213-Candle-Factory-AO	1833	0	203	0	0
+Official-12 (no Steinhatchee)	10	Water + L*	20211214-Mayfield	5307	0	484	0	0
+Official-12 (no Steinhatchee)	10	Water + L*	20211215-Russelville-Middle	587	0	3	0	0
+Official-12 (no Steinhatchee)	10	Water + L*	20230831-Jena-SteinhatcheeRiverSouth	699	4	182	4	1
+Official-12 (no Steinhatchee)	5	RGB	05-08-2020-MussettBayouFire-01	412	0	69	0	0
+Official-12 (no Steinhatchee)	5	RGB	05-08-2020-MussettBayouFire-NorthOf98	341	0	7	0	0
+Official-12 (no Steinhatchee)	5	RGB	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	10	0	0
+Official-12 (no Steinhatchee)	5	RGB	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12 (no Steinhatchee)	5	RGB	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	5	0	0
+Official-12 (no Steinhatchee)	5	RGB	10132018-MexicoBeach	1536	8	16	5	2
+Official-12 (no Steinhatchee)	5	RGB	10142018-MexicoBeach	2525	0	22	0	0
+Official-12 (no Steinhatchee)	5	RGB	20211213-Candle-Factory-AO	1833	0	159	0	0
+Official-12 (no Steinhatchee)	5	RGB	20211214-Mayfield	5307	0	320	0	0
+Official-12 (no Steinhatchee)	5	RGB	20211215-Russelville-Middle	587	0	3	0	0
+Official-12 (no Steinhatchee)	5	RGB	20230831-Jena-SteinhatcheeRiverSouth	699	4	71	2	1
+Official-12 (no Steinhatchee)	10	RGB	05-08-2020-MussettBayouFire-01	412	0	103	0	0
+Official-12 (no Steinhatchee)	10	RGB	05-08-2020-MussettBayouFire-NorthOf98	341	0	17	0	0
+Official-12 (no Steinhatchee)	10	RGB	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	21	0	0
+Official-12 (no Steinhatchee)	10	RGB	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12 (no Steinhatchee)	10	RGB	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	14	0	0
+Official-12 (no Steinhatchee)	10	RGB	10132018-MexicoBeach	1536	8	28	5	2
+Official-12 (no Steinhatchee)	10	RGB	10142018-MexicoBeach	2525	0	46	0	0
+Official-12 (no Steinhatchee)	10	RGB	20211213-Candle-Factory-AO	1833	0	319	0	0
+Official-12 (no Steinhatchee)	10	RGB	20211214-Mayfield	5307	0	694	0	0
+Official-12 (no Steinhatchee)	10	RGB	20211215-Russelville-Middle	587	0	14	0	0
+Official-12 (no Steinhatchee)	10	RGB	20230831-Jena-SteinhatcheeRiverSouth	699	4	107	3	1
+Official-12 (no Steinhatchee)	5	Water + RGB	05-08-2020-MussettBayouFire-01	412	0	34	0	0
+Official-12 (no Steinhatchee)	5	Water + RGB	05-08-2020-MussettBayouFire-NorthOf98	341	0	41	0	0
+Official-12 (no Steinhatchee)	5	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	79	0	0
+Official-12 (no Steinhatchee)	5	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	0	0	0
+Official-12 (no Steinhatchee)	5	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	3	0	0
+Official-12 (no Steinhatchee)	5	Water + RGB	10132018-MexicoBeach	1536	8	31	7	3
+Official-12 (no Steinhatchee)	5	Water + RGB	10142018-MexicoBeach	2525	0	76	0	0
+Official-12 (no Steinhatchee)	5	Water + RGB	20211213-Candle-Factory-AO	1833	0	107	0	0
+Official-12 (no Steinhatchee)	5	Water + RGB	20211214-Mayfield	5307	0	174	0	0
+Official-12 (no Steinhatchee)	5	Water + RGB	20211215-Russelville-Middle	587	0	0	0	0
+Official-12 (no Steinhatchee)	5	Water + RGB	20230831-Jena-SteinhatcheeRiverSouth	699	4	137	4	1
+Official-12 (no Steinhatchee)	10	Water + RGB	05-08-2020-MussettBayouFire-01	412	0	64	0	0
+Official-12 (no Steinhatchee)	10	Water + RGB	05-08-2020-MussettBayouFire-NorthOf98	341	0	59	0	0
+Official-12 (no Steinhatchee)	10	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr	194	0	106	0	0
+Official-12 (no Steinhatchee)	10	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-DelbertLn	72	0	2	0	0
+Official-12 (no Steinhatchee)	10	Water + RGB	05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove	119	0	13	0	0
+Official-12 (no Steinhatchee)	10	Water + RGB	10132018-MexicoBeach	1536	8	80	8	3
+Official-12 (no Steinhatchee)	10	Water + RGB	10142018-MexicoBeach	2525	0	214	0	0
+Official-12 (no Steinhatchee)	10	Water + RGB	20211213-Candle-Factory-AO	1833	0	208	0	0
+Official-12 (no Steinhatchee)	10	Water + RGB	20211214-Mayfield	5307	0	408	0	0
+Official-12 (no Steinhatchee)	10	Water + RGB	20211215-Russelville-Middle	587	0	7	0	0
+Official-12 (no Steinhatchee)	10	Water + RGB	20230831-Jena-SteinhatcheeRiverSouth	699	4	202	4	1

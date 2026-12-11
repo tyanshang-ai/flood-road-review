@@ -1,0 +1,14 @@
+{
+  "four_class": {
+    "n": 400,
+    "matches": 246,
+    "agreement": 0.615,
+    "kappa": 0.438207
+  },
+  "binary_both_readable": {
+    "n": 342,
+    "matches": 284,
+    "agreement": 0.830409,
+    "kappa": 0.61745
+  }
+}

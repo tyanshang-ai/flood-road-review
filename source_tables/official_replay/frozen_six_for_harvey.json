@@ -1,0 +1,138 @@
+{
+  "training_orthos": [
+    "0827-B-02",
+    "1001-San-Carlos-Island",
+    "1002-Boca-Grande.5",
+    "1002-Boca-Grande.6",
+    "1002-Sanibel-Causeway-North",
+    "20210831-LA-DIV-01"
+  ],
+  "training_segments": 6369,
+  "features_four": [
+    "water",
+    "L20",
+    "a20",
+    "b20"
+  ],
+  "features_five": [
+    "water",
+    "L20",
+    "a20",
+    "b20",
+    "cov_wc"
+  ],
+  "cell_reader_features": [
+    "L20",
+    "a20",
+    "b20"
+  ],
+  "color_branch": {
+    "mean": [
+      56.14650996401073,
+      0.05228717224054023,
+      4.26282461924949
+    ],
+    "scale": [
+      15.429364248374446,
+      8.892770537956885,
+      10.781953978163466
+    ],
+    "coef": [
+      -1.8539249772696318,
+      3.892181654159236,
+      2.578322747727758
+    ],
+    "intercept": -4.485153793178684
+  },
+  "central_mean": {
+    "mean": [
+      -3.111596539192524,
+      56.14650996401073,
+      0.05228717224054023,
+      4.26282461924949
+    ],
+    "scale": [
+      3.2894020070795174,
+      15.429364248374446,
+      8.892770537956885,
+      10.781953978163466
+    ],
+    "coef": [
+      1.9145799481335026,
+      -1.4659432510370023,
+      0.7278740104695324,
+      1.9001942360271806
+    ],
+    "intercept": -5.178263897843251
+  },
+  "central_mean_plus_cov": {
+    "mean": [
+      -3.111596539192524,
+      56.14650996401073,
+      0.05228717224054023,
+      4.26282461924949,
+      0.011869400009822414
+    ],
+    "scale": [
+      3.2894020070795174,
+      15.429364248374446,
+      8.892770537956885,
+      10.781953978163466,
+      0.09592640100004139
+    ],
+    "coef": [
+      1.9106434010141877,
+      -1.4645242287906417,
+      0.7413299968612101,
+      1.893894503794029,
+      0.014550273739777285
+    ],
+    "intercept": -5.177635663316069
+  },
+  "coordinates": "0.20 metre explicit resampling; central 50 rows x 25 columns; 5x5 equal cells",
+  "feature_recipe": "Reuse R6 load_nolabel_features conversion and R7 cell Lab conversion; water logit clipped to [1e-6, 1-1e-6] before logit",
+  "covariance": "mean centred product on cells with valid fraction >=0.80; zero for fewer than two valid cells",
+  "smoothing": {
+    "alpha": 0.35,
+    "decay": 0.6,
+    "max_k": 5,
+    "group_by": [
+      "ortho",
+      "road_line"
+    ]
+  },
+  "ranking": "descending smoothed decision score, then ascending seg_id; ceil(0.05*N) and ceil(0.10*N)",
+  "controls": [
+    "base",
+    "B3_0p20m_raw",
+    "B3_0p20m_smooth",
+    "central_mean"
+  ],
+  "water_checkpoint_sha256": "9253fbb2d6a78e6599c0ca25017e219c6b927052843298518d10c7690ebdce40",
+  "source_files_sha256": {
+    "round7_spatial_coloc_5x5/remote_extract_5x5_and_b3.py": "1b32601bc7637713377687ea1b591432ff9dee88e08ad2b7efd6df1316930e8c",
+    "round7_spatial_coloc_5x5/eval_spatial_coloc_5x5.py": "ff45a54100d41aefd151e29dde0efeb6087fb4fa102db01a6a71e2dbc81c8d25",
+    "round6_target_color_fullpool/remote_extract_color_controls.py": "475ecf13cfdb73d83168e70c0201bc9b75e0cd95081e4ad205af1014c886a182",
+    "round3_laura_verify/run_round3_laura_swap3.py": "030efad87f2028410918a3bcf1032c4605008f2a659e3335c7a4d6a8b665509d"
+  },
+  "training_files_sha256": {
+    "round6_target_color_fullpool/ortho_data/0827-B-02/color_features_nolabel.csv": "e7cc4ce8a791d097713e8b5a0e8ff17709f69d310531ef4b254efa0ee034a69b",
+    "round6_target_color_fullpool/ortho_data/0827-B-02/color_labels_private.csv": "c8cc361e37711f53f0c187b99b020d011ed791c09c77b44d244f2d1c6aca7277",
+    "round7_spatial_coloc_5x5/ortho_data/0827-B-02/grid5x5_nolabel.npz": "e084b46f78f6771c1fc9b7bccc94acbd8c4464821bac2f2786b9b7d96cac8835",
+    "round6_target_color_fullpool/ortho_data/1001-San-Carlos-Island/color_features_nolabel.csv": "a9e5520dc1d431fabf9f7481f17b130eeff4b67cc2906aec061d2ecea162264c",
+    "round6_target_color_fullpool/ortho_data/1001-San-Carlos-Island/color_labels_private.csv": "ddb1f03088934d216444ce8b63dd9653648ea14f58dcd03de1f330fbb6c69901",
+    "round7_spatial_coloc_5x5/ortho_data/1001-San-Carlos-Island/grid5x5_nolabel.npz": "224eb182c52ae331e14f3b3984461d360beca15fe4a9ac693d83fe5269b9ed9e",
+    "round6_target_color_fullpool/ortho_data/1002-Boca-Grande.5/color_features_nolabel.csv": "e69a93c8c326cf7bc5cf47816e7012543c3eb97feda3c702a035d570a2832ada",
+    "round6_target_color_fullpool/ortho_data/1002-Boca-Grande.5/color_labels_private.csv": "667539cb3260126331d3e3be85d95f927b6c1fb3344653b1ec6d6a03192791ac",
+    "round7_spatial_coloc_5x5/ortho_data/1002-Boca-Grande.5/grid5x5_nolabel.npz": "d944432ed28a718c51d66972d3e7c0d7a6c5b7df083d420a47f61b11901629e9",
+    "round6_target_color_fullpool/ortho_data/1002-Boca-Grande.6/color_features_nolabel.csv": "7357f75dbbd03fe3364a077695925d27324828a11cb8ebc3d6fe7f22a8dda2f3",
+    "round6_target_color_fullpool/ortho_data/1002-Boca-Grande.6/color_labels_private.csv": "3a863346fcd5574a7fb6d76832881ef1fc41d87c1dbeaef70ef819f63e09baa4",
+    "round7_spatial_coloc_5x5/ortho_data/1002-Boca-Grande.6/grid5x5_nolabel.npz": "da2785dd396ae0ab479fed467793d3d1c9bf629e864d57a17e2813ca39daee42",
+    "round6_target_color_fullpool/ortho_data/1002-Sanibel-Causeway-North/color_features_nolabel.csv": "a0599d348879c11eb0dd100f982491934d2b6d9cfc5072e22f7a93a9b9a02fd3",
+    "round6_target_color_fullpool/ortho_data/1002-Sanibel-Causeway-North/color_labels_private.csv": "c70d0ffc6f1fcf55cd9e07af86ebe46e52b40dcaa5d4ca828bec6a764d6e25ee",
+    "round7_spatial_coloc_5x5/ortho_data/1002-Sanibel-Causeway-North/grid5x5_nolabel.npz": "24502829fbbf4e897fca1bd24e3c69d452be8d8aa81ae000eeb03c8a49519c22",
+    "round6_target_color_fullpool/ortho_data/20210831-LA-DIV-01/color_features_nolabel.csv": "cabf772c8386a9a9c02264b0f4e853a8a544b7838e892995222fcd9ab57c033e",
+    "round6_target_color_fullpool/ortho_data/20210831-LA-DIV-01/color_labels_private.csv": "8dea028c03641cd4fdf402e94778337d971033d7f180a876b4c175c6f21a586e",
+    "round7_spatial_coloc_5x5/ortho_data/20210831-LA-DIV-01/grid5x5_nolabel.npz": "fe9ad4c5cdc5b48d7d4bd5fa5523ae5148cb3b59e9a46b281105665ce830787e"
+  }
+}

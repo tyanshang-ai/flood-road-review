@@ -1,0 +1,116 @@
+{
+  "option": "external_only",
+  "dataset": "FWISD_Hurricane_Francine_2024",
+  "crasar_windows_included": 0,
+  "spacenet8_tiles_included": 0,
+  "initialization": "deeplabv3_resnet101(weights='DEFAULT')",
+  "n_samples": 477,
+  "epochs": 25,
+  "seed": 42,
+  "train_size": 640,
+  "elapsed_sec": 890.8,
+  "weights_path": "deeplabv3_r101_water_fwisd_only.pt",
+  "weights_sha256": "9253fbb2d6a78e6599c0ca25017e219c6b927052843298518d10c7690ebdce40",
+  "loss_history": [
+    {
+      "epoch": 1,
+      "loss": 1.19072
+    },
+    {
+      "epoch": 2,
+      "loss": 0.96889
+    },
+    {
+      "epoch": 3,
+      "loss": 0.87367
+    },
+    {
+      "epoch": 4,
+      "loss": 0.8321
+    },
+    {
+      "epoch": 5,
+      "loss": 0.80793
+    },
+    {
+      "epoch": 6,
+      "loss": 0.73408
+    },
+    {
+      "epoch": 7,
+      "loss": 0.72791
+    },
+    {
+      "epoch": 8,
+      "loss": 0.72687
+    },
+    {
+      "epoch": 9,
+      "loss": 0.66306
+    },
+    {
+      "epoch": 10,
+      "loss": 0.63816
+    },
+    {
+      "epoch": 11,
+      "loss": 0.64983
+    },
+    {
+      "epoch": 12,
+      "loss": 0.64816
+    },
+    {
+      "epoch": 13,
+      "loss": 0.59822
+    },
+    {
+      "epoch": 14,
+      "loss": 0.56681
+    },
+    {
+      "epoch": 15,
+      "loss": 0.51189
+    },
+    {
+      "epoch": 16,
+      "loss": 0.49542
+    },
+    {
+      "epoch": 17,
+      "loss": 0.48068
+    },
+    {
+      "epoch": 18,
+      "loss": 0.45009
+    },
+    {
+      "epoch": 19,
+      "loss": 0.45191
+    },
+    {
+      "epoch": 20,
+      "loss": 0.43657
+    },
+    {
+      "epoch": 21,
+      "loss": 0.43501
+    },
+    {
+      "epoch": 22,
+      "loss": 0.43296
+    },
+    {
+      "epoch": 23,
+      "loss": 0.42199
+    },
+    {
+      "epoch": 24,
+      "loss": 0.4146
+    },
+    {
+      "epoch": 25,
+      "loss": 0.41019
+    }
+  ]
+}

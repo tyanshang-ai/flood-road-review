@@ -1,0 +1,181 @@
+pool	budget_percent	method_a	method_b	hits_a	units_a	hits_b	units_b	higher_coverage_method	extra_units	exchange_type	hits_forgone_per_extra_unit	hits_gained_per_extra_unit
+Laura	5	Water	B3 raw	64	11	65	11		0	equal_units		
+Laura	5	Water	B3 smoothed	64	11	64	11		0	equal_units		
+Laura	5	Water	Water + Lab	64	11	64	11		0	equal_units		
+Laura	5	Water	RGB	64	11	69	11		0	equal_units		
+Laura	5	Water	Water + RGB	64	11	67	11		0	equal_units		
+Laura	5	B3 raw	B3 smoothed	65	11	64	11		0	equal_units		
+Laura	5	B3 raw	Water + Lab	65	11	64	11		0	equal_units		
+Laura	5	B3 raw	RGB	65	11	69	11		0	equal_units		
+Laura	5	B3 raw	Water + RGB	65	11	67	11		0	equal_units		
+Laura	5	B3 smoothed	Water + Lab	64	11	64	11		0	equal_units		
+Laura	5	B3 smoothed	RGB	64	11	69	11		0	equal_units		
+Laura	5	B3 smoothed	Water + RGB	64	11	67	11		0	equal_units		
+Laura	5	Water + Lab	RGB	64	11	69	11		0	equal_units		
+Laura	5	Water + Lab	Water + RGB	64	11	67	11		0	equal_units		
+Laura	5	RGB	Water + RGB	69	11	67	11		0	equal_units		
+Laura	10	Water	B3 raw	65	11	65	11		0	equal_units		
+Laura	10	Water	B3 smoothed	65	11	65	11		0	equal_units		
+Laura	10	Water	Water + Lab	65	11	66	11		0	equal_units		
+Laura	10	Water	RGB	65	11	70	11		0	equal_units		
+Laura	10	Water	Water + RGB	65	11	70	11		0	equal_units		
+Laura	10	B3 raw	B3 smoothed	65	11	65	11		0	equal_units		
+Laura	10	B3 raw	Water + Lab	65	11	66	11		0	equal_units		
+Laura	10	B3 raw	RGB	65	11	70	11		0	equal_units		
+Laura	10	B3 raw	Water + RGB	65	11	70	11		0	equal_units		
+Laura	10	B3 smoothed	Water + Lab	65	11	66	11		0	equal_units		
+Laura	10	B3 smoothed	RGB	65	11	70	11		0	equal_units		
+Laura	10	B3 smoothed	Water + RGB	65	11	70	11		0	equal_units		
+Laura	10	Water + Lab	RGB	66	11	70	11		0	equal_units		
+Laura	10	Water + Lab	Water + RGB	66	11	70	11		0	equal_units		
+Laura	10	RGB	Water + RGB	70	11	70	11		0	equal_units		
+Ida	5	Water	B3 raw	85	17	99	20	B3 raw	3	joint_gain	0.0	4.666666666666667
+Ida	5	Water	B3 smoothed	85	17	99	18	B3 smoothed	1	joint_gain	0.0	14.0
+Ida	5	Water	Water + Lab	85	17	98	18	Water + Lab	1	joint_gain	0.0	13.0
+Ida	5	Water	RGB	85	17	98	15	Water	2	tradeoff_hits_forgone	6.5	0.0
+Ida	5	Water	Water + RGB	85	17	99	18	Water + RGB	1	joint_gain	0.0	14.0
+Ida	5	B3 raw	B3 smoothed	99	20	99	18	B3 raw	2	zero_cost_unit_gain	0.0	0.0
+Ida	5	B3 raw	Water + Lab	99	20	98	18	B3 raw	2	joint_gain	0.0	0.5
+Ida	5	B3 raw	RGB	99	20	98	15	B3 raw	5	joint_gain	0.0	0.2
+Ida	5	B3 raw	Water + RGB	99	20	99	18	B3 raw	2	zero_cost_unit_gain	0.0	0.0
+Ida	5	B3 smoothed	Water + Lab	99	18	98	18		0	equal_units		
+Ida	5	B3 smoothed	RGB	99	18	98	15	B3 smoothed	3	joint_gain	0.0	0.3333333333333333
+Ida	5	B3 smoothed	Water + RGB	99	18	99	18		0	equal_units		
+Ida	5	Water + Lab	RGB	98	18	98	15	Water + Lab	3	zero_cost_unit_gain	0.0	0.0
+Ida	5	Water + Lab	Water + RGB	98	18	99	18		0	equal_units		
+Ida	5	RGB	Water + RGB	98	15	99	18	Water + RGB	3	joint_gain	0.0	0.3333333333333333
+Ida	10	Water	B3 raw	171	24	197	25	B3 raw	1	joint_gain	0.0	26.0
+Ida	10	Water	B3 smoothed	171	24	197	21	Water	3	tradeoff_hits_forgone	8.666666666666666	0.0
+Ida	10	Water	Water + Lab	171	24	195	24		0	equal_units		
+Ida	10	Water	RGB	171	24	197	25	RGB	1	joint_gain	0.0	26.0
+Ida	10	Water	Water + RGB	171	24	197	24		0	equal_units		
+Ida	10	B3 raw	B3 smoothed	197	25	197	21	B3 raw	4	zero_cost_unit_gain	0.0	0.0
+Ida	10	B3 raw	Water + Lab	197	25	195	24	B3 raw	1	joint_gain	0.0	2.0
+Ida	10	B3 raw	RGB	197	25	197	25		0	equal_units		
+Ida	10	B3 raw	Water + RGB	197	25	197	24	B3 raw	1	zero_cost_unit_gain	0.0	0.0
+Ida	10	B3 smoothed	Water + Lab	197	21	195	24	Water + Lab	3	tradeoff_hits_forgone	0.6666666666666666	0.0
+Ida	10	B3 smoothed	RGB	197	21	197	25	RGB	4	zero_cost_unit_gain	0.0	0.0
+Ida	10	B3 smoothed	Water + RGB	197	21	197	24	Water + RGB	3	zero_cost_unit_gain	0.0	0.0
+Ida	10	Water + Lab	RGB	195	24	197	25	RGB	1	joint_gain	0.0	2.0
+Ida	10	Water + Lab	Water + RGB	195	24	197	24		0	equal_units		
+Ida	10	RGB	Water + RGB	197	25	197	24	RGB	1	zero_cost_unit_gain	0.0	0.0
+Ian	5	Water	B3 raw	118	22	119	22		0	equal_units		
+Ian	5	Water	B3 smoothed	118	22	118	21	Water	1	zero_cost_unit_gain	0.0	0.0
+Ian	5	Water	Water + Lab	118	22	121	23	Water + Lab	1	joint_gain	0.0	3.0
+Ian	5	Water	RGB	118	22	101	21	Water	1	joint_gain	0.0	17.0
+Ian	5	Water	Water + RGB	118	22	119	23	Water + RGB	1	joint_gain	0.0	1.0
+Ian	5	B3 raw	B3 smoothed	119	22	118	21	B3 raw	1	joint_gain	0.0	1.0
+Ian	5	B3 raw	Water + Lab	119	22	121	23	Water + Lab	1	joint_gain	0.0	2.0
+Ian	5	B3 raw	RGB	119	22	101	21	B3 raw	1	joint_gain	0.0	18.0
+Ian	5	B3 raw	Water + RGB	119	22	119	23	Water + RGB	1	zero_cost_unit_gain	0.0	0.0
+Ian	5	B3 smoothed	Water + Lab	118	21	121	23	Water + Lab	2	joint_gain	0.0	1.5
+Ian	5	B3 smoothed	RGB	118	21	101	21		0	equal_units		
+Ian	5	B3 smoothed	Water + RGB	118	21	119	23	Water + RGB	2	joint_gain	0.0	0.5
+Ian	5	Water + Lab	RGB	121	23	101	21	Water + Lab	2	joint_gain	0.0	10.0
+Ian	5	Water + Lab	Water + RGB	121	23	119	23		0	equal_units		
+Ian	5	RGB	Water + RGB	101	21	119	23	Water + RGB	2	joint_gain	0.0	9.0
+Ian	10	Water	B3 raw	122	23	123	24	B3 raw	1	joint_gain	0.0	1.0
+Ian	10	Water	B3 smoothed	122	23	124	24	B3 smoothed	1	joint_gain	0.0	2.0
+Ian	10	Water	Water + Lab	122	23	122	23		0	equal_units		
+Ian	10	Water	RGB	122	23	111	22	Water	1	joint_gain	0.0	11.0
+Ian	10	Water	Water + RGB	122	23	125	24	Water + RGB	1	joint_gain	0.0	3.0
+Ian	10	B3 raw	B3 smoothed	123	24	124	24		0	equal_units		
+Ian	10	B3 raw	Water + Lab	123	24	122	23	B3 raw	1	joint_gain	0.0	1.0
+Ian	10	B3 raw	RGB	123	24	111	22	B3 raw	2	joint_gain	0.0	6.0
+Ian	10	B3 raw	Water + RGB	123	24	125	24		0	equal_units		
+Ian	10	B3 smoothed	Water + Lab	124	24	122	23	B3 smoothed	1	joint_gain	0.0	2.0
+Ian	10	B3 smoothed	RGB	124	24	111	22	B3 smoothed	2	joint_gain	0.0	6.5
+Ian	10	B3 smoothed	Water + RGB	124	24	125	24		0	equal_units		
+Ian	10	Water + Lab	RGB	122	23	111	22	Water + Lab	1	joint_gain	0.0	11.0
+Ian	10	Water + Lab	Water + RGB	122	23	125	24	Water + RGB	1	joint_gain	0.0	3.0
+Ian	10	RGB	Water + RGB	111	22	125	24	Water + RGB	2	joint_gain	0.0	7.0
+Harvey	5	Water	B3 raw	145	54	141	53	Water	1	joint_gain	0.0	4.0
+Harvey	5	Water	B3 smoothed	145	54	142	43	Water	11	joint_gain	0.0	0.2727272727272727
+Harvey	5	Water	Water + Lab	145	54	140	39	Water	15	joint_gain	0.0	0.3333333333333333
+Harvey	5	Water	RGB	145	54	130	34	Water	20	joint_gain	0.0	0.75
+Harvey	5	Water	Water + RGB	145	54	146	41	Water	13	tradeoff_hits_forgone	0.07692307692307693	0.0
+Harvey	5	B3 raw	B3 smoothed	141	53	142	43	B3 raw	10	tradeoff_hits_forgone	0.1	0.0
+Harvey	5	B3 raw	Water + Lab	141	53	140	39	B3 raw	14	joint_gain	0.0	0.07142857142857142
+Harvey	5	B3 raw	RGB	141	53	130	34	B3 raw	19	joint_gain	0.0	0.5789473684210527
+Harvey	5	B3 raw	Water + RGB	141	53	146	41	B3 raw	12	tradeoff_hits_forgone	0.4166666666666667	0.0
+Harvey	5	B3 smoothed	Water + Lab	142	43	140	39	B3 smoothed	4	joint_gain	0.0	0.5
+Harvey	5	B3 smoothed	RGB	142	43	130	34	B3 smoothed	9	joint_gain	0.0	1.3333333333333333
+Harvey	5	B3 smoothed	Water + RGB	142	43	146	41	B3 smoothed	2	tradeoff_hits_forgone	2.0	0.0
+Harvey	5	Water + Lab	RGB	140	39	130	34	Water + Lab	5	joint_gain	0.0	2.0
+Harvey	5	Water + Lab	Water + RGB	140	39	146	41	Water + RGB	2	joint_gain	0.0	3.0
+Harvey	5	RGB	Water + RGB	130	34	146	41	Water + RGB	7	joint_gain	0.0	2.2857142857142856
+Harvey	10	Water	B3 raw	287	84	275	73	Water	11	joint_gain	0.0	1.0909090909090908
+Harvey	10	Water	B3 smoothed	287	84	273	65	Water	19	joint_gain	0.0	0.7368421052631579
+Harvey	10	Water	Water + Lab	287	84	280	63	Water	21	joint_gain	0.0	0.3333333333333333
+Harvey	10	Water	RGB	287	84	273	68	Water	16	joint_gain	0.0	0.875
+Harvey	10	Water	Water + RGB	287	84	290	72	Water	12	tradeoff_hits_forgone	0.25	0.0
+Harvey	10	B3 raw	B3 smoothed	275	73	273	65	B3 raw	8	joint_gain	0.0	0.25
+Harvey	10	B3 raw	Water + Lab	275	73	280	63	B3 raw	10	tradeoff_hits_forgone	0.5	0.0
+Harvey	10	B3 raw	RGB	275	73	273	68	B3 raw	5	joint_gain	0.0	0.4
+Harvey	10	B3 raw	Water + RGB	275	73	290	72	B3 raw	1	tradeoff_hits_forgone	15.0	0.0
+Harvey	10	B3 smoothed	Water + Lab	273	65	280	63	B3 smoothed	2	tradeoff_hits_forgone	3.5	0.0
+Harvey	10	B3 smoothed	RGB	273	65	273	68	RGB	3	zero_cost_unit_gain	0.0	0.0
+Harvey	10	B3 smoothed	Water + RGB	273	65	290	72	Water + RGB	7	joint_gain	0.0	2.4285714285714284
+Harvey	10	Water + Lab	RGB	280	63	273	68	RGB	5	tradeoff_hits_forgone	1.4	0.0
+Harvey	10	Water + Lab	Water + RGB	280	63	290	72	Water + RGB	9	joint_gain	0.0	1.1111111111111112
+Harvey	10	RGB	Water + RGB	273	68	290	72	Water + RGB	4	joint_gain	0.0	4.25
+Official-12	5	Water	B3 raw	172	20	170	20		0	equal_units		
+Official-12	5	Water	B3 smoothed	172	20	179	21	B3 smoothed	1	joint_gain	0.0	7.0
+Official-12	5	Water	Water + Lab	172	20	182	22	Water + Lab	2	joint_gain	0.0	5.0
+Official-12	5	Water	RGB	172	20	155	22	RGB	2	tradeoff_hits_forgone	8.5	0.0
+Official-12	5	Water	Water + RGB	172	20	188	22	Water + RGB	2	joint_gain	0.0	8.0
+Official-12	5	B3 raw	B3 smoothed	170	20	179	21	B3 smoothed	1	joint_gain	0.0	9.0
+Official-12	5	B3 raw	Water + Lab	170	20	182	22	Water + Lab	2	joint_gain	0.0	6.0
+Official-12	5	B3 raw	RGB	170	20	155	22	RGB	2	tradeoff_hits_forgone	7.5	0.0
+Official-12	5	B3 raw	Water + RGB	170	20	188	22	Water + RGB	2	joint_gain	0.0	9.0
+Official-12	5	B3 smoothed	Water + Lab	179	21	182	22	Water + Lab	1	joint_gain	0.0	3.0
+Official-12	5	B3 smoothed	RGB	179	21	155	22	RGB	1	tradeoff_hits_forgone	24.0	0.0
+Official-12	5	B3 smoothed	Water + RGB	179	21	188	22	Water + RGB	1	joint_gain	0.0	9.0
+Official-12	5	Water + Lab	RGB	182	22	155	22		0	equal_units		
+Official-12	5	Water + Lab	Water + RGB	182	22	188	22		0	equal_units		
+Official-12	5	RGB	Water + RGB	155	22	188	22		0	equal_units		
+Official-12	10	Water	B3 raw	190	23	190	23		0	equal_units		
+Official-12	10	Water	B3 smoothed	190	23	192	23		0	equal_units		
+Official-12	10	Water	Water + Lab	190	23	196	23		0	equal_units		
+Official-12	10	Water	RGB	190	23	167	22	Water	1	joint_gain	0.0	23.0
+Official-12	10	Water	Water + RGB	190	23	194	23		0	equal_units		
+Official-12	10	B3 raw	B3 smoothed	190	23	192	23		0	equal_units		
+Official-12	10	B3 raw	Water + Lab	190	23	196	23		0	equal_units		
+Official-12	10	B3 raw	RGB	190	23	167	22	B3 raw	1	joint_gain	0.0	23.0
+Official-12	10	B3 raw	Water + RGB	190	23	194	23		0	equal_units		
+Official-12	10	B3 smoothed	Water + Lab	192	23	196	23		0	equal_units		
+Official-12	10	B3 smoothed	RGB	192	23	167	22	B3 smoothed	1	joint_gain	0.0	25.0
+Official-12	10	B3 smoothed	Water + RGB	192	23	194	23		0	equal_units		
+Official-12	10	Water + Lab	RGB	196	23	167	22	Water + Lab	1	joint_gain	0.0	29.0
+Official-12	10	Water + Lab	Water + RGB	196	23	194	23		0	equal_units		
+Official-12	10	RGB	Water + RGB	167	22	194	23	Water + RGB	1	joint_gain	0.0	27.0
+Official-12 (no Steinhatchee)	5	Water	B3 raw	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	Water	B3 smoothed	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	Water	Water + Lab	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	Water	RGB	12	4	7	3	Water	1	joint_gain	0.0	5.0
+Official-12 (no Steinhatchee)	5	Water	Water + RGB	12	4	11	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	B3 raw	B3 smoothed	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	B3 raw	Water + Lab	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	B3 raw	RGB	12	4	7	3	B3 raw	1	joint_gain	0.0	5.0
+Official-12 (no Steinhatchee)	5	B3 raw	Water + RGB	12	4	11	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	B3 smoothed	Water + Lab	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	B3 smoothed	RGB	12	4	7	3	B3 smoothed	1	joint_gain	0.0	5.0
+Official-12 (no Steinhatchee)	5	B3 smoothed	Water + RGB	12	4	11	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	Water + Lab	RGB	12	4	7	3	Water + Lab	1	joint_gain	0.0	5.0
+Official-12 (no Steinhatchee)	5	Water + Lab	Water + RGB	12	4	11	4		0	equal_units		
+Official-12 (no Steinhatchee)	5	RGB	Water + RGB	7	3	11	4	Water + RGB	1	joint_gain	0.0	4.0
+Official-12 (no Steinhatchee)	10	Water	B3 raw	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	Water	B3 smoothed	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	Water	Water + Lab	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	Water	RGB	12	4	8	3	Water	1	joint_gain	0.0	4.0
+Official-12 (no Steinhatchee)	10	Water	Water + RGB	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	B3 raw	B3 smoothed	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	B3 raw	Water + Lab	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	B3 raw	RGB	12	4	8	3	B3 raw	1	joint_gain	0.0	4.0
+Official-12 (no Steinhatchee)	10	B3 raw	Water + RGB	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	B3 smoothed	Water + Lab	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	B3 smoothed	RGB	12	4	8	3	B3 smoothed	1	joint_gain	0.0	4.0
+Official-12 (no Steinhatchee)	10	B3 smoothed	Water + RGB	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	Water + Lab	RGB	12	4	8	3	Water + Lab	1	joint_gain	0.0	4.0
+Official-12 (no Steinhatchee)	10	Water + Lab	Water + RGB	12	4	12	4		0	equal_units		
+Official-12 (no Steinhatchee)	10	RGB	Water + RGB	8	3	12	4	Water + RGB	1	joint_gain	0.0	4.0

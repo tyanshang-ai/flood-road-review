@@ -1,0 +1,41 @@
+event	evidence_stage	budget_percent	method	n_eligible	n_units_total	slots	hits	units_hit	units_flooded_denom	partial_hits	partial_total	total_flood_hits	total_flood_total	ap_full	ap_partial_vs_nonflood	ap_total_vs_nonflood
+Laura	development_event_held_out	5	Water	1837	115	92	64	11	11	29	29	35	41	0.862005	0.891315	0.733454
+Laura	development_event_held_out	10	Water	1837	115	184	65	11	11	29	29	36	41	0.862005	0.891315	0.733454
+Laura	development_event_held_out	5	B3 raw	1837	115	92	65	11	11	29	29	36	41	0.893060	0.932366	0.802993
+Laura	development_event_held_out	10	B3 raw	1837	115	184	65	11	11	29	29	36	41	0.893060	0.932366	0.802993
+Laura	development_event_held_out	5	B3 smoothed	1837	115	92	64	11	11	28	29	36	41	0.887159	0.906023	0.799505
+Laura	development_event_held_out	10	B3 smoothed	1837	115	184	65	11	11	29	29	36	41	0.887159	0.906023	0.799505
+Laura	development_event_held_out	5	Water + Lab	1837	115	92	64	11	11	28	29	36	41	0.880413	0.870266	0.797747
+Laura	development_event_held_out	10	Water + Lab	1837	115	184	66	11	11	28	29	38	41	0.880413	0.870266	0.797747
+Laura	development_event_held_out	5	Water + L*	1837	115	92	64	11	11	28	29	36	41	0.911374	0.920766	0.840987
+Laura	development_event_held_out	10	Water + L*	1837	115	184	67	11	11	29	29	38	41	0.911374	0.920766	0.840987
+Ida	development_event_held_out	5	Water	1974	122	99	85	17	46	18	100	67	406	0.777919	0.380473	0.761237
+Ida	development_event_held_out	10	Water	1974	122	198	171	24	46	23	100	148	406	0.777919	0.380473	0.761237
+Ida	development_event_held_out	5	B3 raw	1974	122	99	99	20	46	6	100	93	406	0.889944	0.533252	0.894541
+Ida	development_event_held_out	10	B3 raw	1974	122	198	197	25	46	12	100	185	406	0.889944	0.533252	0.894541
+Ida	development_event_held_out	5	B3 smoothed	1974	122	99	99	18	46	6	100	93	406	0.895938	0.533860	0.904490
+Ida	development_event_held_out	10	B3 smoothed	1974	122	198	197	21	46	10	100	187	406	0.895938	0.533860	0.904490
+Ida	development_event_held_out	5	Water + Lab	1974	122	99	98	18	46	4	100	94	406	0.906703	0.558654	0.909902
+Ida	development_event_held_out	10	Water + Lab	1974	122	198	195	24	46	9	100	186	406	0.906703	0.558654	0.909902
+Ida	development_event_held_out	5	Water + L*	1974	122	99	99	18	46	8	100	91	406	0.882819	0.537983	0.889111
+Ida	development_event_held_out	10	Water + L*	1974	122	198	195	24	46	18	100	177	406	0.882819	0.537983	0.889111
+Ian	development_event_held_out	5	Water	7413	898	371	118	22	24	115	120	3	6	0.786629	0.809540	0.011400
+Ian	development_event_held_out	10	Water	7413	898	742	122	23	24	119	120	3	6	0.786629	0.809540	0.011400
+Ian	development_event_held_out	5	B3 raw	7413	898	371	119	22	24	116	120	3	6	0.801428	0.818614	0.031384
+Ian	development_event_held_out	10	B3 raw	7413	898	742	123	24	24	119	120	4	6	0.801428	0.818614	0.031384
+Ian	development_event_held_out	5	B3 smoothed	7413	898	371	118	21	24	115	120	3	6	0.809030	0.827960	0.021240
+Ian	development_event_held_out	10	B3 smoothed	7413	898	742	124	24	24	119	120	5	6	0.809030	0.827960	0.021240
+Ian	development_event_held_out	5	Water + Lab	7413	898	371	121	23	24	115	120	6	6	0.872115	0.875879	0.381511
+Ian	development_event_held_out	10	Water + Lab	7413	898	742	122	23	24	116	120	6	6	0.872115	0.875879	0.381511
+Ian	development_event_held_out	5	Water + L*	7413	898	371	114	18	24	108	120	6	6	0.474759	0.459029	0.105981
+Ian	development_event_held_out	10	Water + L*	7413	898	742	122	23	24	116	120	6	6	0.474759	0.459029	0.105981
+Harvey	frozen_historical	5	Water	2960	333	148	145	54	117	74	318	71	785	0.951017	0.916908	0.919710
+Harvey	frozen_historical	10	Water	2960	333	296	287	84	117	131	318	156	785	0.951017	0.916908	0.919710
+Harvey	frozen_historical	5	B3 raw	2960	333	148	141	53	117	95	318	46	785	0.931070	0.898267	0.878336
+Harvey	frozen_historical	10	B3 raw	2960	333	296	275	73	117	149	318	126	785	0.931070	0.898267	0.878336
+Harvey	frozen_historical	5	B3 smoothed	2960	333	148	142	43	117	96	318	46	785	0.932534	0.900228	0.879108
+Harvey	frozen_historical	10	B3 smoothed	2960	333	296	273	65	117	151	318	122	785	0.932534	0.900228	0.879108
+Harvey	frozen_historical	5	Water + Lab	2960	333	148	140	39	117	129	318	11	785	0.903141	0.922703	0.801117
+Harvey	frozen_historical	10	Water + Lab	2960	333	296	280	63	117	215	318	65	785	0.903141	0.922703	0.801117
+Harvey	post_hoc_source_fit	5	Water + L*	2960	333	148	148	50	117	64	318	84	785	0.977830	0.958060	0.965749
+Harvey	post_hoc_source_fit	10	Water + L*	2960	333	296	295	73	117	118	318	177	785	0.977830	0.958060	0.965749

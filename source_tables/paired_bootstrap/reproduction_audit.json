@@ -1,0 +1,285 @@
+{
+  "protocol": "README.md",
+  "n_bootstrap_draws": 5000,
+  "event_seeds": {
+    "Laura": 202612031,
+    "Ida": 202612032,
+    "Ian": 202612033,
+    "Harvey": 202612034
+  },
+  "software_versions": {
+    "python": "3.12.2",
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit_learn": "1.4.2"
+  },
+  "synthetic_repeated_unit_test": {
+    "case1_repeated_unit_dedup": {
+      "hits_5": 2,
+      "units_5": 2,
+      "p_hits_5": 2,
+      "t_hits_5": 0,
+      "hits_10": 3,
+      "units_10": 2,
+      "p_hits_10": 3,
+      "t_hits_10": 0,
+      "ap_full": 1.0,
+      "ap_partial": 1.0,
+      "ap_total": 1.0
+    },
+    "case2_boundary_copy_split": {
+      "hits_5": 0,
+      "units_5": 0,
+      "p_hits_5": 0,
+      "t_hits_5": 0,
+      "hits_10": 1,
+      "units_10": 1,
+      "p_hits_10": 1,
+      "t_hits_10": 0,
+      "ap_full": 0.5,
+      "ap_partial": 0.5,
+      "ap_total": null
+    },
+    "status": "PASSED"
+  },
+  "ian_total_flood_zero_draw_check": {
+    "sanibel_units_total": 60,
+    "sanibel_total_flood_units": 2,
+    "sanibel_total_flood_segments_per_unit": [
+      4,
+      2
+    ],
+    "theoretical_zero_prob": 0.130799,
+    "observed_zero_draws": 678,
+    "observed_zero_rate": 0.1356
+  },
+  "events": {
+    "Laura": {
+      "seed": 202612031,
+      "n_eligible_orig": 1837,
+      "n_units_total": 115,
+      "n_units_flooded": 11,
+      "n_partial_orig": 29,
+      "n_total_flood_orig": 41,
+      "draw_N_summary": {
+        "min": 1464,
+        "median": 1835.0,
+        "max": 2242
+      },
+      "draws_zero_any_pos": 0,
+      "draws_zero_partial": 0,
+      "draws_zero_total_flood": 2,
+      "draws_zero_total_flood_rate": 0.0004,
+      "bruteforce_crosschecks": 25,
+      "bruteforce_max_ap_err": 3.3306690738754696e-16,
+      "orthos": [
+        {
+          "orthomosaic": "0827-A-01",
+          "n_segments": 1580,
+          "n_units_total": 92,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "0827-B-02",
+          "n_segments": 257,
+          "n_units_total": 23,
+          "n_units_pos": 11,
+          "n_units_partial": 8,
+          "n_units_total_flood": 7,
+          "n_partial": 29,
+          "n_total_flood": 41
+        }
+      ],
+      "elapsed_sec": 3.01
+    },
+    "Ida": {
+      "seed": 202612032,
+      "n_eligible_orig": 1974,
+      "n_units_total": 122,
+      "n_units_flooded": 46,
+      "n_partial_orig": 100,
+      "n_total_flood_orig": 406,
+      "draw_N_summary": {
+        "min": 1436,
+        "median": 1969.0,
+        "max": 2744
+      },
+      "draws_zero_any_pos": 0,
+      "draws_zero_partial": 0,
+      "draws_zero_total_flood": 0,
+      "draws_zero_total_flood_rate": 0.0,
+      "bruteforce_crosschecks": 25,
+      "bruteforce_max_ap_err": 3.3306690738754696e-16,
+      "orthos": [
+        {
+          "orthomosaic": "20210831-LA-DIV-01",
+          "n_segments": 1974,
+          "n_units_total": 122,
+          "n_units_pos": 46,
+          "n_units_partial": 31,
+          "n_units_total_flood": 32,
+          "n_partial": 100,
+          "n_total_flood": 406
+        }
+      ],
+      "elapsed_sec": 3.76
+    },
+    "Ian": {
+      "seed": 202612033,
+      "n_eligible_orig": 7413,
+      "n_units_total": 898,
+      "n_units_flooded": 24,
+      "n_partial_orig": 120,
+      "n_total_flood_orig": 6,
+      "draw_N_summary": {
+        "min": 6438,
+        "median": 7409.0,
+        "max": 8380
+      },
+      "draws_zero_any_pos": 0,
+      "draws_zero_partial": 0,
+      "draws_zero_total_flood": 678,
+      "draws_zero_total_flood_rate": 0.1356,
+      "bruteforce_crosschecks": 25,
+      "bruteforce_max_ap_err": 3.3306690738754696e-16,
+      "orthos": [
+        {
+          "orthomosaic": "1001-San-Carlos-Island",
+          "n_segments": 1597,
+          "n_units_total": 219,
+          "n_units_pos": 4,
+          "n_units_partial": 4,
+          "n_units_total_flood": 0,
+          "n_partial": 8,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Boca-Grande.4",
+          "n_segments": 1230,
+          "n_units_total": 135,
+          "n_units_pos": 2,
+          "n_units_partial": 2,
+          "n_units_total_flood": 0,
+          "n_partial": 12,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Boca-Grande.5",
+          "n_segments": 1609,
+          "n_units_total": 139,
+          "n_units_pos": 16,
+          "n_units_partial": 16,
+          "n_units_total_flood": 0,
+          "n_partial": 100,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Boca-Grande.6",
+          "n_segments": 529,
+          "n_units_total": 37,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Ft-Myers-Beach-LCSO",
+          "n_segments": 2045,
+          "n_units_total": 308,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "1002-Sanibel-Causeway-North",
+          "n_segments": 403,
+          "n_units_total": 60,
+          "n_units_pos": 2,
+          "n_units_partial": 0,
+          "n_units_total_flood": 2,
+          "n_partial": 0,
+          "n_total_flood": 6
+        }
+      ],
+      "elapsed_sec": 7.98
+    },
+    "Harvey": {
+      "seed": 202612034,
+      "n_eligible_orig": 2960,
+      "n_units_total": 333,
+      "n_units_flooded": 117,
+      "n_partial_orig": 318,
+      "n_total_flood_orig": 785,
+      "draw_N_summary": {
+        "min": 2349,
+        "median": 2955.0,
+        "max": 3629
+      },
+      "draws_zero_any_pos": 0,
+      "draws_zero_partial": 0,
+      "draws_zero_total_flood": 0,
+      "draws_zero_total_flood_rate": 0.0,
+      "bruteforce_crosschecks": 25,
+      "bruteforce_max_ap_err": 2.220446049250313e-16,
+      "orthos": [
+        {
+          "orthomosaic": "090302-Pecan-Grove-Levee",
+          "n_segments": 1435,
+          "n_units_total": 188,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "090401-DMS-Assessment-Westpark",
+          "n_segments": 115,
+          "n_units_total": 5,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "090402-DMS-Assessment-Sienna-Village",
+          "n_segments": 177,
+          "n_units_total": 18,
+          "n_units_pos": 0,
+          "n_units_partial": 0,
+          "n_units_total_flood": 0,
+          "n_partial": 0,
+          "n_total_flood": 0
+        },
+        {
+          "orthomosaic": "090403-Lancaster-Canyon-Gate",
+          "n_segments": 1233,
+          "n_units_total": 122,
+          "n_units_pos": 117,
+          "n_units_partial": 58,
+          "n_units_total_flood": 89,
+          "n_partial": 318,
+          "n_total_flood": 785
+        }
+      ],
+      "elapsed_sec": 5.01
+    }
+  },
+  "score_file": "four_hurricane_full_scores.tsv.gz",
+  "score_file_sha256": "8c005a1bb11a76a7cfd3ea3b418101d16bd3028941be9fe67b6567430ac578e5",
+  "total_elapsed_sec": 19.83,
+  "verified_tables": {
+    "point_estimates_5pct_10pct.tsv": "9c50f39625a724c220df7af40acce0b67b29926e3f6765a4793f64646a5852b9",
+    "paired_diffs_vs_water_5pct.tsv": "14d5977799cdab32ece389e099f565b6ccbc4c0bff99ae9d445f30cd1663d5b7",
+    "paired_diffs_vs_water_10pct.tsv": "7a7b66428bf1db851d8aa1def72c4410de3f0f5e3442b2e58099617e33e239d4",
+    "single_method_bootstrap_ci.tsv": "4e38a7f4934a56aa08843c9e15c67cadf26d399a93fe83ca1b98a4ea0fd38956"
+  }
+}

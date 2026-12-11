@@ -1,0 +1,27 @@
+pool	budget_pct	N_eval	K	N_pos	N_partial	N_total	pos_U2_total	method	hits	precision_at_K	pos_U2_covered	partial_hits	total_hits	AP
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	Water	12	0.857143	3	11	1	0.713934
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	Water	22	0.785714	3	21	1	0.713934
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	B3 raw	13	0.928571	3	13	0	0.829202
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	B3 raw	26	0.928571	5	26	0	0.829202
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	B3 smoothed	13	0.928571	3	13	0	0.824937
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	B3 smoothed	26	0.928571	3	26	0	0.824937
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	Water + Lab	13	0.928571	3	12	1	0.86408
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	Water + Lab	27	0.964286	3	26	1	0.86408
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	RGB	14	1.0	6	12	2	0.797993
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	RGB	25	0.892857	9	17	8	0.797993
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	Water + RGB	12	0.857143	4	11	1	0.739847
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	Water + RGB	23	0.821429	5	20	3	0.739847
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	Water + L*	12	0.857143	2	12	0	0.830208
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	Water + L*	26	0.928571	3	26	0	0.830208
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	RGB (s42)	14	1.0	7	11	3	0.855003
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	RGB (s42)	26	0.928571	9	15	11	0.855003
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	Water + RGB (s42)	11	0.785714	5	11	0	0.781412
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	Water + RGB (s42)	25	0.892857	7	19	6	0.781412
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	RGB (s43)	13	0.928571	6	9	4	0.807932
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	RGB (s43)	25	0.892857	8	17	8	0.807932
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	Water + RGB (s43)	11	0.785714	4	10	1	0.74434
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	Water + RGB (s43)	23	0.821429	7	20	3	0.74434
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	RGB (s44)	10	0.714286	5	8	2	0.685555
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	RGB (s44)	19	0.678571	7	16	3	0.685555
+Drop_max_pos_block(Hatteras_G45_22)	5	274	14	186	147	39	29	Water + RGB (s44)	7	0.5	3	6	1	0.677816
+Drop_max_pos_block(Hatteras_G45_22)	10	274	28	186	147	39	29	Water + RGB (s44)	19	0.678571	4	18	1	0.677816

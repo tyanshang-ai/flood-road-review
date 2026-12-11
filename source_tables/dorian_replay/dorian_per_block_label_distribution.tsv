@@ -1,0 +1,5 @@
+site	block_id	n_unfiltered	n_unreadable	n_readable	n_dry	n_partial	n_total	n_flood_pos
+Hatteras	Hatteras_G45_22	100	0	100	12	87	1	88
+Hatteras	Hatteras_G54_34	100	7	93	59	33	1	34
+Ocracoke	Ocracoke_G11_5	100	2	98	22	73	3	76
+Ocracoke	Ocracoke_G11_6	100	17	83	7	41	35	76

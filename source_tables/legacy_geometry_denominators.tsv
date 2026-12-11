@@ -1,0 +1,5 @@
+scope	population	method	N	pos	TP	FP	FN	alerts
+official_test/raw	full_15940	Vis_plus_WaterBuf_Equal	15940	199	79	235	120	314
+official_test/raw	full_15940	CS_PoE_Equal	15940	199	99	303	100	402
+official_test/raw	common_inter_15752	Vis_plus_WaterBuf_Equal	15752	197	78	233	119	311
+official_test/raw	common_inter_15752	CS_PoE_Equal	15752	197	98	301	99	399

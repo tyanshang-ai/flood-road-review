@@ -1,0 +1,225 @@
+{
+  "study": "Third-review revision: same-scale learned RGB baseline, frozen candidate membership",
+  "table": "R02_segment_ids.tsv.gz",
+  "pool_order": [
+    "Laura",
+    "Ida",
+    "Ian",
+    "Harvey",
+    "Official-12"
+  ],
+  "columns": [
+    "pool",
+    "ortho",
+    "seg_id",
+    "in_six_training_images"
+  ],
+  "row_order": "pool_order, ortho, then seg_id (lexicographic)",
+  "id_set_sha256_recipe": "Sort unique seg_id strings lexicographically. Encode concatenated IDs in UTF-8, one LF after each ID including the last. SHA-256, lowercase hexadecimal.",
+  "budget_policy": "ceil(q * pool size) for q = 5% and 10%",
+  "all_rows": 30124,
+  "hurricane_rows": 14184,
+  "official_rows": 15940,
+  "all_ids_sha256": "c3c744de284b4cfe2e4bef2ef3fc192a7d02fb323f053229c9f2158caf90e016",
+  "training_images": [
+    "0827-B-02",
+    "1001-San-Carlos-Island",
+    "1002-Boca-Grande.5",
+    "1002-Boca-Grande.6",
+    "1002-Sanibel-Causeway-North",
+    "20210831-LA-DIV-01"
+  ],
+  "training_segments": 6369,
+  "full_training_ids_sha256": "60c660b12935f797ebb1bbb85d4eb187ac6bae0d72fbd13fe668b49bcb5a781b",
+  "pools": {
+    "Laura": {
+      "n": 1837,
+      "k5": 92,
+      "k10": 184,
+      "id_set_sha256": "34ba5f0cca29769ea0ad42055270fbd8f44a66cea66d4c04c3d6c4b29acc4ae1",
+      "images": {
+        "0827-A-01": 1580,
+        "0827-B-02": 257
+      }
+    },
+    "Ida": {
+      "n": 1974,
+      "k5": 99,
+      "k10": 198,
+      "id_set_sha256": "606166ffd362e7e99e9d92afc0a22e51d9c8ea47910adeb439eb7e24d4a3acca",
+      "images": {
+        "20210831-LA-DIV-01": 1974
+      }
+    },
+    "Ian": {
+      "n": 7413,
+      "k5": 371,
+      "k10": 742,
+      "id_set_sha256": "a6aabc68372510ca85e2d62c4c3545c836e7840ff58e6c378e04dab28410fe90",
+      "images": {
+        "1001-San-Carlos-Island": 1597,
+        "1002-Boca-Grande.4": 1230,
+        "1002-Boca-Grande.5": 1609,
+        "1002-Boca-Grande.6": 529,
+        "1002-Ft-Myers-Beach-LCSO": 2045,
+        "1002-Sanibel-Causeway-North": 403
+      }
+    },
+    "Harvey": {
+      "n": 2960,
+      "k5": 148,
+      "k10": 296,
+      "id_set_sha256": "64496adc8e1ae2afedc314c5db0d78e269cb0ccc72913ed2cc71076190748603",
+      "images": {
+        "090302-Pecan-Grove-Levee": 1435,
+        "090401-DMS-Assessment-Westpark": 115,
+        "090402-DMS-Assessment-Sienna-Village": 177,
+        "090403-Lancaster-Canyon-Gate": 1233
+      }
+    },
+    "Official-12": {
+      "n": 15940,
+      "k5": 797,
+      "k10": 1594,
+      "id_set_sha256": "60e02934a211aca87ee966e64d2548800fce6b6c253733890dc58c43cc8cd405",
+      "images": {
+        "05-08-2020-MussettBayouFire-01": 412,
+        "05-08-2020-MussettBayouFire-NorthOf98": 341,
+        "05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr": 194,
+        "05-08-2020-MussettBayouFire-SouthOf98-DelbertLn": 72,
+        "05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove": 119,
+        "10132018-MexicoBeach": 1536,
+        "10142018-MexicoBeach": 2525,
+        "20211213-Candle-Factory-AO": 1833,
+        "20211214-Mayfield": 5307,
+        "20211215-Russelville-Middle": 587,
+        "20230830-SteinhatcheeRiver": 2315,
+        "20230831-Jena-SteinhatcheeRiverSouth": 699
+      }
+    }
+  },
+  "folds": {
+    "holdout_Laura": {
+      "training_image_names": [
+        "1001-San-Carlos-Island",
+        "1002-Boca-Grande.5",
+        "1002-Boca-Grande.6",
+        "1002-Sanibel-Causeway-North",
+        "20210831-LA-DIV-01"
+      ],
+      "train_n": 6112,
+      "train_id_set_sha256": "5fd2a126d8557c889c153c60eb2495fc8ecb5df352d2f54edd6b0ff0bafd40c6",
+      "eval_pools": [
+        "Laura"
+      ],
+      "eval_union_id_set_sha256": "34ba5f0cca29769ea0ad42055270fbd8f44a66cea66d4c04c3d6c4b29acc4ae1",
+      "train_eval_shared_segments": 0,
+      "train_eval_shared_images": 0
+    },
+    "holdout_Ida": {
+      "training_image_names": [
+        "0827-B-02",
+        "1001-San-Carlos-Island",
+        "1002-Boca-Grande.5",
+        "1002-Boca-Grande.6",
+        "1002-Sanibel-Causeway-North"
+      ],
+      "train_n": 4395,
+      "train_id_set_sha256": "72f18e2e02c06700640b44e93b1421c2a0b9cdfe7246180785f4849c474a78d9",
+      "eval_pools": [
+        "Ida"
+      ],
+      "eval_union_id_set_sha256": "606166ffd362e7e99e9d92afc0a22e51d9c8ea47910adeb439eb7e24d4a3acca",
+      "train_eval_shared_segments": 0,
+      "train_eval_shared_images": 0
+    },
+    "holdout_Ian": {
+      "training_image_names": [
+        "0827-B-02",
+        "20210831-LA-DIV-01"
+      ],
+      "train_n": 2231,
+      "train_id_set_sha256": "8049ab17015567be03463d77c81f53c86f411f8c2ad8bef50cf6f8938dbcec91",
+      "eval_pools": [
+        "Ian"
+      ],
+      "eval_union_id_set_sha256": "a6aabc68372510ca85e2d62c4c3545c836e7840ff58e6c378e04dab28410fe90",
+      "train_eval_shared_segments": 0,
+      "train_eval_shared_images": 0
+    },
+    "fit_all_six": {
+      "training_image_names": [
+        "0827-B-02",
+        "1001-San-Carlos-Island",
+        "1002-Boca-Grande.5",
+        "1002-Boca-Grande.6",
+        "1002-Sanibel-Causeway-North",
+        "20210831-LA-DIV-01"
+      ],
+      "train_n": 6369,
+      "train_id_set_sha256": "60c660b12935f797ebb1bbb85d4eb187ac6bae0d72fbd13fe668b49bcb5a781b",
+      "eval_pools": [
+        "Harvey",
+        "Official-12"
+      ],
+      "eval_union_id_set_sha256": "17fd9684baa414f538685219ff6edc4a733d0ea6d302b7827caeb73d78847148",
+      "train_eval_shared_segments": 0,
+      "train_eval_shared_images": 0
+    }
+  },
+  "cross_checks": {
+    "globally_unique_ids": true,
+    "train_eval_overlaps_checked_on": [
+      "seg_id",
+      "ortho"
+    ],
+    "development_scores_match_round6_full_unlabeled_feature_ids": true,
+    "official_ids_and_image_membership_match_original_unlabeled_candidate_manifest_and_published_frozen_scores": true,
+    "dev_and_harvey_and_official_score_hashes_match_their_lock_manifests": true,
+    "label_files_or_target_labels_read": false
+  },
+  "official_sensitivity": {
+    "exclude_ortho": "20230830-SteinhatcheeRiver",
+    "n": 13625,
+    "k5": 682,
+    "k10": 1363,
+    "id_set_sha256": "0f3d00033ce2604dda39ddf4f001dbf673c7ee1810cf11a6435fbe55ab9183f1",
+    "images": {
+      "05-08-2020-MussettBayouFire-01": 412,
+      "05-08-2020-MussettBayouFire-NorthOf98": 341,
+      "05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr": 194,
+      "05-08-2020-MussettBayouFire-SouthOf98-DelbertLn": 72,
+      "05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove": 119,
+      "10132018-MexicoBeach": 1536,
+      "10142018-MexicoBeach": 2525,
+      "20211213-Candle-Factory-AO": 1833,
+      "20211214-Mayfield": 5307,
+      "20211215-Russelville-Middle": 587,
+      "20230831-Jena-SteinhatcheeRiverSouth": 699
+    }
+  },
+  "sources_sha256": {
+    "manuscript_jstars_budget/source_tables/official_replay/frozen_scores.csv.gz": "d77401b0e43f19ebcd40af38161f8fe94153a0691f3cc841856efcae710994f1",
+    "road_budget_joint_probe/external_review_20261203/r1_official12_frozen_verify/official12_candidates_nolabel.csv": "764902b5c99d6775bfae505ca97142be6d5b81c6c52b50160df1b18f636b6244",
+    "road_budget_joint_probe/external_review_20261203/r1_official12_frozen_verify/stage1_locked_manifest.json": "9c09f4b656e36910907662fa12e0fb068bd00621e59e17f9fba826ee680b6556",
+    "road_budget_joint_probe/external_review_20261203/r1_official12_frozen_verify/stage1_locked_scores_nolabel.csv": "e466fbc96997c07ce18ad75c0366059d0a7bf931a28f34a0b8b67dc7a7425d30",
+    "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/0827-A-01/color_features_nolabel.csv": "41f90dfc09ddf5d52cddbaef5a6969c3d6bb072b82c2ddc18cb800e467ec76c0",
+    "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/0827-B-02/color_features_nolabel.csv": "e7cc4ce8a791d097713e8b5a0e8ff17709f69d310531ef4b254efa0ee034a69b",
+    "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1001-San-Carlos-Island/color_features_nolabel.csv": "a9e5520dc1d431fabf9f7481f17b130eeff4b67cc2906aec061d2ecea162264c",
+    "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Boca-Grande.4/color_features_nolabel.csv": "fe6e74b268278924e036ffbdc7f984b2c1d096e6cdcc5ffd3bdf9edc95d8a609",
+    "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Boca-Grande.5/color_features_nolabel.csv": "e69a93c8c326cf7bc5cf47816e7012543c3eb97feda3c702a035d570a2832ada",
+    "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Boca-Grande.6/color_features_nolabel.csv": "7357f75dbbd03fe3364a077695925d27324828a11cb8ebc3d6fe7f22a8dda2f3",
+    "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Ft-Myers-Beach-LCSO/color_features_nolabel.csv": "3ba8dbf980e4a011225201308e1c33b4be85b66398356c8d1f276ca5f0236b38",
+    "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/1002-Sanibel-Causeway-North/color_features_nolabel.csv": "a0599d348879c11eb0dd100f982491934d2b6d9cfc5072e22f7a93a9b9a02fd3",
+    "road_budget_joint_probe/round6_target_color_fullpool/ortho_data/20210831-LA-DIV-01/color_features_nolabel.csv": "cabf772c8386a9a9c02264b0f4e853a8a544b7838e892995222fcd9ab57c033e",
+    "road_budget_joint_probe/round7_direct_covariance/Hurricane_Ian_scores.npz": "0731e2055f0915090b39c575d0ef71dfcfaec41135e8348629ea7b3895f1cc96",
+    "road_budget_joint_probe/round7_direct_covariance/Hurricane_Ida_scores.npz": "6b02c4a93a302e5653b319164bc55b4d24e3a1de5c3b59ae334b2d4e954843f7",
+    "road_budget_joint_probe/round7_direct_covariance/Hurricane_Laura_scores.npz": "08b02404d1cbd5cecad560e2923adcbe73572804f89778b4fcc79c0e3ae36bab",
+    "road_budget_joint_probe/round7_direct_covariance/development_score_hashes.json": "88e7fbcc23fc52a76f47dd2358c500e984a6c44d3d92217e6a02b291c4b53108",
+    "road_budget_joint_probe/round7_direct_covariance/frozen_six_for_harvey.json": "f1c7b7c12a42f59d1f3cb4d08b6428f802b4091b7924b8e8dcf992f66db10286",
+    "road_budget_joint_probe/round8_harvey_frozen_verify/stage1_locked_manifest.json": "0fcaa9f2358485824bad17d8d4af39e608303e47b7f23d9ad03ff161a59904ab",
+    "road_budget_joint_probe/round8_harvey_frozen_verify/stage1_locked_scores_nolabel.csv": "b125c08195eaa174afb6f5aa959d3d9af38cb467b12666938aa5e626fcdcbce5"
+  },
+  "tsv_sha256": "2c2e96cc8323362ad95f1fb9a0639559526b31f1e2fdcde3b2411aba83bf2d69",
+  "compressed_file_sha256": "a11adf2115a3275e0251e869cc196a5d15fcd684fc6baaed05e343bcb4dc739a"
+}

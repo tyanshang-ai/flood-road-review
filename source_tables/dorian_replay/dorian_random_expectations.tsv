@@ -1,0 +1,3 @@
+budget_pct	N	K	positives	prevalence	expected_hits	expected_units	expected_partial_hits	expected_total_hits	expected_AP
+5	374	19	274	0.732620	13.919786	9.319658	11.887701	2.032086	0.736565
+10	374	38	274	0.732620	27.839572	14.201004	23.775401	4.064171	0.736565

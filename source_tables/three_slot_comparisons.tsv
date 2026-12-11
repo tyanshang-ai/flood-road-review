@@ -1,0 +1,16 @@
+event	grid	method	eligible	slots	hits	units	units_ge2	gained_units	lost_units	grid100	source_rule	source_path
+Ian	native	new units	7413	371	119	22	13	0	0	NA	three_previously_unselected_units	road_budget_joint_probe/three_event_rank_swap_comparison.tsv
+Ian	native	next three	7413	371	119	22	13	0	0	NA	next_three_by_risk_post_hoc	road_budget_joint_probe/three_event_rank_swap_comparison.tsv
+Ian	native	original	7413	371	119	22	13	0	0	NA	original	road_budget_joint_probe/three_event_rank_swap_comparison.tsv
+Ida	0.20 m	new units	1974	99	85	19	13	3	1	22	E1	road_budget_joint_probe/round4_ida_metric_recheck/metric_summary.tsv
+Ida	0.20 m	next three	1974	99	85	17	13	0	0	23	rank_only	road_budget_joint_probe/round4_ida_metric_recheck/metric_summary.tsv
+Ida	0.20 m	original	1974	99	85	17	14	0	0	23	E0	road_budget_joint_probe/round4_ida_metric_recheck/metric_summary.tsv
+Ida	native	new units	1974	99	94	19	14	2	0	NA	three_previously_unselected_units	road_budget_joint_probe/three_event_rank_swap_comparison.tsv
+Ida	native	next three	1974	99	94	18	14	1	0	NA	next_three_by_risk_post_hoc	road_budget_joint_probe/three_event_rank_swap_comparison.tsv
+Ida	native	original	1974	99	95	17	14	0	0	NA	original	road_budget_joint_probe/three_event_rank_swap_comparison.tsv
+Laura	0.20 m	new units	1837	92	64	11	10	0	0	10	E1	road_budget_joint_probe/round3_laura_metric_recheck/metric_summary.tsv
+Laura	0.20 m	next three	1837	92	64	11	10	0	0	10	rank_only	road_budget_joint_probe/round3_laura_metric_recheck/metric_summary.tsv
+Laura	0.20 m	original	1837	92	64	11	10	0	0	10	E0	road_budget_joint_probe/round3_laura_metric_recheck/metric_summary.tsv
+Laura	native	new units	1837	92	16	5	3	1	0	5	native_common_1837	road_budget_joint_probe/round3_laura_verify/laura_1839_features_nolabel.csv
+Laura	native	next three	1837	92	16	5	3	1	0	5	native_common_1837	road_budget_joint_probe/round3_laura_verify/laura_1839_features_nolabel.csv
+Laura	native	original	1837	92	15	4	3	0	0	5	native_common_1837	road_budget_joint_probe/round3_laura_verify/laura_1839_features_nolabel.csv

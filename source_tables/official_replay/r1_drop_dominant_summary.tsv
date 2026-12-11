@@ -1,0 +1,11 @@
+pool	budget_percent	method	n_eligible	slots	pos_total	hits	vs_water_delta_hits	vs_water_gained_pos	vs_water_lost_pos	u2_hit	u2_denom	orig_line_hit	orig_line_denom	partial_hits	partial_total	total_flood_hits	total_flood_total	dry_ortho_slots	ap_full	ap_partial_vs_nonflood	ap_total_vs_nonflood
+drop_dominant	5	Water	13625	682	12	12	0	0	0	4	4	6	6	4	4	8	8	518	0.209568	0.007055	0.298568
+drop_dominant	5	B3 raw	13625	682	12	12	0	0	0	4	4	6	6	4	4	8	8	534	0.227077	0.013814	0.312567
+drop_dominant	5	B3 smoothed	13625	682	12	12	0	0	0	4	4	6	6	4	4	8	8	530	0.274446	0.008383	0.392769
+drop_dominant	5	Water + Lab	13625	682	12	12	0	0	0	4	4	6	6	4	4	8	8	569	0.434659	0.260422	0.499569
+drop_dominant	5	Water + L*	13625	682	12	12	0	0	0	4	4	6	6	4	4	8	8	561	0.282163	0.008518	0.402649
+drop_dominant	10	Water	13625	1363	12	12	0	0	0	4	4	6	6	4	4	8	8	1078	0.209568	0.007055	0.298568
+drop_dominant	10	B3 raw	13625	1363	12	12	0	0	0	4	4	6	6	4	4	8	8	1070	0.227077	0.013814	0.312567
+drop_dominant	10	B3 smoothed	13625	1363	12	12	0	0	0	4	4	6	6	4	4	8	8	1070	0.274446	0.008383	0.392769
+drop_dominant	10	Water + Lab	13625	1363	12	12	0	0	0	4	4	6	6	4	4	8	8	1155	0.434659	0.260422	0.499569
+drop_dominant	10	Water + L*	13625	1363	12	12	0	0	0	4	4	6	6	4	4	8	8	1101	0.282163	0.008518	0.402649

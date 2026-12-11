@@ -1,0 +1,57 @@
+pool	budget_percent	method	direction	seg_id	event	ortho	u2_edge_id	maj_lbl	water_rank	method_rank
+full_pool	5	B3 raw	gained	20230830-SteinhatcheeRiver|345de858|S13	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_0260f11ad859	Total Flooding	1101	762
+full_pool	5	B3 raw	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S24	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	970	724
+full_pool	5	B3 raw	lost	20230830-SteinhatcheeRiver|143cd6a7|S0	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_143cd6a75dc1	Total Flooding	741	856
+full_pool	5	B3 raw	lost	20230830-SteinhatcheeRiver|42453907|S2	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_42453907ebd1	Total Flooding	158	922
+full_pool	5	B3 raw	lost	20230830-SteinhatcheeRiver|6368bc57|S1	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_6368bc57e680	Total Flooding	635	809
+full_pool	5	B3 raw	lost	20230830-SteinhatcheeRiver|6368bc57|S2	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_6368bc57e680	Total Flooding	698	958
+full_pool	5	B3 smoothed	gained	20230830-SteinhatcheeRiver|50b3c09b|S5	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_50b3c09b3514	Partial Flooding	1169	677
+full_pool	5	B3 smoothed	gained	20230830-SteinhatcheeRiver|50b3c09b|S7	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_50b3c09b3514	Partial Flooding	1220	794
+full_pool	5	B3 smoothed	gained	20230830-SteinhatcheeRiver|50b3c09b|S8	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_50b3c09b3514	Partial Flooding	1105	772
+full_pool	5	B3 smoothed	gained	20230830-SteinhatcheeRiver|b3f0014c|S0	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_1a4361768ab2	Total Flooding	876	529
+full_pool	5	B3 smoothed	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S22	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	804	733
+full_pool	5	B3 smoothed	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S23	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	1125	744
+full_pool	5	B3 smoothed	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S24	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	970	642
+full_pool	5	Water + Lab	gained	10132018-MexicoBeach|53f91e1e|S1	Hurricane Michael	10132018-MexicoBeach	10132018-MexicoBeach|U2_275a6b53ce2b	Partial Flooding	1062	490
+full_pool	5	Water + Lab	gained	10132018-MexicoBeach|57f903e4|S0	Hurricane Michael	10132018-MexicoBeach	10132018-MexicoBeach|U2_275a6b53ce2b	Partial Flooding	1188	315
+full_pool	5	Water + Lab	gained	10132018-MexicoBeach|5fa89c38|S0	Hurricane Michael	10132018-MexicoBeach	10132018-MexicoBeach|U2_275a6b53ce2b	Partial Flooding	998	609
+full_pool	5	Water + Lab	gained	20230830-SteinhatcheeRiver|0260f11a|S2	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_0260f11ad859	Total Flooding	1385	272
+full_pool	5	Water + Lab	gained	20230830-SteinhatcheeRiver|2ec0109f|S0	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_143cd6a75dc1	Total Flooding	1404	689
+full_pool	5	Water + Lab	gained	20230830-SteinhatcheeRiver|345de858|S12	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_0260f11ad859	Total Flooding	1629	747
+full_pool	5	Water + Lab	gained	20230830-SteinhatcheeRiver|345de858|S13	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_0260f11ad859	Total Flooding	1101	542
+full_pool	5	Water + Lab	gained	20230830-SteinhatcheeRiver|3dbf8389|S16	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_3dbf83897e51	Total Flooding	1401	530
+full_pool	5	Water + Lab	gained	20230830-SteinhatcheeRiver|3dbf8389|S20	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_3dbf83897e51	Total Flooding	1100	749
+full_pool	5	Water + Lab	gained	20230830-SteinhatcheeRiver|b3f0014c|S0	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_1a4361768ab2	Total Flooding	876	427
+full_pool	5	Water + Lab	gained	20230830-SteinhatcheeRiver|bd41aaf0|S0	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_143cd6a75dc1	Partial Flooding	825	580
+full_pool	5	Water + Lab	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S22	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	804	319
+full_pool	5	Water + Lab	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S23	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	1125	291
+full_pool	5	Water + Lab	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S24	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	970	289
+full_pool	5	Water + Lab	lost	20230830-SteinhatcheeRiver|6368bc57|S1	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_6368bc57e680	Total Flooding	635	839
+full_pool	5	Water + Lab	lost	20230830-SteinhatcheeRiver|6368bc57|S2	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_6368bc57e680	Total Flooding	698	1087
+full_pool	5	Water + Lab	lost	20230830-SteinhatcheeRiver|99e34b88|S2	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_6368bc57e680	Total Flooding	459	920
+full_pool	5	Water + Lab	lost	20230830-SteinhatcheeRiver|99e34b88|S3	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_6368bc57e680	Total Flooding	320	935
+full_pool	5	Water + L*	gained	20230830-SteinhatcheeRiver|0260f11a|S2	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_0260f11ad859	Total Flooding	1385	467
+full_pool	5	Water + L*	gained	20230830-SteinhatcheeRiver|345de858|S13	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_0260f11ad859	Total Flooding	1101	707
+full_pool	5	Water + L*	gained	20230830-SteinhatcheeRiver|3dbf8389|S16	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_3dbf83897e51	Total Flooding	1401	677
+full_pool	5	Water + L*	gained	20230830-SteinhatcheeRiver|50b3c09b|S5	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_50b3c09b3514	Partial Flooding	1169	741
+full_pool	5	Water + L*	gained	20230830-SteinhatcheeRiver|50b3c09b|S7	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_50b3c09b3514	Partial Flooding	1220	682
+full_pool	5	Water + L*	gained	20230830-SteinhatcheeRiver|50b3c09b|S8	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_50b3c09b3514	Partial Flooding	1105	767
+full_pool	5	Water + L*	gained	20230830-SteinhatcheeRiver|99e34b88|S1	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_6368bc57e680	Total Flooding	798	769
+full_pool	5	Water + L*	gained	20230830-SteinhatcheeRiver|b3f0014c|S0	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_1a4361768ab2	Total Flooding	876	343
+full_pool	5	Water + L*	gained	20230830-SteinhatcheeRiver|bd41aaf0|S0	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_143cd6a75dc1	Partial Flooding	825	779
+full_pool	5	Water + L*	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S22	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	804	436
+full_pool	5	Water + L*	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S23	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	1125	629
+full_pool	5	Water + L*	gained	20230831-Jena-SteinhatcheeRiverSouth|c3a2766d|S24	Hurricane Idalia	20230831-Jena-SteinhatcheeRiverSouth	20230831-Jena-SteinhatcheeRiverSouth|U2_c3a2766d209e	Total Flooding	970	515
+full_pool	5	Water + L*	lost	20230830-SteinhatcheeRiver|6368bc57|S2	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_6368bc57e680	Total Flooding	698	979
+full_pool	10	B3 smoothed	gained	20230830-SteinhatcheeRiver|2ec0109f|S1	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_143cd6a75dc1	Total Flooding	1732	1538
+full_pool	10	B3 smoothed	gained	20230830-SteinhatcheeRiver|50b3c09b|S6	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_50b3c09b3514	Partial Flooding	1741	1231
+full_pool	10	Water + Lab	gained	20230830-SteinhatcheeRiver|2ec0109f|S1	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_143cd6a75dc1	Total Flooding	1732	817
+full_pool	10	Water + Lab	gained	20230830-SteinhatcheeRiver|345de858|S11	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_0260f11ad859	Total Flooding	3785	1164
+full_pool	10	Water + Lab	gained	20230830-SteinhatcheeRiver|345de858|S12	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_0260f11ad859	Total Flooding	1629	747
+full_pool	10	Water + Lab	gained	20230830-SteinhatcheeRiver|3dbf8389|S17	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_3dbf83897e51	Total Flooding	2029	993
+full_pool	10	Water + Lab	gained	20230830-SteinhatcheeRiver|3dbf8389|S18	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_3dbf83897e51	Total Flooding	1861	1119
+full_pool	10	Water + Lab	gained	20230830-SteinhatcheeRiver|50b3c09b|S6	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_50b3c09b3514	Partial Flooding	1741	1374
+full_pool	10	Water + L*	gained	20230830-SteinhatcheeRiver|2ec0109f|S1	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_143cd6a75dc1	Total Flooding	1732	1384
+full_pool	10	Water + L*	gained	20230830-SteinhatcheeRiver|345de858|S12	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_0260f11ad859	Total Flooding	1629	1189
+full_pool	10	Water + L*	gained	20230830-SteinhatcheeRiver|3dbf8389|S17	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_3dbf83897e51	Total Flooding	2029	1099
+full_pool	10	Water + L*	gained	20230830-SteinhatcheeRiver|50b3c09b|S6	Hurricane Idalia	20230830-SteinhatcheeRiver	20230830-SteinhatcheeRiver|U2_50b3c09b3514	Partial Flooding	1741	940

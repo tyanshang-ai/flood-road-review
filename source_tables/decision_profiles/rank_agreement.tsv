@@ -1,0 +1,241 @@
+pool	budget_percent	slots	method_set	metric_x	metric_y	method_pairs	concordant	discordant	tied_x_only	tied_y_only	tied_both	kendall_tau_b
+Laura	5	92	primary_four	hits	units_hit	6	0	0	0	3	3	NA
+Laura	5	92	primary_four	hits	partial_hits	6	2	0	2	1	1	0.577350
+Laura	5	92	primary_four	hits	total_flood_hits	6	1	0	2	2	1	0.333333
+Laura	5	92	primary_four	hits	ap_full	6	3	0	3	0	0	0.707107
+Laura	5	92	primary_four	units_hit	partial_hits	6	0	0	4	0	2	NA
+Laura	5	92	primary_four	units_hit	total_flood_hits	6	0	0	3	0	3	NA
+Laura	5	92	primary_four	units_hit	ap_full	6	0	0	6	0	0	NA
+Laura	5	92	primary_four	partial_hits	total_flood_hits	6	0	2	1	2	1	-0.577350
+Laura	5	92	primary_four	partial_hits	ap_full	6	2	2	2	0	0	0.000000
+Laura	5	92	primary_four	total_flood_hits	ap_full	6	3	0	3	0	0	0.707107
+Laura	5	92	sensitivity_five	hits	units_hit	10	0	0	0	4	6	NA
+Laura	5	92	sensitivity_five	hits	partial_hits	10	3	0	3	1	3	0.612372
+Laura	5	92	sensitivity_five	hits	total_flood_hits	10	1	0	3	3	3	0.250000
+Laura	5	92	sensitivity_five	hits	ap_full	10	3	1	6	0	0	0.316228
+Laura	5	92	sensitivity_five	units_hit	partial_hits	10	0	0	6	0	4	NA
+Laura	5	92	sensitivity_five	units_hit	total_flood_hits	10	0	0	4	0	6	NA
+Laura	5	92	sensitivity_five	units_hit	ap_full	10	0	0	10	0	0	NA
+Laura	5	92	sensitivity_five	partial_hits	total_flood_hits	10	0	3	1	3	3	-0.612372
+Laura	5	92	sensitivity_five	partial_hits	ap_full	10	2	4	4	0	0	-0.258199
+Laura	5	92	sensitivity_five	total_flood_hits	ap_full	10	4	0	6	0	0	0.632456
+Laura	10	184	primary_four	hits	units_hit	6	0	0	0	3	3	NA
+Laura	10	184	primary_four	hits	partial_hits	6	0	3	0	0	3	-1.000000
+Laura	10	184	primary_four	hits	total_flood_hits	6	3	0	0	0	3	1.000000
+Laura	10	184	primary_four	hits	ap_full	6	1	2	3	0	0	-0.235702
+Laura	10	184	primary_four	units_hit	partial_hits	6	0	0	3	0	3	NA
+Laura	10	184	primary_four	units_hit	total_flood_hits	6	0	0	3	0	3	NA
+Laura	10	184	primary_four	units_hit	ap_full	6	0	0	6	0	0	NA
+Laura	10	184	primary_four	partial_hits	total_flood_hits	6	0	3	0	0	3	-1.000000
+Laura	10	184	primary_four	partial_hits	ap_full	6	2	1	3	0	0	0.235702
+Laura	10	184	primary_four	total_flood_hits	ap_full	6	1	2	3	0	0	-0.235702
+Laura	10	184	sensitivity_five	hits	units_hit	10	0	0	0	7	3	NA
+Laura	10	184	sensitivity_five	hits	partial_hits	10	1	3	0	3	3	-0.377964
+Laura	10	184	sensitivity_five	hits	total_flood_hits	10	6	0	0	1	3	0.925820
+Laura	10	184	sensitivity_five	hits	ap_full	10	5	2	3	0	0	0.358569
+Laura	10	184	sensitivity_five	units_hit	partial_hits	10	0	0	4	0	6	NA
+Laura	10	184	sensitivity_five	units_hit	total_flood_hits	10	0	0	6	0	4	NA
+Laura	10	184	sensitivity_five	units_hit	ap_full	10	0	0	10	0	0	NA
+Laura	10	184	sensitivity_five	partial_hits	total_flood_hits	10	0	3	3	1	3	-0.612372
+Laura	10	184	sensitivity_five	partial_hits	ap_full	10	3	1	6	0	0	0.316228
+Laura	10	184	sensitivity_five	total_flood_hits	ap_full	10	4	2	4	0	0	0.258199
+Ida	5	99	primary_four	hits	units_hit	6	4	0	1	1	0	0.800000
+Ida	5	99	primary_four	hits	partial_hits	6	2	3	0	0	1	-0.200000
+Ida	5	99	primary_four	hits	total_flood_hits	6	3	2	0	0	1	0.200000
+Ida	5	99	primary_four	hits	ap_full	6	3	2	1	0	0	0.182574
+Ida	5	99	primary_four	units_hit	partial_hits	6	1	3	1	1	0	-0.400000
+Ida	5	99	primary_four	units_hit	total_flood_hits	6	3	1	1	1	0	0.400000
+Ida	5	99	primary_four	units_hit	ap_full	6	3	2	1	0	0	0.182574
+Ida	5	99	primary_four	partial_hits	total_flood_hits	6	0	5	0	0	1	-1.000000
+Ida	5	99	primary_four	partial_hits	ap_full	6	0	5	1	0	0	-0.912871
+Ida	5	99	primary_four	total_flood_hits	ap_full	6	5	0	1	0	0	0.912871
+Ida	5	99	sensitivity_five	hits	units_hit	10	5	0	2	2	1	0.714286
+Ida	5	99	sensitivity_five	hits	partial_hits	10	3	4	2	0	1	-0.125988
+Ida	5	99	sensitivity_five	hits	total_flood_hits	10	4	3	2	0	1	0.125988
+Ida	5	99	sensitivity_five	hits	ap_full	10	4	3	3	0	0	0.119523
+Ida	5	99	sensitivity_five	units_hit	partial_hits	10	1	5	3	1	0	-0.503953
+Ida	5	99	sensitivity_five	units_hit	total_flood_hits	10	5	1	3	1	0	0.503953
+Ida	5	99	sensitivity_five	units_hit	ap_full	10	5	2	3	0	0	0.358569
+Ida	5	99	sensitivity_five	partial_hits	total_flood_hits	10	0	9	0	0	1	-1.000000
+Ida	5	99	sensitivity_five	partial_hits	ap_full	10	0	9	1	0	0	-0.948683
+Ida	5	99	sensitivity_five	total_flood_hits	ap_full	10	9	0	1	0	0	0.948683
+Ida	10	198	primary_four	hits	units_hit	6	2	2	1	1	0	0.000000
+Ida	10	198	primary_four	hits	partial_hits	6	2	3	1	0	0	-0.182574
+Ida	10	198	primary_four	hits	total_flood_hits	6	4	1	1	0	0	0.547723
+Ida	10	198	primary_four	hits	ap_full	6	3	2	1	0	0	0.182574
+Ida	10	198	primary_four	units_hit	partial_hits	6	3	2	1	0	0	0.182574
+Ida	10	198	primary_four	units_hit	total_flood_hits	6	1	4	1	0	0	-0.547723
+Ida	10	198	primary_four	units_hit	ap_full	6	2	3	1	0	0	-0.182574
+Ida	10	198	primary_four	partial_hits	total_flood_hits	6	1	5	0	0	0	-0.666667
+Ida	10	198	primary_four	partial_hits	ap_full	6	0	6	0	0	0	-1.000000
+Ida	10	198	primary_four	total_flood_hits	ap_full	6	5	1	0	0	0	0.666667
+Ida	10	198	sensitivity_five	hits	units_hit	10	3	3	1	2	1	0.000000
+Ida	10	198	sensitivity_five	hits	partial_hits	10	2	6	2	0	0	-0.447214
+Ida	10	198	sensitivity_five	hits	total_flood_hits	10	7	1	2	0	0	0.670820
+Ida	10	198	sensitivity_five	hits	ap_full	10	6	2	2	0	0	0.447214
+Ida	10	198	sensitivity_five	units_hit	partial_hits	10	4	3	3	0	0	0.119523
+Ida	10	198	sensitivity_five	units_hit	total_flood_hits	10	2	5	3	0	0	-0.358569
+Ida	10	198	sensitivity_five	units_hit	ap_full	10	3	4	3	0	0	-0.119523
+Ida	10	198	sensitivity_five	partial_hits	total_flood_hits	10	1	9	0	0	0	-0.800000
+Ida	10	198	sensitivity_five	partial_hits	ap_full	10	0	10	0	0	0	-1.000000
+Ida	10	198	sensitivity_five	total_flood_hits	ap_full	10	9	1	0	0	0	0.800000
+Ian	5	371	primary_four	hits	units_hit	6	4	0	1	1	0	0.800000
+Ian	5	371	primary_four	hits	partial_hits	6	2	1	0	2	1	0.258199
+Ian	5	371	primary_four	hits	total_flood_hits	6	3	0	0	2	1	0.774597
+Ian	5	371	primary_four	hits	ap_full	6	4	1	1	0	0	0.547723
+Ian	5	371	primary_four	units_hit	partial_hits	6	1	1	1	3	0	0.000000
+Ian	5	371	primary_four	units_hit	total_flood_hits	6	3	0	0	2	1	0.774597
+Ian	5	371	primary_four	units_hit	ap_full	6	3	2	1	0	0	0.182574
+Ian	5	371	primary_four	partial_hits	total_flood_hits	6	0	1	2	2	1	-0.333333
+Ian	5	371	primary_four	partial_hits	ap_full	6	1	2	3	0	0	-0.235702
+Ian	5	371	primary_four	total_flood_hits	ap_full	6	3	0	3	0	0	0.707107
+Ian	5	371	sensitivity_five	hits	units_hit	10	8	0	1	1	0	0.888889
+Ian	5	371	sensitivity_five	hits	partial_hits	10	6	1	0	2	1	0.629941
+Ian	5	371	sensitivity_five	hits	total_flood_hits	10	3	3	0	3	1	0.000000
+Ian	5	371	sensitivity_five	hits	ap_full	10	8	1	1	0	0	0.737865
+Ian	5	371	sensitivity_five	units_hit	partial_hits	10	5	1	1	3	0	0.503953
+Ian	5	371	sensitivity_five	units_hit	total_flood_hits	10	3	3	0	3	1	0.000000
+Ian	5	371	sensitivity_five	units_hit	ap_full	10	7	2	1	0	0	0.527046
+Ian	5	371	sensitivity_five	partial_hits	total_flood_hits	10	0	4	2	3	1	-0.617213
+Ian	5	371	sensitivity_five	partial_hits	ap_full	10	5	2	3	0	0	0.358569
+Ian	5	371	sensitivity_five	total_flood_hits	ap_full	10	3	3	4	0	0	0.000000
+Ian	10	742	primary_four	hits	units_hit	6	4	0	0	1	1	0.894427
+Ian	10	742	primary_four	hits	partial_hits	6	2	0	1	3	0	0.516398
+Ian	10	742	primary_four	hits	total_flood_hits	6	3	2	1	0	0	0.182574
+Ian	10	742	primary_four	hits	ap_full	6	3	2	1	0	0	0.182574
+Ian	10	742	primary_four	units_hit	partial_hits	6	2	0	1	2	1	0.577350
+Ian	10	742	primary_four	units_hit	total_flood_hits	6	2	2	2	0	0	0.000000
+Ian	10	742	primary_four	units_hit	ap_full	6	2	2	2	0	0	0.000000
+Ian	10	742	primary_four	partial_hits	total_flood_hits	6	0	3	3	0	0	-0.707107
+Ian	10	742	primary_four	partial_hits	ap_full	6	0	3	3	0	0	-0.707107
+Ian	10	742	primary_four	total_flood_hits	ap_full	6	6	0	0	0	0	1.000000
+Ian	10	742	sensitivity_five	hits	units_hit	10	6	0	0	1	3	0.925820
+Ian	10	742	sensitivity_five	hits	partial_hits	10	4	0	2	3	1	0.617213
+Ian	10	742	sensitivity_five	hits	total_flood_hits	10	3	4	2	0	1	-0.125988
+Ian	10	742	sensitivity_five	hits	ap_full	10	5	2	3	0	0	0.358569
+Ian	10	742	sensitivity_five	units_hit	partial_hits	10	4	0	2	2	2	0.666667
+Ian	10	742	sensitivity_five	units_hit	total_flood_hits	10	2	4	3	0	1	-0.272166
+Ian	10	742	sensitivity_five	units_hit	ap_full	10	4	2	4	0	0	0.258199
+Ian	10	742	sensitivity_five	partial_hits	total_flood_hits	10	0	6	3	0	1	-0.816497
+Ian	10	742	sensitivity_five	partial_hits	ap_full	10	3	3	4	0	0	0.000000
+Ian	10	742	sensitivity_five	total_flood_hits	ap_full	10	6	3	1	0	0	0.316228
+Harvey	5	148	primary_four	hits	units_hit	6	5	1	0	0	0	0.666667
+Harvey	5	148	primary_four	hits	partial_hits	6	1	5	0	0	0	-0.666667
+Harvey	5	148	primary_four	hits	total_flood_hits	6	5	0	0	1	0	0.912871
+Harvey	5	148	primary_four	hits	ap_full	6	6	0	0	0	0	1.000000
+Harvey	5	148	primary_four	units_hit	partial_hits	6	0	6	0	0	0	-1.000000
+Harvey	5	148	primary_four	units_hit	total_flood_hits	6	5	0	0	1	0	0.912871
+Harvey	5	148	primary_four	units_hit	ap_full	6	5	1	0	0	0	0.666667
+Harvey	5	148	primary_four	partial_hits	total_flood_hits	6	0	5	0	1	0	-0.912871
+Harvey	5	148	primary_four	partial_hits	ap_full	6	1	5	0	0	0	-0.666667
+Harvey	5	148	primary_four	total_flood_hits	ap_full	6	5	0	1	0	0	0.912871
+Harvey	5	148	sensitivity_five	hits	units_hit	10	7	3	0	0	0	0.400000
+Harvey	5	148	sensitivity_five	hits	partial_hits	10	1	9	0	0	0	-0.800000
+Harvey	5	148	sensitivity_five	hits	total_flood_hits	10	9	0	0	1	0	0.948683
+Harvey	5	148	sensitivity_five	hits	ap_full	10	10	0	0	0	0	1.000000
+Harvey	5	148	sensitivity_five	units_hit	partial_hits	10	2	8	0	0	0	-0.600000
+Harvey	5	148	sensitivity_five	units_hit	total_flood_hits	10	7	2	0	1	0	0.527046
+Harvey	5	148	sensitivity_five	units_hit	ap_full	10	7	3	0	0	0	0.400000
+Harvey	5	148	sensitivity_five	partial_hits	total_flood_hits	10	0	9	0	1	0	-0.948683
+Harvey	5	148	sensitivity_five	partial_hits	ap_full	10	1	9	0	0	0	-0.800000
+Harvey	5	148	sensitivity_five	total_flood_hits	ap_full	10	9	0	1	0	0	0.948683
+Harvey	10	296	primary_four	hits	units_hit	6	4	2	0	0	0	0.333333
+Harvey	10	296	primary_four	hits	partial_hits	6	2	4	0	0	0	-0.333333
+Harvey	10	296	primary_four	hits	total_flood_hits	6	4	2	0	0	0	0.333333
+Harvey	10	296	primary_four	hits	ap_full	6	3	3	0	0	0	0.000000
+Harvey	10	296	primary_four	units_hit	partial_hits	6	0	6	0	0	0	-1.000000
+Harvey	10	296	primary_four	units_hit	total_flood_hits	6	6	0	0	0	0	1.000000
+Harvey	10	296	primary_four	units_hit	ap_full	6	5	1	0	0	0	0.666667
+Harvey	10	296	primary_four	partial_hits	total_flood_hits	6	0	6	0	0	0	-1.000000
+Harvey	10	296	primary_four	partial_hits	ap_full	6	1	5	0	0	0	-0.666667
+Harvey	10	296	primary_four	total_flood_hits	ap_full	6	5	1	0	0	0	0.666667
+Harvey	10	296	sensitivity_five	hits	units_hit	10	6	3	0	1	0	0.316228
+Harvey	10	296	sensitivity_five	hits	partial_hits	10	2	8	0	0	0	-0.600000
+Harvey	10	296	sensitivity_five	hits	total_flood_hits	10	8	2	0	0	0	0.600000
+Harvey	10	296	sensitivity_five	hits	ap_full	10	7	3	0	0	0	0.400000
+Harvey	10	296	sensitivity_five	units_hit	partial_hits	10	1	8	1	0	0	-0.737865
+Harvey	10	296	sensitivity_five	units_hit	total_flood_hits	10	8	1	1	0	0	0.737865
+Harvey	10	296	sensitivity_five	units_hit	ap_full	10	7	2	1	0	0	0.527046
+Harvey	10	296	sensitivity_five	partial_hits	total_flood_hits	10	0	10	0	0	0	-1.000000
+Harvey	10	296	sensitivity_five	partial_hits	ap_full	10	1	9	0	0	0	-0.800000
+Harvey	10	296	sensitivity_five	total_flood_hits	ap_full	10	9	1	0	0	0	0.800000
+Official full	5	797	primary_four	hits	units_hit	6	5	0	0	1	0	0.912871
+Official full	5	797	primary_four	hits	partial_hits	6	5	0	0	1	0	0.912871
+Official full	5	797	primary_four	hits	total_flood_hits	6	6	0	0	0	0	1.000000
+Official full	5	797	primary_four	hits	ap_full	6	3	3	0	0	0	0.000000
+Official full	5	797	primary_four	units_hit	partial_hits	6	5	0	0	0	1	1.000000
+Official full	5	797	primary_four	units_hit	total_flood_hits	6	5	0	1	0	0	0.912871
+Official full	5	797	primary_four	units_hit	ap_full	6	2	3	1	0	0	-0.182574
+Official full	5	797	primary_four	partial_hits	total_flood_hits	6	5	0	1	0	0	0.912871
+Official full	5	797	primary_four	partial_hits	ap_full	6	2	3	1	0	0	-0.182574
+Official full	5	797	primary_four	total_flood_hits	ap_full	6	3	3	0	0	0	0.000000
+Official full	5	797	sensitivity_five	hits	units_hit	10	8	0	0	2	0	0.894427
+Official full	5	797	sensitivity_five	hits	partial_hits	10	8	0	0	2	0	0.894427
+Official full	5	797	sensitivity_five	hits	total_flood_hits	10	10	0	0	0	0	1.000000
+Official full	5	797	sensitivity_five	hits	ap_full	10	4	6	0	0	0	-0.200000
+Official full	5	797	sensitivity_five	units_hit	partial_hits	10	8	0	0	0	2	1.000000
+Official full	5	797	sensitivity_five	units_hit	total_flood_hits	10	8	0	2	0	0	0.894427
+Official full	5	797	sensitivity_five	units_hit	ap_full	10	3	5	2	0	0	-0.223607
+Official full	5	797	sensitivity_five	partial_hits	total_flood_hits	10	8	0	2	0	0	0.894427
+Official full	5	797	sensitivity_five	partial_hits	ap_full	10	3	5	2	0	0	-0.223607
+Official full	5	797	sensitivity_five	total_flood_hits	ap_full	10	4	6	0	0	0	-0.200000
+Official full	10	1594	primary_four	hits	units_hit	6	0	0	0	5	1	NA
+Official full	10	1594	primary_four	hits	partial_hits	6	4	0	0	1	1	0.894427
+Official full	10	1594	primary_four	hits	total_flood_hits	6	5	0	0	0	1	1.000000
+Official full	10	1594	primary_four	hits	ap_full	6	2	3	1	0	0	-0.182574
+Official full	10	1594	primary_four	units_hit	partial_hits	6	0	0	4	0	2	NA
+Official full	10	1594	primary_four	units_hit	total_flood_hits	6	0	0	5	0	1	NA
+Official full	10	1594	primary_four	units_hit	ap_full	6	0	0	6	0	0	NA
+Official full	10	1594	primary_four	partial_hits	total_flood_hits	6	4	0	1	0	1	0.894427
+Official full	10	1594	primary_four	partial_hits	ap_full	6	2	2	2	0	0	0.000000
+Official full	10	1594	primary_four	total_flood_hits	ap_full	6	2	3	1	0	0	-0.182574
+Official full	10	1594	sensitivity_five	hits	units_hit	10	0	0	0	9	1	NA
+Official full	10	1594	sensitivity_five	hits	partial_hits	10	6	0	0	3	1	0.816497
+Official full	10	1594	sensitivity_five	hits	total_flood_hits	10	9	0	0	0	1	1.000000
+Official full	10	1594	sensitivity_five	hits	ap_full	10	4	5	1	0	0	-0.105409
+Official full	10	1594	sensitivity_five	units_hit	partial_hits	10	0	0	6	0	4	NA
+Official full	10	1594	sensitivity_five	units_hit	total_flood_hits	10	0	0	9	0	1	NA
+Official full	10	1594	sensitivity_five	units_hit	ap_full	10	0	0	10	0	0	NA
+Official full	10	1594	sensitivity_five	partial_hits	total_flood_hits	10	6	0	3	0	1	0.816497
+Official full	10	1594	sensitivity_five	partial_hits	ap_full	10	3	3	4	0	0	0.000000
+Official full	10	1594	sensitivity_five	total_flood_hits	ap_full	10	4	5	1	0	0	-0.105409
+Official excluding SteinhatcheeRiver	5	682	primary_four	hits	units_hit	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	5	682	primary_four	hits	partial_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	5	682	primary_four	hits	total_flood_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	5	682	primary_four	hits	ap_full	6	0	0	6	0	0	NA
+Official excluding SteinhatcheeRiver	5	682	primary_four	units_hit	partial_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	5	682	primary_four	units_hit	total_flood_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	5	682	primary_four	units_hit	ap_full	6	0	0	6	0	0	NA
+Official excluding SteinhatcheeRiver	5	682	primary_four	partial_hits	total_flood_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	5	682	primary_four	partial_hits	ap_full	6	0	0	6	0	0	NA
+Official excluding SteinhatcheeRiver	5	682	primary_four	total_flood_hits	ap_full	6	0	0	6	0	0	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	hits	units_hit	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	hits	partial_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	hits	total_flood_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	hits	ap_full	10	0	0	10	0	0	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	units_hit	partial_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	units_hit	total_flood_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	units_hit	ap_full	10	0	0	10	0	0	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	partial_hits	total_flood_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	partial_hits	ap_full	10	0	0	10	0	0	NA
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	total_flood_hits	ap_full	10	0	0	10	0	0	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	hits	units_hit	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	hits	partial_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	hits	total_flood_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	hits	ap_full	6	0	0	6	0	0	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	units_hit	partial_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	units_hit	total_flood_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	units_hit	ap_full	6	0	0	6	0	0	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	partial_hits	total_flood_hits	6	0	0	0	0	6	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	partial_hits	ap_full	6	0	0	6	0	0	NA
+Official excluding SteinhatcheeRiver	10	1363	primary_four	total_flood_hits	ap_full	6	0	0	6	0	0	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	hits	units_hit	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	hits	partial_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	hits	total_flood_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	hits	ap_full	10	0	0	10	0	0	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	units_hit	partial_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	units_hit	total_flood_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	units_hit	ap_full	10	0	0	10	0	0	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	partial_hits	total_flood_hits	10	0	0	0	0	10	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	partial_hits	ap_full	10	0	0	10	0	0	NA
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	total_flood_hits	ap_full	10	0	0	10	0	0	NA

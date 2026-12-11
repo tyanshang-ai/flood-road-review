@@ -1,0 +1,17 @@
+pool	feature_source	road_smoothed	budget_percent	slots	hits	u2_hit	ap_full
+full_pool	archived	False	5	797	158	19	0.506325123
+full_pool	archived	False	10	1594	177	22	0.506325123
+full_pool	archived	True	5	797	165	20	0.625001824
+full_pool	archived	True	10	1594	182	21	0.625001824
+full_pool	explicit_0p20m	False	5	797	168	20	0.657797205
+full_pool	explicit_0p20m	False	10	1594	191	23	0.657797205
+full_pool	explicit_0p20m	True	5	797	172	20	0.707025266
+full_pool	explicit_0p20m	True	10	1594	190	23	0.707025266
+drop_dominant	archived	False	5	682	6	3	0.024008727
+drop_dominant	archived	False	10	1363	7	3	0.024008727
+drop_dominant	archived	True	5	682	5	2	0.007372742
+drop_dominant	archived	True	10	1363	7	2	0.007372742
+drop_dominant	explicit_0p20m	False	5	682	11	4	0.189781583
+drop_dominant	explicit_0p20m	False	10	1363	12	4	0.189781583
+drop_dominant	explicit_0p20m	True	5	682	12	4	0.209568293
+drop_dominant	explicit_0p20m	True	10	1363	12	4	0.209568293

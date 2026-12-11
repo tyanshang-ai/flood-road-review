@@ -1,0 +1,1057 @@
+pool	budget_percent	method	baseline	comparison	metric	method_point	baseline_point	point_diff	boot_median_diff	ci_low_2p5	ci_high_97p5	n_valid_draws	missing_rate
+Laura	5	RGB	Water	RGB - Water	hits	69.0	64.0	5.0	4.0	-2.0	15.0	5000	0.0
+Laura	5	RGB	Water	RGB - Water	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	RGB	Water	RGB - Water	partial_hits	28.0	29.0	-1.0	-1.0	-8.0	0.0	5000	0.0
+Laura	5	RGB	Water	RGB - Water	total_flood_hits	41.0	35.0	6.0	5.0	0.0	18.0	5000	0.0
+Laura	10	RGB	Water	RGB - Water	hits	70.0	65.0	5.0	5.0	-2.0	15.0	5000	0.0
+Laura	10	RGB	Water	RGB - Water	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	RGB	Water	RGB - Water	partial_hits	29.0	29.0	0.0	0.0	-3.0	0.0	5000	0.0
+Laura	10	RGB	Water	RGB - Water	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	5	RGB	Water	RGB - Water	ap_full	0.9612959445796938	0.8620045242960324	0.09929142028366145	0.08553864424221991	-0.01236455741761775	0.26763179001781806	5000	0.0
+Laura	5	RGB	Water	RGB - Water	ap_partial_vs_nonflood	0.8719780891165381	0.8913152861135094	-0.01933719699697134	-0.026406851423528888	-0.1634292312950206	0.03949257888538238	5000	0.0
+Laura	5	RGB	Water	RGB - Water	ap_total_vs_nonflood	0.9689253101374312	0.7334535443282328	0.23547176580919837	0.20970595019925548	0.004043097458321339	0.5363637620173841	4998	0.00039999999999995595
+Laura	5	RGB	Water + Lab	RGB - Water + Lab	hits	69.0	64.0	5.0	5.0	-3.0	15.0	5000	0.0
+Laura	5	RGB	Water + Lab	RGB - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	RGB	Water + Lab	RGB - Water + Lab	partial_hits	28.0	28.0	0.0	0.0	-11.0	0.0	5000	0.0
+Laura	5	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	10	RGB	Water + Lab	RGB - Water + Lab	hits	70.0	66.0	4.0	3.0	0.0	13.0	5000	0.0
+Laura	10	RGB	Water + Lab	RGB - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	RGB	Water + Lab	RGB - Water + Lab	partial_hits	29.0	28.0	1.0	0.0	0.0	3.0	5000	0.0
+Laura	10	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	41.0	38.0	3.0	3.0	0.0	12.0	5000	0.0
+Laura	5	RGB	Water + Lab	RGB - Water + Lab	ap_full	0.9612959445796938	0.8804131442271992	0.08088280035249462	0.06714353642354332	-0.018473941051169302	0.2193172721788341	5000	0.0
+Laura	5	RGB	Water + Lab	RGB - Water + Lab	ap_partial_vs_nonflood	0.8719780891165381	0.8702660846280001	0.0017120044885379215	-0.004645148571197466	-0.1463233106627557	0.06847959177497676	5000	0.0
+Laura	5	RGB	Water + Lab	RGB - Water + Lab	ap_total_vs_nonflood	0.9689253101374312	0.7977469867116771	0.17117832342575412	0.1508837480952574	0.002124625639449413	0.4367154895292618	4998	0.00039999999999995595
+Laura	5	Water + RGB	Water	Water + RGB - Water	hits	67.0	64.0	3.0	4.0	0.0	12.0	5000	0.0
+Laura	5	Water + RGB	Water	Water + RGB - Water	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	Water + RGB	Water	Water + RGB - Water	partial_hits	29.0	29.0	0.0	0.0	-4.0	0.0	5000	0.0
+Laura	5	Water + RGB	Water	Water + RGB - Water	total_flood_hits	38.0	35.0	3.0	4.0	0.0	13.0	5000	0.0
+Laura	10	Water + RGB	Water	Water + RGB - Water	hits	70.0	65.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	10	Water + RGB	Water	Water + RGB - Water	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB	Water	Water + RGB - Water	partial_hits	29.0	29.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB	Water	Water + RGB - Water	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	5	Water + RGB	Water	Water + RGB - Water	ap_full	0.9529570468862181	0.8620045242960324	0.09095252259018571	0.08178876475386088	0.0021624259183272002	0.22525575735905962	5000	0.0
+Laura	5	Water + RGB	Water	Water + RGB - Water	ap_partial_vs_nonflood	0.9125405136042297	0.8913152861135094	0.02122522749072031	0.016226378741847736	-0.044487337620730254	0.07407214831880944	5000	0.0
+Laura	5	Water + RGB	Water	Water + RGB - Water	ap_total_vs_nonflood	0.9237940486199923	0.7334535443282328	0.19034050429175942	0.1767534094780555	0.010894961086514688	0.3887087931002861	4998	0.00039999999999995595
+Laura	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	67.0	64.0	3.0	2.0	-2.0	13.0	5000	0.0
+Laura	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	29.0	28.0	1.0	0.0	-8.0	3.0	5000	0.0
+Laura	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	38.0	36.0	2.0	3.0	0.0	12.0	5000	0.0
+Laura	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	70.0	66.0	4.0	4.0	0.0	14.0	5000	0.0
+Laura	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	29.0	28.0	1.0	1.0	0.0	3.0	5000	0.0
+Laura	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	41.0	38.0	3.0	3.0	0.0	12.0	5000	0.0
+Laura	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_full	0.9529570468862181	0.8804131442271992	0.07254390265901889	0.06434326911727539	-0.0026378686102979084	0.17952821077718242	5000	0.0
+Laura	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_partial_vs_nonflood	0.9125405136042297	0.8702660846280001	0.04227442897622957	0.035992353287649936	-0.06732693450717808	0.13020360973345357	5000	0.0
+Laura	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_total_vs_nonflood	0.9237940486199923	0.7977469867116771	0.12604706190831516	0.1166249669300703	0.006092767744824279	0.28250751069111385	4998	0.00039999999999995595
+Laura	5	RGB (s42)	Water	RGB (s42) - Water	hits	68.0	64.0	4.0	3.0	-5.0	14.0	5000	0.0
+Laura	5	RGB (s42)	Water	RGB (s42) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	RGB (s42)	Water	RGB (s42) - Water	partial_hits	27.0	29.0	-2.0	-2.0	-10.0	0.0	5000	0.0
+Laura	5	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	41.0	35.0	6.0	5.0	-1.0	19.0	5000	0.0
+Laura	10	RGB (s42)	Water	RGB (s42) - Water	hits	69.0	65.0	4.0	4.0	-3.0	15.0	5000	0.0
+Laura	10	RGB (s42)	Water	RGB (s42) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	RGB (s42)	Water	RGB (s42) - Water	partial_hits	28.0	29.0	-1.0	-1.0	-4.0	0.0	5000	0.0
+Laura	10	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	5	RGB (s42)	Water	RGB (s42) - Water	ap_full	0.9462374346441611	0.8620045242960324	0.08423291034812874	0.07225336089903012	-0.032668542135672905	0.2623104426964175	5000	0.0
+Laura	5	RGB (s42)	Water	RGB (s42) - Water	ap_partial_vs_nonflood	0.8267802578960319	0.8913152861135094	-0.06453502821747747	-0.06634342315305836	-0.19284239819032645	0.0	5000	0.0
+Laura	5	RGB (s42)	Water	RGB (s42) - Water	ap_total_vs_nonflood	0.9623968212666034	0.7334535443282328	0.22894327693837058	0.2035732531534727	-0.005239288265497981	0.5361253214786359	4998	0.00039999999999995595
+Laura	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	68.0	64.0	4.0	3.0	-6.0	14.024999999999636	5000	0.0
+Laura	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	27.0	28.0	-1.0	-1.0	-12.0	0.0	5000	0.0
+Laura	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	69.0	66.0	3.0	3.0	-1.0	12.0	5000	0.0
+Laura	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	28.0	28.0	0.0	0.0	-3.0	2.0	5000	0.0
+Laura	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	41.0	38.0	3.0	3.0	0.0	12.0	5000	0.0
+Laura	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_full	0.9462374346441611	0.8804131442271992	0.06582429041696192	0.052740318989787316	-0.042843339146961736	0.2116078389637499	5000	0.0
+Laura	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.8267802578960319	0.8702660846280001	-0.04348582673196821	-0.044652764343341866	-0.19702156963219988	0.031267900154781855	5000	0.0
+Laura	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.9623968212666034	0.7977469867116771	0.16464983455492632	0.14369894421398882	-0.007574964823810153	0.43171114398363825	4998	0.00039999999999995595
+Laura	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	67.0	64.0	3.0	3.0	-2.0	12.0	5000	0.0
+Laura	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	28.0	29.0	-1.0	0.0	-6.0	0.0	5000	0.0
+Laura	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	39.0	35.0	4.0	4.0	0.0	13.0	5000	0.0
+Laura	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	70.0	65.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	29.0	29.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_full	0.9426018025496321	0.8620045242960324	0.08059727825359975	0.07102158833833017	-0.005336830200810282	0.21700860709406905	5000	0.0
+Laura	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_partial_vs_nonflood	0.883226962105212	0.8913152861135094	-0.008088324008297398	-0.013260802928544146	-0.08607265102376616	0.03421164219240824	5000	0.0
+Laura	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_total_vs_nonflood	0.9125903157357437	0.7334535443282328	0.17913677140751083	0.16448382401702344	0.0035389936539571153	0.3797003984584281	4998	0.00039999999999995595
+Laura	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	67.0	64.0	3.0	2.0	-5.0	12.0	5000	0.0
+Laura	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	28.0	28.0	0.0	0.0	-9.0	2.0	5000	0.0
+Laura	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	39.0	36.0	3.0	4.0	0.0	12.0	5000	0.0
+Laura	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	70.0	66.0	4.0	4.0	0.0	14.0	5000	0.0
+Laura	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	29.0	28.0	1.0	1.0	0.0	3.0	5000	0.0
+Laura	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	41.0	38.0	3.0	3.0	0.0	12.0	5000	0.0
+Laura	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_full	0.9426018025496321	0.8804131442271992	0.06218865832243292	0.05243871354851193	-0.014308020321697984	0.17100269174685684	5000	0.0
+Laura	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.883226962105212	0.8702660846280001	0.012960877477211863	0.00671412404457955	-0.11118028659525658	0.08726633833279387	5000	0.0
+Laura	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.9125903157357437	0.7977469867116771	0.11484332902406658	0.10403032745548085	0.0015409824614135872	0.2732304393431352	4998	0.00039999999999995595
+Laura	5	RGB (s43)	Water	RGB (s43) - Water	hits	69.0	64.0	5.0	5.0	-2.0	15.0	5000	0.0
+Laura	5	RGB (s43)	Water	RGB (s43) - Water	units_hit	11.0	11.0	0.0	0.0	-1.0	2.0	5000	0.0
+Laura	5	RGB (s43)	Water	RGB (s43) - Water	partial_hits	28.0	29.0	-1.0	-1.0	-8.0	0.0	5000	0.0
+Laura	5	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	41.0	35.0	6.0	5.0	0.0	18.0	5000	0.0
+Laura	10	RGB (s43)	Water	RGB (s43) - Water	hits	70.0	65.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	10	RGB (s43)	Water	RGB (s43) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	RGB (s43)	Water	RGB (s43) - Water	partial_hits	29.0	29.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	5	RGB (s43)	Water	RGB (s43) - Water	ap_full	0.9683641102643502	0.8620045242960324	0.10635958596831785	0.0931150681334253	-0.004103532014130883	0.2732996567260534	5000	0.0
+Laura	5	RGB (s43)	Water	RGB (s43) - Water	ap_partial_vs_nonflood	0.889261632368456	0.8913152861135094	-0.0020536537450533965	-0.00638378826682412	-0.1007085421223537	0.049597755650933585	5000	0.0
+Laura	5	RGB (s43)	Water	RGB (s43) - Water	ap_total_vs_nonflood	0.9736811614638746	0.7334535443282328	0.24022761713564178	0.21811103084535788	0.010149643443335939	0.5441156644119288	4998	0.00039999999999995595
+Laura	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	69.0	64.0	5.0	5.0	-2.0	15.0	5000	0.0
+Laura	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	-1.0	1.0	5000	0.0
+Laura	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	28.0	28.0	0.0	0.0	-12.0	2.0	5000	0.0
+Laura	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	70.0	66.0	4.0	4.0	0.0	14.0	5000	0.0
+Laura	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	29.0	28.0	1.0	1.0	0.0	3.0	5000	0.0
+Laura	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	41.0	38.0	3.0	3.0	0.0	12.0	5000	0.0
+Laura	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_full	0.9683641102643502	0.8804131442271992	0.08795096603715102	0.07579391310048933	-0.010574437883550513	0.22687625704117986	5000	0.0
+Laura	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.889261632368456	0.8702660846280001	0.018995547740455865	0.013439238606990866	-0.11219339260025171	0.09082612060902756	5000	0.0
+Laura	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.9736811614638746	0.7977469867116771	0.17593417475219753	0.1565946087244549	0.005333615226674809	0.44087848363424426	4998	0.00039999999999995595
+Laura	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	68.0	64.0	4.0	4.0	0.0	13.0	5000	0.0
+Laura	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	29.0	29.0	0.0	0.0	-4.0249999999999915	1.0	5000	0.0
+Laura	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	39.0	35.0	4.0	5.0	0.0	14.0	5000	0.0
+Laura	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	70.0	65.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	29.0	29.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_full	0.955472276851855	0.8620045242960324	0.09346775255582263	0.08418188232760859	0.0029795925881072223	0.22899337176782975	5000	0.0
+Laura	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_partial_vs_nonflood	0.9161421947718339	0.8913152861135094	0.024826908658324487	0.019713237690512586	-0.03966222971346484	0.07309923973129397	5000	0.0
+Laura	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_total_vs_nonflood	0.9278977702896148	0.7334535443282328	0.194444225961382	0.18018612576942955	0.010623125721100876	0.39586057385045037	4998	0.00039999999999995595
+Laura	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	68.0	64.0	4.0	3.0	-1.0	13.0	5000	0.0
+Laura	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	29.0	28.0	1.0	0.0	-9.0	3.0	5000	0.0
+Laura	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	39.0	36.0	3.0	3.0	0.0	14.0	5000	0.0
+Laura	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	70.0	66.0	4.0	4.0	0.0	14.0	5000	0.0
+Laura	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	29.0	28.0	1.0	1.0	0.0	3.0	5000	0.0
+Laura	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	41.0	38.0	3.0	3.0	0.0	12.0	5000	0.0
+Laura	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_full	0.955472276851855	0.8804131442271992	0.0750591326246558	0.06688857250493513	-0.0012411683482005413	0.1821052095119397	5000	0.0
+Laura	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.9161421947718339	0.8702660846280001	0.04587611014383375	0.038562088867327815	-0.053804706054674425	0.12533356084949052	5000	0.0
+Laura	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.9278977702896148	0.7977469867116771	0.13015078357793775	0.11995970249214577	0.005731484771663354	0.29646559741283296	4998	0.00039999999999995595
+Laura	5	RGB (s44)	Water	RGB (s44) - Water	hits	69.0	64.0	5.0	4.0	-3.0	15.0	5000	0.0
+Laura	5	RGB (s44)	Water	RGB (s44) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	RGB (s44)	Water	RGB (s44) - Water	partial_hits	28.0	29.0	-1.0	-1.0	-8.0	1.0	5000	0.0
+Laura	5	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	41.0	35.0	6.0	5.0	0.0	15.0	5000	0.0
+Laura	10	RGB (s44)	Water	RGB (s44) - Water	hits	69.0	65.0	4.0	4.0	-2.0	15.0	5000	0.0
+Laura	10	RGB (s44)	Water	RGB (s44) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	RGB (s44)	Water	RGB (s44) - Water	partial_hits	28.0	29.0	-1.0	0.0	-3.0	0.0	5000	0.0
+Laura	10	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	5	RGB (s44)	Water	RGB (s44) - Water	ap_full	0.953319606146232	0.8620045242960324	0.09131508185019965	0.07875384364465182	-0.0197870682515904	0.2522408141129606	5000	0.0
+Laura	5	RGB (s44)	Water	RGB (s44) - Water	ap_partial_vs_nonflood	0.8654714528135514	0.8913152861135094	-0.025843833299957986	-0.031124340498284553	-0.22199354149167597	0.053821336931728005	5000	0.0
+Laura	5	RGB (s44)	Water	RGB (s44) - Water	ap_total_vs_nonflood	0.9545395291458365	0.7334535443282328	0.22108598481760366	0.19752808677388456	-0.0055857595414458725	0.5114476253187981	4998	0.00039999999999995595
+Laura	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	69.0	64.0	5.0	4.0	-4.0	15.0	5000	0.0
+Laura	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	1.0	5000	0.0
+Laura	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	28.0	28.0	0.0	0.0	-12.0	0.0	5000	0.0
+Laura	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	69.0	66.0	3.0	3.0	0.0	13.0	5000	0.0
+Laura	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	28.0	28.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	41.0	38.0	3.0	3.0	0.0	12.0	5000	0.0
+Laura	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_full	0.953319606146232	0.8804131442271992	0.07290646191903283	0.059953180795115524	-0.026647659693065005	0.20731519931327635	5000	0.0
+Laura	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.8654714528135514	0.8702660846280001	-0.004794631814448724	-0.011465034805672458	-0.17584939800081947	0.07336634661803135	5000	0.0
+Laura	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.9545395291458365	0.7977469867116771	0.1567925424341594	0.13807585208462797	-0.008882787852614128	0.40418557972767394	4998	0.00039999999999995595
+Laura	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	67.0	64.0	3.0	4.0	0.0	12.0	5000	0.0
+Laura	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	29.0	29.0	0.0	0.0	-4.0	2.0	5000	0.0
+Laura	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	38.0	35.0	3.0	4.0	0.0	12.0	5000	0.0
+Laura	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	70.0	65.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	29.0	29.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	41.0	36.0	5.0	5.0	0.0	15.0	5000	0.0
+Laura	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_full	0.9506495352569491	0.8620045242960324	0.0886450109609167	0.0795513729503029	0.0011071825399028375	0.21436796759720098	5000	0.0
+Laura	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_partial_vs_nonflood	0.9132687128624952	0.8913152861135094	0.021953426748985816	0.014442661372983112	-0.05437048479725301	0.0752917618514831	5000	0.0
+Laura	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_total_vs_nonflood	0.919414237469033	0.7334535443282328	0.1859606931408001	0.17203377302472184	0.007733287039008695	0.37980272367513035	4998	0.00039999999999995595
+Laura	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	67.0	64.0	3.0	2.0	-2.0	12.0	5000	0.0
+Laura	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	2.0	5000	0.0
+Laura	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	29.0	28.0	1.0	0.0	-7.0	3.0	5000	0.0
+Laura	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	38.0	36.0	2.0	3.0	0.0	12.0	5000	0.0
+Laura	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	70.0	66.0	4.0	4.0	0.0	13.0	5000	0.0
+Laura	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	11.0	11.0	0.0	0.0	0.0	0.0	5000	0.0
+Laura	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	29.0	28.0	1.0	1.0	0.0	3.0	5000	0.0
+Laura	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	41.0	38.0	3.0	3.0	0.0	12.0	5000	0.0
+Laura	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_full	0.9506495352569491	0.8804131442271992	0.07023639102974988	0.062256276553279755	-0.004305679392622208	0.16783058837688727	5000	0.0
+Laura	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.9132687128624952	0.8702660846280001	0.04300262823449508	0.03669811783935795	-0.07408642038250025	0.12400581634924081	5000	0.0
+Laura	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.919414237469033	0.7977469867116771	0.12166725075735585	0.11162044566131685	0.004949361528308855	0.2717028172280918	4998	0.00039999999999995595
+Ida	5	RGB	Water	RGB - Water	hits	98.0	85.0	13.0	12.0	0.0	38.0	5000	0.0
+Ida	5	RGB	Water	RGB - Water	units_hit	15.0	17.0	-2.0	-1.0	-8.0	7.0	5000	0.0
+Ida	5	RGB	Water	RGB - Water	partial_hits	1.0	18.0	-17.0	-15.0	-40.0	2.0	5000	0.0
+Ida	5	RGB	Water	RGB - Water	total_flood_hits	97.0	67.0	30.0	28.0	4.0	58.0	5000	0.0
+Ida	10	RGB	Water	RGB - Water	hits	197.0	171.0	26.0	25.0	3.0	61.0	5000	0.0
+Ida	10	RGB	Water	RGB - Water	units_hit	25.0	24.0	1.0	0.0	-7.0	7.0	5000	0.0
+Ida	10	RGB	Water	RGB - Water	partial_hits	9.0	23.0	-14.0	-14.0	-47.0	9.0	5000	0.0
+Ida	10	RGB	Water	RGB - Water	total_flood_hits	188.0	148.0	40.0	40.0	8.0	82.0	5000	0.0
+Ida	5	RGB	Water	RGB - Water	ap_full	0.8699641404316837	0.777919193133837	0.09204494729784674	0.08415843666954781	-0.006119771743740842	0.22971179615466522	5000	0.0
+Ida	5	RGB	Water	RGB - Water	ap_partial_vs_nonflood	0.5040771891916641	0.3804729211966034	0.12360426799506069	0.12012137646522428	-0.10564507909740975	0.3839947130346028	5000	0.0
+Ida	5	RGB	Water	RGB - Water	ap_total_vs_nonflood	0.8792435179603912	0.7612368731280255	0.11800664483236578	0.11028814426409478	-0.008098568797884297	0.2976749417004568	5000	0.0
+Ida	5	RGB	Water + Lab	RGB - Water + Lab	hits	98.0	98.0	0.0	0.0	0.0	3.0	5000	0.0
+Ida	5	RGB	Water + Lab	RGB - Water + Lab	units_hit	15.0	18.0	-3.0	-1.0	-7.0	5.0	5000	0.0
+Ida	5	RGB	Water + Lab	RGB - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-8.0	1.0	5000	0.0
+Ida	5	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	97.0	94.0	3.0	3.0	-1.0	9.0	5000	0.0
+Ida	10	RGB	Water + Lab	RGB - Water + Lab	hits	197.0	195.0	2.0	1.0	-3.0	6.0	5000	0.0
+Ida	10	RGB	Water + Lab	RGB - Water + Lab	units_hit	25.0	24.0	1.0	0.0	-5.0	4.0	5000	0.0
+Ida	10	RGB	Water + Lab	RGB - Water + Lab	partial_hits	9.0	9.0	0.0	-2.0	-9.0	5.0	5000	0.0
+Ida	10	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	188.0	186.0	2.0	3.0	-4.0	11.0	5000	0.0
+Ida	5	RGB	Water + Lab	RGB - Water + Lab	ap_full	0.8699641404316837	0.9067031631023468	-0.03673902267066309	-0.03448369450031791	-0.08882430722917094	-1.0410158935410673e-05	5000	0.0
+Ida	5	RGB	Water + Lab	RGB - Water + Lab	ap_partial_vs_nonflood	0.5040771891916641	0.5586544853296405	-0.05457729613797635	-0.053018692203426865	-0.16243108000172007	0.07876521266007974	5000	0.0
+Ida	5	RGB	Water + Lab	RGB - Water + Lab	ap_total_vs_nonflood	0.8792435179603912	0.9099021793671762	-0.03065866140678497	-0.02776359622756064	-0.09010074268564983	0.008074762189863234	5000	0.0
+Ida	5	Water + RGB	Water	Water + RGB - Water	hits	99.0	85.0	14.0	12.0	0.0	38.0	5000	0.0
+Ida	5	Water + RGB	Water	Water + RGB - Water	units_hit	18.0	17.0	1.0	1.0	-5.0	8.0	5000	0.0
+Ida	5	Water + RGB	Water	Water + RGB - Water	partial_hits	3.0	18.0	-15.0	-14.0	-34.0	0.0	5000	0.0
+Ida	5	Water + RGB	Water	Water + RGB - Water	total_flood_hits	96.0	67.0	29.0	28.0	5.0	54.0	5000	0.0
+Ida	10	Water + RGB	Water	Water + RGB - Water	hits	197.0	171.0	26.0	25.0	3.0	61.0	5000	0.0
+Ida	10	Water + RGB	Water	Water + RGB - Water	units_hit	24.0	24.0	0.0	0.0	-6.0	7.0	5000	0.0
+Ida	10	Water + RGB	Water	Water + RGB - Water	partial_hits	8.0	23.0	-15.0	-14.0	-43.0	7.0	5000	0.0
+Ida	10	Water + RGB	Water	Water + RGB - Water	total_flood_hits	189.0	148.0	41.0	41.0	9.0	79.0	5000	0.0
+Ida	5	Water + RGB	Water	Water + RGB - Water	ap_full	0.8899648544048497	0.777919193133837	0.11204566127101279	0.10453530560440588	0.033217203509495245	0.23566259823339625	5000	0.0
+Ida	5	Water + RGB	Water	Water + RGB - Water	ap_partial_vs_nonflood	0.5475401214369705	0.3804729211966034	0.1670672002403671	0.15957451417619103	0.002295047592572833	0.33287835569221896	5000	0.0
+Ida	5	Water + RGB	Water	Water + RGB - Water	ap_total_vs_nonflood	0.8936202738820203	0.7612368731280255	0.1323834007539948	0.12385656136105488	0.03001692445709179	0.29398355139341475	5000	0.0
+Ida	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	99.0	98.0	1.0	0.0	0.0	3.0	5000	0.0
+Ida	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	18.0	18.0	0.0	1.0	-4.0	9.0	5000	0.0
+Ida	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	3.0	4.0	-1.0	-2.0	-6.0	3.0	5000	0.0
+Ida	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	96.0	94.0	2.0	2.0	-2.0	8.0	5000	0.0
+Ida	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	197.0	195.0	2.0	1.0	-1.0	6.0	5000	0.0
+Ida	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	24.0	24.0	0.0	0.0	-4.0	4.0	5000	0.0
+Ida	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	8.0	9.0	-1.0	-2.0	-7.0	4.0	5000	0.0
+Ida	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	189.0	186.0	3.0	3.0	-3.0	10.0	5000	0.0
+Ida	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_full	0.8899648544048497	0.9067031631023468	-0.01673830869749704	-0.015921207742873422	-0.043127622036260686	-0.0008189700805179872	5000	0.0
+Ida	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_partial_vs_nonflood	0.5475401214369705	0.5586544853296405	-0.011114363892669954	-0.014948525293319304	-0.07753303122100434	0.052632081580312795	5000	0.0
+Ida	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_total_vs_nonflood	0.8936202738820203	0.9099021793671762	-0.016281905485155956	-0.015067917856525392	-0.04314397379036722	0.0007867418653615274	5000	0.0
+Ida	5	RGB (s42)	Water	RGB (s42) - Water	hits	99.0	85.0	14.0	12.0	0.0	38.0	5000	0.0
+Ida	5	RGB (s42)	Water	RGB (s42) - Water	units_hit	15.0	17.0	-2.0	-1.0	-9.0	9.0	5000	0.0
+Ida	5	RGB (s42)	Water	RGB (s42) - Water	partial_hits	2.0	18.0	-16.0	-14.0	-40.0	3.0	5000	0.0
+Ida	5	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	97.0	67.0	30.0	28.0	3.0	57.0	5000	0.0
+Ida	10	RGB (s42)	Water	RGB (s42) - Water	hits	197.0	171.0	26.0	24.0	3.0	59.024999999999636	5000	0.0
+Ida	10	RGB (s42)	Water	RGB (s42) - Water	units_hit	25.0	24.0	1.0	1.0	-6.0	9.0	5000	0.0
+Ida	10	RGB (s42)	Water	RGB (s42) - Water	partial_hits	10.0	23.0	-13.0	-12.0	-44.0	12.0	5000	0.0
+Ida	10	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	187.0	148.0	39.0	37.0	4.0	79.0	5000	0.0
+Ida	5	RGB (s42)	Water	RGB (s42) - Water	ap_full	0.8757369605058213	0.777919193133837	0.09781776737198433	0.08988971257255768	0.007650078984573964	0.22963874403810025	5000	0.0
+Ida	5	RGB (s42)	Water	RGB (s42) - Water	ap_partial_vs_nonflood	0.5080134266311543	0.3804729211966034	0.12754050543455092	0.1238488592806363	-0.0966686762945024	0.3845232732754447	5000	0.0
+Ida	5	RGB (s42)	Water	RGB (s42) - Water	ap_total_vs_nonflood	0.8835175345164844	0.7612368731280255	0.12228066138845894	0.11321770197568654	0.004532992546342349	0.29409721655857984	5000	0.0
+Ida	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	99.0	98.0	1.0	0.0	0.0	3.0	5000	0.0
+Ida	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	15.0	18.0	-3.0	0.0	-8.0	6.0	5000	0.0
+Ida	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	2.0	4.0	-2.0	-2.0	-7.0	2.0	5000	0.0
+Ida	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	97.0	94.0	3.0	3.0	-2.0	8.0	5000	0.0
+Ida	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	197.0	195.0	2.0	0.0	-6.0	4.0	5000	0.0
+Ida	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	25.0	24.0	1.0	1.0	-3.0	6.0	5000	0.0
+Ida	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	10.0	9.0	1.0	0.0	-7.0	8.0	5000	0.0
+Ida	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	187.0	186.0	1.0	1.0	-11.0	8.0	5000	0.0
+Ida	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_full	0.8757369605058213	0.9067031631023468	-0.030966202596525494	-0.029686333737127923	-0.07374349164039817	-0.0007427560739067489	5000	0.0
+Ida	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.5080134266311543	0.5586544853296405	-0.05064105869848612	-0.04922264305113436	-0.15737841889935886	0.07662274763239846	5000	0.0
+Ida	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.8835175345164844	0.9099021793671762	-0.026384644850691807	-0.024754276226829464	-0.07565697759786687	0.006274236800874343	5000	0.0
+Ida	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	99.0	85.0	14.0	12.0	0.0	38.0	5000	0.0
+Ida	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	17.0	17.0	0.0	1.0	-5.0	8.0	5000	0.0
+Ida	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	3.0	18.0	-15.0	-14.0	-32.0	1.0	5000	0.0
+Ida	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	96.0	67.0	29.0	27.0	5.0	53.0	5000	0.0
+Ida	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	197.0	171.0	26.0	24.0	3.0	59.0	5000	0.0
+Ida	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	25.0	24.0	1.0	1.0	-5.0	8.0	5000	0.0
+Ida	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	9.0	23.0	-14.0	-12.0	-41.0	9.0	5000	0.0
+Ida	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	188.0	148.0	40.0	38.0	7.0	77.0	5000	0.0
+Ida	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_full	0.8880570760987447	0.777919193133837	0.11013788296490779	0.1029045565987412	0.032447486105375	0.2311044052516167	5000	0.0
+Ida	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_partial_vs_nonflood	0.5377370056372017	0.3804729211966034	0.1572640844405983	0.14905735179692048	-0.004238996047627188	0.32154651903362913	5000	0.0
+Ida	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_total_vs_nonflood	0.8903930139241064	0.7612368731280255	0.12915614079608095	0.12092553909075915	0.028594505758524548	0.2874283778060468	5000	0.0
+Ida	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	99.0	98.0	1.0	0.0	0.0	3.0	5000	0.0
+Ida	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	17.0	18.0	-1.0	1.0	-4.0	8.0	5000	0.0
+Ida	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	3.0	4.0	-1.0	-1.0	-6.0	6.0	5000	0.0
+Ida	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	96.0	94.0	2.0	2.0	-6.0	8.0	5000	0.0
+Ida	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	197.0	195.0	2.0	0.0	-4.0	4.0	5000	0.0
+Ida	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	25.0	24.0	1.0	1.0	-3.0	6.0	5000	0.0
+Ida	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	9.0	9.0	0.0	0.0	-6.0	7.0	5000	0.0
+Ida	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	188.0	186.0	2.0	1.0	-7.0	7.0	5000	0.0
+Ida	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_full	0.8880570760987447	0.9067031631023468	-0.01864608700360204	-0.017787444693399934	-0.04591824302989134	-0.0023903820557543616	5000	0.0
+Ida	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.5377370056372017	0.5586544853296405	-0.020917479692438734	-0.02192605692576849	-0.0980150433943824	0.045110281992980984	5000	0.0
+Ida	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.8903930139241064	0.9099021793671762	-0.019509165443069798	-0.01853700812635295	-0.04749347105596403	-0.0024609505580607846	5000	0.0
+Ida	5	RGB (s43)	Water	RGB (s43) - Water	hits	98.0	85.0	13.0	12.0	-1.0	38.0	5000	0.0
+Ida	5	RGB (s43)	Water	RGB (s43) - Water	units_hit	15.0	17.0	-2.0	0.0	-6.0	8.0	5000	0.0
+Ida	5	RGB (s43)	Water	RGB (s43) - Water	partial_hits	0.0	18.0	-18.0	-15.0	-41.02499999999999	2.0	5000	0.0
+Ida	5	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	98.0	67.0	31.0	29.0	4.0	59.0	5000	0.0
+Ida	10	RGB (s43)	Water	RGB (s43) - Water	hits	197.0	171.0	26.0	25.0	3.0	62.0	5000	0.0
+Ida	10	RGB (s43)	Water	RGB (s43) - Water	units_hit	23.0	24.0	-1.0	0.0	-7.0	6.0	5000	0.0
+Ida	10	RGB (s43)	Water	RGB (s43) - Water	partial_hits	6.0	23.0	-17.0	-15.0	-49.0	8.0	5000	0.0
+Ida	10	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	191.0	148.0	43.0	42.0	9.0	85.0	5000	0.0
+Ida	5	RGB (s43)	Water	RGB (s43) - Water	ap_full	0.8597143805542975	0.777919193133837	0.08179518742046055	0.07394531724205733	-0.019630743472740193	0.22024838967315502	5000	0.0
+Ida	5	RGB (s43)	Water	RGB (s43) - Water	ap_partial_vs_nonflood	0.47860174842245273	0.3804729211966034	0.09812882722584931	0.0945408311706184	-0.1307868280662071	0.3596545189327417	5000	0.0
+Ida	5	RGB (s43)	Water	RGB (s43) - Water	ap_total_vs_nonflood	0.8727198700454919	0.7612368731280255	0.11148299691746644	0.10340061673229589	-0.017231061113041412	0.2931364721527152	5000	0.0
+Ida	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	98.0	98.0	0.0	0.0	0.0	2.0	5000	0.0
+Ida	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	15.0	18.0	-3.0	1.0	-6.0	7.0	5000	0.0
+Ida	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	0.0	4.0	-4.0	-3.0	-9.0	1.0	5000	0.0
+Ida	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	98.0	94.0	4.0	4.0	-1.0	10.0	5000	0.0
+Ida	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	197.0	195.0	2.0	1.0	-2.0	7.0	5000	0.0
+Ida	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	23.0	24.0	-1.0	0.0	-5.0	4.0	5000	0.0
+Ida	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	6.0	9.0	-3.0	-3.0	-12.0	4.0	5000	0.0
+Ida	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	191.0	186.0	5.0	5.0	-3.0	14.0	5000	0.0
+Ida	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_full	0.8597143805542975	0.9067031631023468	-0.04698878254804928	-0.04466786339101819	-0.10504825026471937	-0.0059657694770516995	5000	0.0
+Ida	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.47860174842245273	0.5586544853296405	-0.08005273690718773	-0.07921655735081623	-0.19338592346991498	0.06850979701173618	5000	0.0
+Ida	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.8727198700454919	0.9099021793671762	-0.037182309321684315	-0.0338918125995481	-0.10169340858499863	0.004825017799683998	5000	0.0
+Ida	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	99.0	85.0	14.0	12.0	0.0	38.0	5000	0.0
+Ida	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	19.0	17.0	2.0	2.0	-4.0	9.0	5000	0.0
+Ida	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	1.0	18.0	-17.0	-15.0	-38.0	0.0	5000	0.0
+Ida	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	98.0	67.0	31.0	29.0	5.0	56.0	5000	0.0
+Ida	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	197.0	171.0	26.0	25.0	3.0	62.0	5000	0.0
+Ida	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	25.0	24.0	1.0	0.0	-6.0	6.0	5000	0.0
+Ida	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	7.0	23.0	-16.0	-15.0	-44.0	6.0	5000	0.0
+Ida	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	190.0	148.0	42.0	42.0	11.0	81.0	5000	0.0
+Ida	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_full	0.8900310038813615	0.777919193133837	0.11211181074752452	0.10441027602837277	0.03242299391137478	0.23603334479676005	5000	0.0
+Ida	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_partial_vs_nonflood	0.5433838675893412	0.3804729211966034	0.1629109463927378	0.15603454819241996	0.0011061548896433946	0.333782420848952	5000	0.0
+Ida	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_total_vs_nonflood	0.8942193758595918	0.7612368731280255	0.1329825027315663	0.12441657582584986	0.029331669066189694	0.29611072355682494	5000	0.0
+Ida	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	99.0	98.0	1.0	0.0	0.0	3.0	5000	0.0
+Ida	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	19.0	18.0	1.0	1.0	-4.0	10.024999999999636	5000	0.0
+Ida	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-7.0	1.0	5000	0.0
+Ida	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	98.0	94.0	4.0	3.0	-1.0	9.0	5000	0.0
+Ida	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	197.0	195.0	2.0	1.0	0.0	7.0	5000	0.0
+Ida	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	25.0	24.0	1.0	0.0	-5.0	4.0	5000	0.0
+Ida	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	7.0	9.0	-2.0	-3.0	-10.0	3.0	5000	0.0
+Ida	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	190.0	186.0	4.0	5.0	-2.0	12.0	5000	0.0
+Ida	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_full	0.8900310038813615	0.9067031631023468	-0.016672159220985305	-0.01588414970161517	-0.043275159249162934	0.00017905730095221553	5000	0.0
+Ida	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.5433838675893412	0.5586544853296405	-0.015270617740299253	-0.018278882233452864	-0.08171379530893604	0.056045702479641454	5000	0.0
+Ida	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.8942193758595918	0.9099021793671762	-0.015682803507584442	-0.014619612667975512	-0.042703625566651	0.002715823218300588	5000	0.0
+Ida	5	RGB (s44)	Water	RGB (s44) - Water	hits	98.0	85.0	13.0	12.0	-1.0	37.0	5000	0.0
+Ida	5	RGB (s44)	Water	RGB (s44) - Water	units_hit	15.0	17.0	-2.0	0.0	-7.0	6.0	5000	0.0
+Ida	5	RGB (s44)	Water	RGB (s44) - Water	partial_hits	1.0	18.0	-17.0	-15.0	-41.0	2.0	5000	0.0
+Ida	5	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	97.0	67.0	30.0	28.0	3.0	58.0	5000	0.0
+Ida	10	RGB (s44)	Water	RGB (s44) - Water	hits	197.0	171.0	26.0	25.0	3.0	61.0	5000	0.0
+Ida	10	RGB (s44)	Water	RGB (s44) - Water	units_hit	24.0	24.0	0.0	0.0	-7.0	6.0	5000	0.0
+Ida	10	RGB (s44)	Water	RGB (s44) - Water	partial_hits	9.0	23.0	-14.0	-13.0	-47.0	10.0	5000	0.0
+Ida	10	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	188.0	148.0	40.0	40.0	7.0	82.0	5000	0.0
+Ida	5	RGB (s44)	Water	RGB (s44) - Water	ap_full	0.8602077598780749	0.777919193133837	0.0822885667442379	0.074307884022205	-0.017803079975727304	0.22042833709154178	5000	0.0
+Ida	5	RGB (s44)	Water	RGB (s44) - Water	ap_partial_vs_nonflood	0.4907392977937864	0.3804729211966034	0.11026637659718297	0.10734874428844021	-0.1221427195194063	0.3726004025944587	5000	0.0
+Ida	5	RGB (s44)	Water	RGB (s44) - Water	ap_total_vs_nonflood	0.8706321561315379	0.7612368731280255	0.10939528300351242	0.10219607027183014	-0.018685406676220182	0.28953484359348836	5000	0.0
+Ida	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	98.0	98.0	0.0	0.0	0.0	2.0	5000	0.0
+Ida	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	15.0	18.0	-3.0	0.0	-6.0	6.0	5000	0.0
+Ida	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	1.0	4.0	-3.0	-2.0	-9.0	1.0	5000	0.0
+Ida	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	97.0	94.0	3.0	3.0	-1.0	9.0	5000	0.0
+Ida	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	197.0	195.0	2.0	1.0	-3.0	6.0	5000	0.0
+Ida	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	24.0	24.0	0.0	0.0	-5.0	4.0	5000	0.0
+Ida	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	9.0	9.0	0.0	-2.0	-9.0	6.0	5000	0.0
+Ida	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	188.0	186.0	2.0	3.0	-6.0	11.0	5000	0.0
+Ida	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_full	0.8602077598780749	0.9067031631023468	-0.046495403224271925	-0.04452568308426619	-0.10143458772489039	-0.009039469063051737	5000	0.0
+Ida	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.4907392977937864	0.5586544853296405	-0.06791518753585407	-0.06592128347104029	-0.17817853634391273	0.07194944438908292	5000	0.0
+Ida	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.8706321561315379	0.9099021793671762	-0.03927002323563833	-0.036190695248040916	-0.10030080034669908	0.0005567174531261532	5000	0.0
+Ida	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	98.0	85.0	13.0	12.0	0.0	38.0	5000	0.0
+Ida	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	19.0	17.0	2.0	2.0	-3.0	9.0	5000	0.0
+Ida	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	3.0	18.0	-15.0	-14.0	-34.0	0.0	5000	0.0
+Ida	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	95.0	67.0	28.0	28.0	5.0	54.0	5000	0.0
+Ida	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	197.0	171.0	26.0	25.0	3.0	61.0	5000	0.0
+Ida	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	23.0	24.0	-1.0	0.0	-6.0	6.0	5000	0.0
+Ida	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	9.0	23.0	-14.0	-13.0	-42.02499999999999	8.0	5000	0.0
+Ida	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	188.0	148.0	40.0	40.0	9.0	79.0	5000	0.0
+Ida	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_full	0.887435590350488	0.777919193133837	0.10951639721665107	0.10154607013040245	0.030384668963061724	0.23238630348496508	5000	0.0
+Ida	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_partial_vs_nonflood	0.5454457986195002	0.3804729211966034	0.16497287742289674	0.1567058066569475	0.0034024084104975695	0.32325104425531237	5000	0.0
+Ida	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_total_vs_nonflood	0.8912325065262632	0.7612368731280255	0.12999563339823772	0.12129072578557942	0.026999648304587134	0.29190490029509625	5000	0.0
+Ida	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	98.0	98.0	0.0	0.0	0.0	3.0	5000	0.0
+Ida	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	19.0	18.0	1.0	2.0	-3.0	10.0	5000	0.0
+Ida	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	3.0	4.0	-1.0	-2.0	-6.0	3.0	5000	0.0
+Ida	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	95.0	94.0	1.0	2.0	-3.0	7.0	5000	0.0
+Ida	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	197.0	195.0	2.0	1.0	-1.0	6.0	5000	0.0
+Ida	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	23.0	24.0	-1.0	0.0	-5.0	4.0	5000	0.0
+Ida	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	9.0	9.0	0.0	-1.0	-7.0	6.0	5000	0.0
+Ida	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	188.0	186.0	2.0	3.0	-5.0	9.0	5000	0.0
+Ida	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_full	0.887435590350488	0.9067031631023468	-0.019267572751858753	-0.018520919578216666	-0.04623076094382922	-0.0031184780051641274	5000	0.0
+Ida	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.5454457986195002	0.5586544853296405	-0.013208686710140305	-0.017705384187201134	-0.08226725935123073	0.05322835046561602	5000	0.0
+Ida	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.8912325065262632	0.9099021793671762	-0.018669672840913032	-0.017523327295571267	-0.046571978740662726	-0.001435422526208692	5000	0.0
+Ian	5	RGB	Water	RGB - Water	hits	101.0	118.0	-17.0	-18.0	-46.0	0.0	5000	0.0
+Ian	5	RGB	Water	RGB - Water	units_hit	21.0	22.0	-1.0	-1.0	-5.0	2.0	5000	0.0
+Ian	5	RGB	Water	RGB - Water	partial_hits	95.0	115.0	-20.0	-20.0	-49.0	-2.975000000000364	5000	0.0
+Ian	5	RGB	Water	RGB - Water	total_flood_hits	6.0	3.0	3.0	2.0	0.0	8.0	5000	0.0
+Ian	10	RGB	Water	RGB - Water	hits	111.0	122.0	-11.0	-11.0	-29.0	1.0	5000	0.0
+Ian	10	RGB	Water	RGB - Water	units_hit	22.0	23.0	-1.0	-1.0	-4.0249999999999915	2.0	5000	0.0
+Ian	10	RGB	Water	RGB - Water	partial_hits	105.0	119.0	-14.0	-14.0	-31.0	-3.0	5000	0.0
+Ian	10	RGB	Water	RGB - Water	total_flood_hits	6.0	3.0	3.0	3.0	0.0	8.0	5000	0.0
+Ian	5	RGB	Water	RGB - Water	ap_full	0.5364416278573143	0.7866293305499538	-0.25018770269263946	-0.237302135618095	-0.41157799159547687	-0.04304004310310509	5000	0.0
+Ian	5	RGB	Water	RGB - Water	ap_partial_vs_nonflood	0.5354443979729315	0.8095403167459672	-0.27409591877303563	-0.2615304114904546	-0.4351212250295299	-0.060840123995122355	5000	0.0
+Ian	5	RGB	Water	RGB - Water	ap_total_vs_nonflood	0.036341878667255016	0.011399536963314506	0.02494234170394051	0.027508625933892646	0.006958256113069115	0.08541097549943279	4322	0.13560000000000005
+Ian	5	RGB	Water + Lab	RGB - Water + Lab	hits	101.0	121.0	-20.0	-19.0	-49.0	-2.0	5000	0.0
+Ian	5	RGB	Water + Lab	RGB - Water + Lab	units_hit	21.0	23.0	-2.0	-1.0	-5.0	2.0	5000	0.0
+Ian	5	RGB	Water + Lab	RGB - Water + Lab	partial_hits	95.0	115.0	-20.0	-19.0	-48.0	-1.0	5000	0.0
+Ian	5	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	6.0	6.0	0.0	0.0	-3.0	0.0	5000	0.0
+Ian	10	RGB	Water + Lab	RGB - Water + Lab	hits	111.0	122.0	-11.0	-11.0	-28.0	-1.0	5000	0.0
+Ian	10	RGB	Water + Lab	RGB - Water + Lab	units_hit	22.0	23.0	-1.0	-1.0	-4.0	0.0	5000	0.0
+Ian	10	RGB	Water + Lab	RGB - Water + Lab	partial_hits	105.0	116.0	-11.0	-11.0	-28.0	-1.0	5000	0.0
+Ian	10	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	6.0	6.0	0.0	0.0	0.0	0.0	5000	0.0
+Ian	5	RGB	Water + Lab	RGB - Water + Lab	ap_full	0.5364416278573143	0.8721148091194604	-0.33567318126214607	-0.32769024229087784	-0.4694251346185326	-0.19270224094473365	5000	0.0
+Ian	5	RGB	Water + Lab	RGB - Water + Lab	ap_partial_vs_nonflood	0.5354443979729315	0.8758789665940301	-0.34043456862109855	-0.33148225124261355	-0.4781220605044246	-0.1919619443770531	5000	0.0
+Ian	5	RGB	Water + Lab	RGB - Water + Lab	ap_total_vs_nonflood	0.036341878667255016	0.38151139721962457	-0.34516951855236955	-0.3457361309207868	-0.5318813405471888	-0.003741777159313355	4322	0.13560000000000005
+Ian	5	Water + RGB	Water	Water + RGB - Water	hits	119.0	118.0	1.0	0.0	-6.0	5.0	5000	0.0
+Ian	5	Water + RGB	Water	Water + RGB - Water	units_hit	23.0	22.0	1.0	1.0	-3.0	4.0	5000	0.0
+Ian	5	Water + RGB	Water	Water + RGB - Water	partial_hits	115.0	115.0	0.0	-1.0	-7.0	2.0	5000	0.0
+Ian	5	Water + RGB	Water	Water + RGB - Water	total_flood_hits	4.0	3.0	1.0	1.0	0.0	5.0	5000	0.0
+Ian	10	Water + RGB	Water	Water + RGB - Water	hits	125.0	122.0	3.0	2.0	-1.0	8.0	5000	0.0
+Ian	10	Water + RGB	Water	Water + RGB - Water	units_hit	24.0	23.0	1.0	1.0	0.0	3.0	5000	0.0
+Ian	10	Water + RGB	Water	Water + RGB - Water	partial_hits	119.0	119.0	0.0	0.0	-2.0249999999999915	0.0	5000	0.0
+Ian	10	Water + RGB	Water	Water + RGB - Water	total_flood_hits	6.0	3.0	3.0	3.0	0.0	8.0	5000	0.0
+Ian	5	Water + RGB	Water	Water + RGB - Water	ap_full	0.8066226647416072	0.7866293305499538	0.01999333419165339	0.021312709947362174	-0.040518396869325034	0.12224229323291465	5000	0.0
+Ian	5	Water + RGB	Water	Water + RGB - Water	ap_partial_vs_nonflood	0.8169972289886294	0.8095403167459672	0.007456912242662206	0.008321074687489105	-0.052314957553645645	0.11312617116261041	5000	0.0
+Ian	5	Water + RGB	Water	Water + RGB - Water	ap_total_vs_nonflood	0.04512361177804549	0.011399536963314506	0.033724074814730984	0.03743845639723738	0.004518980020722938	0.14179656588572195	4322	0.13560000000000005
+Ian	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	119.0	121.0	-2.0	-1.0	-9.0	4.0	5000	0.0
+Ian	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	23.0	23.0	0.0	0.0	-2.0	4.0	5000	0.0
+Ian	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	115.0	115.0	0.0	0.0	-7.0	5.0	5000	0.0
+Ian	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	4.0	6.0	-2.0	-1.0	-5.0	0.0	5000	0.0
+Ian	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	125.0	122.0	3.0	2.0	0.0	9.0	5000	0.0
+Ian	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	24.0	23.0	1.0	1.0	0.0	3.0	5000	0.0
+Ian	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	119.0	116.0	3.0	2.0	0.0	9.0	5000	0.0
+Ian	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	6.0	6.0	0.0	0.0	0.0	0.0	5000	0.0
+Ian	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_full	0.8066226647416072	0.8721148091194604	-0.06549214437785322	-0.06059829801600869	-0.16971455333110275	0.008713055280850248	5000	0.0
+Ian	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_partial_vs_nonflood	0.8169972289886294	0.8758789665940301	-0.05888173760540072	-0.053504445305694315	-0.16588064394556332	0.019920659626064013	5000	0.0
+Ian	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_total_vs_nonflood	0.04512361177804549	0.38151139721962457	-0.3363877854415791	-0.3364134277127826	-0.4959167729152445	-0.006987066401844785	4322	0.13560000000000005
+Ian	5	RGB (s42)	Water	RGB (s42) - Water	hits	101.0	118.0	-17.0	-16.0	-42.0	0.0	5000	0.0
+Ian	5	RGB (s42)	Water	RGB (s42) - Water	units_hit	21.0	22.0	-1.0	-1.0	-5.0	2.0	5000	0.0
+Ian	5	RGB (s42)	Water	RGB (s42) - Water	partial_hits	96.0	115.0	-19.0	-18.0	-44.0	-2.0	5000	0.0
+Ian	5	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	5.0	3.0	2.0	2.0	0.0	6.0	5000	0.0
+Ian	10	RGB (s42)	Water	RGB (s42) - Water	hits	113.0	122.0	-9.0	-9.0	-26.0	3.0	5000	0.0
+Ian	10	RGB (s42)	Water	RGB (s42) - Water	units_hit	22.0	23.0	-1.0	-1.0	-5.0	2.0	5000	0.0
+Ian	10	RGB (s42)	Water	RGB (s42) - Water	partial_hits	107.0	119.0	-12.0	-12.0	-29.0	-1.0	5000	0.0
+Ian	10	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	6.0	3.0	3.0	3.0	0.0	8.0	5000	0.0
+Ian	5	RGB (s42)	Water	RGB (s42) - Water	ap_full	0.5205159759670963	0.7866293305499538	-0.26611335458285745	-0.2501127806228499	-0.4489362321961467	-0.02782959032193609	5000	0.0
+Ian	5	RGB (s42)	Water	RGB (s42) - Water	ap_partial_vs_nonflood	0.516114487604548	0.8095403167459672	-0.2934258291414191	-0.27731090005106	-0.48039222393652026	-0.05147931855540169	5000	0.0
+Ian	5	RGB (s42)	Water	RGB (s42) - Water	ap_total_vs_nonflood	0.04399733263369627	0.011399536963314506	0.03259779567038176	0.03817641646654081	0.012816384901791827	0.10216784501872267	4322	0.13560000000000005
+Ian	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	101.0	121.0	-20.0	-18.0	-44.0	-2.0	5000	0.0
+Ian	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	21.0	23.0	-2.0	-1.0	-5.0	2.0	5000	0.0
+Ian	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	96.0	115.0	-19.0	-17.0	-43.0	-1.0	5000	0.0
+Ian	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	5.0	6.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Ian	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	113.0	122.0	-9.0	-8.0	-25.0	0.0	5000	0.0
+Ian	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	22.0	23.0	-1.0	-1.0	-4.0	0.0	5000	0.0
+Ian	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	107.0	116.0	-9.0	-8.0	-25.0	0.0	5000	0.0
+Ian	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	6.0	6.0	0.0	0.0	0.0	0.0	5000	0.0
+Ian	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_full	0.5205159759670963	0.8721148091194604	-0.35159883315236407	-0.3388351675196202	-0.5112440391295582	-0.17772776475009902	5000	0.0
+Ian	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.516114487604548	0.8758789665940301	-0.35976447898948205	-0.3467091308465228	-0.5245158602452207	-0.18162441751355635	5000	0.0
+Ian	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.04399733263369627	0.38151139721962457	-0.3375140645859283	-0.33681787506638355	-0.5441235348591585	0.022339470591638988	4322	0.13560000000000005
+Ian	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	120.0	118.0	2.0	1.0	-6.0	7.0	5000	0.0
+Ian	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	23.0	22.0	1.0	1.0	-2.0	4.0	5000	0.0
+Ian	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	115.0	115.0	0.0	-1.0	-7.0	2.0	5000	0.0
+Ian	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	5.0	3.0	2.0	2.0	0.0	6.0	5000	0.0
+Ian	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	125.0	122.0	3.0	2.0	-1.0	8.0	5000	0.0
+Ian	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	24.0	23.0	1.0	1.0	0.0	3.0	5000	0.0
+Ian	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	119.0	119.0	0.0	0.0	-2.0	0.0	5000	0.0
+Ian	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	6.0	3.0	3.0	3.0	0.0	8.0	5000	0.0
+Ian	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_full	0.8462620833328781	0.7866293305499538	0.05963275278292435	0.05889553601040959	-0.011333027971888492	0.19366344988051348	5000	0.0
+Ian	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_partial_vs_nonflood	0.8574686909437028	0.8095403167459672	0.04792837419773566	0.0465398843097542	-0.023448894915060033	0.18791384648506357	5000	0.0
+Ian	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_total_vs_nonflood	0.04952468352938946	0.011399536963314506	0.038125146566074956	0.04308031991240571	0.0077746099992071094	0.15873126310365132	4322	0.13560000000000005
+Ian	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	120.0	121.0	-1.0	-1.0	-8.0	5.0	5000	0.0
+Ian	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	23.0	23.0	0.0	0.0	-1.0	4.0	5000	0.0
+Ian	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	115.0	115.0	0.0	0.0	-7.0	6.0	5000	0.0
+Ian	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	5.0	6.0	-1.0	-1.0	-4.0	0.0	5000	0.0
+Ian	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	125.0	122.0	3.0	3.0	0.0	9.0	5000	0.0
+Ian	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	24.0	23.0	1.0	1.0	0.0	3.0	5000	0.0
+Ian	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	119.0	116.0	3.0	3.0	0.0	9.0	5000	0.0
+Ian	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	6.0	6.0	0.0	0.0	0.0	0.0	5000	0.0
+Ian	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_full	0.8462620833328781	0.8721148091194604	-0.025852725786582265	-0.02130878801275099	-0.11541994042054925	0.03882229225562945	5000	0.0
+Ian	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.8574686909437028	0.8758789665940301	-0.018410275650327268	-0.013775389364950485	-0.11058536877308739	0.0514528378742529	5000	0.0
+Ian	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.04952468352938946	0.38151139721962457	-0.33198671369023514	-0.33025051429405883	-0.49822450373405897	-0.0031098411063593145	4322	0.13560000000000005
+Ian	5	RGB (s43)	Water	RGB (s43) - Water	hits	97.0	118.0	-21.0	-20.0	-52.0	-1.0	5000	0.0
+Ian	5	RGB (s43)	Water	RGB (s43) - Water	units_hit	20.0	22.0	-2.0	-2.0	-6.0	2.0	5000	0.0
+Ian	5	RGB (s43)	Water	RGB (s43) - Water	partial_hits	92.0	115.0	-23.0	-22.0	-53.0	-3.0	5000	0.0
+Ian	5	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	5.0	3.0	2.0	1.0	-1.0	5.0	5000	0.0
+Ian	10	RGB (s43)	Water	RGB (s43) - Water	hits	109.0	122.0	-13.0	-12.0	-30.0	-1.0	5000	0.0
+Ian	10	RGB (s43)	Water	RGB (s43) - Water	units_hit	22.0	23.0	-1.0	-1.0	-5.0	2.0	5000	0.0
+Ian	10	RGB (s43)	Water	RGB (s43) - Water	partial_hits	104.0	119.0	-15.0	-14.0	-32.0	-3.0	5000	0.0
+Ian	10	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	5.0	3.0	2.0	2.0	0.0	5.0	5000	0.0
+Ian	5	RGB (s43)	Water	RGB (s43) - Water	ap_full	0.5193650649311216	0.7866293305499538	-0.2672642656188322	-0.25548494790159415	-0.4252259959664608	-0.05907203724229271	5000	0.0
+Ian	5	RGB (s43)	Water	RGB (s43) - Water	ap_partial_vs_nonflood	0.5236893731138391	0.8095403167459672	-0.28585094363212804	-0.27408644197916415	-0.4462210260063903	-0.07190350762794576	5000	0.0
+Ian	5	RGB (s43)	Water	RGB (s43) - Water	ap_total_vs_nonflood	0.021943883357681607	0.011399536963314506	0.010544346394367101	0.011072450080200778	0.001384369392959236	0.04660089343066021	4322	0.13560000000000005
+Ian	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	97.0	121.0	-24.0	-22.0	-54.0	-3.0	5000	0.0
+Ian	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	20.0	23.0	-3.0	-2.0	-6.0	1.0	5000	0.0
+Ian	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	92.0	115.0	-23.0	-21.0	-52.0	-2.0	5000	0.0
+Ian	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	5.0	6.0	-1.0	-1.0	-6.0	0.0	5000	0.0
+Ian	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	109.0	122.0	-13.0	-12.0	-29.0	-2.0	5000	0.0
+Ian	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	22.0	23.0	-1.0	-1.0	-4.0	0.0	5000	0.0
+Ian	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	104.0	116.0	-12.0	-11.0	-28.0	-1.0	5000	0.0
+Ian	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	5.0	6.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Ian	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_full	0.5193650649311216	0.8721148091194604	-0.3527497441883388	-0.34542920092726015	-0.4939487112473245	-0.19594453078218338	5000	0.0
+Ian	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.5236893731138391	0.8758789665940301	-0.35218959348019097	-0.34445769700663287	-0.4985942752514257	-0.19025350934120613	5000	0.0
+Ian	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.021943883357681607	0.38151139721962457	-0.35956751386194297	-0.36309642964734323	-0.552675343491133	-0.01016820786882692	4322	0.13560000000000005
+Ian	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	116.0	118.0	-2.0	-1.0	-8.0	4.0	5000	0.0
+Ian	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	21.0	22.0	-1.0	0.0	-4.0	4.0	5000	0.0
+Ian	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	111.0	115.0	-4.0	-2.0	-9.0	2.0	5000	0.0
+Ian	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	5.0	3.0	2.0	1.0	0.0	5.0	5000	0.0
+Ian	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	124.0	122.0	2.0	2.0	-1.0	5.0	5000	0.0
+Ian	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	24.0	23.0	1.0	1.0	0.0	3.0	5000	0.0
+Ian	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	119.0	119.0	0.0	0.0	-1.0	1.0	5000	0.0
+Ian	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	5.0	3.0	2.0	2.0	0.0	5.0	5000	0.0
+Ian	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_full	0.7941830265526232	0.7866293305499538	0.007553696002669419	0.00813453482180071	-0.04996692204422673	0.10469112208772997	5000	0.0
+Ian	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_partial_vs_nonflood	0.8065861375790881	0.8095403167459672	-0.002954179166879012	-0.0018830542748577428	-0.06060377068070488	0.09567930970032454	5000	0.0
+Ian	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_total_vs_nonflood	0.03678908436038239	0.011399536963314506	0.025389547397067884	0.027799091120914034	0.0018099158482094528	0.11444952419168089	4322	0.13560000000000005
+Ian	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	116.0	121.0	-5.0	-2.0	-11.0	3.0	5000	0.0
+Ian	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	21.0	23.0	-2.0	0.0	-3.0	3.0	5000	0.0
+Ian	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	111.0	115.0	-4.0	-1.0	-9.0	5.0	5000	0.0
+Ian	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	5.0	6.0	-1.0	-1.0	-5.0	0.0	5000	0.0
+Ian	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	124.0	122.0	2.0	2.0	-3.0	9.0	5000	0.0
+Ian	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	24.0	23.0	1.0	1.0	0.0	3.0	5000	0.0
+Ian	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	119.0	116.0	3.0	3.0	0.0	9.0	5000	0.0
+Ian	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	5.0	6.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Ian	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_full	0.7941830265526232	0.8721148091194604	-0.0779317825668372	-0.07314030022972412	-0.1893747465661644	0.002495425663411526	5000	0.0
+Ian	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.8065861375790881	0.8758789665940301	-0.06929282901494194	-0.06330649683254741	-0.18419353976374644	0.016160530200009637	5000	0.0
+Ian	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.03678908436038239	0.38151139721962457	-0.34472231285924215	-0.34578929820735166	-0.5038439656142991	-0.010013660436242557	4322	0.13560000000000005
+Ian	5	RGB (s44)	Water	RGB (s44) - Water	hits	93.0	118.0	-25.0	-23.0	-56.0	-2.0	5000	0.0
+Ian	5	RGB (s44)	Water	RGB (s44) - Water	units_hit	19.0	22.0	-3.0	-3.0	-9.0	1.0	5000	0.0
+Ian	5	RGB (s44)	Water	RGB (s44) - Water	partial_hits	87.0	115.0	-28.0	-26.0	-59.0	-5.0	5000	0.0
+Ian	5	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	6.0	3.0	3.0	3.0	0.0	8.0	5000	0.0
+Ian	10	RGB (s44)	Water	RGB (s44) - Water	hits	108.0	122.0	-14.0	-13.0	-33.0	0.0	5000	0.0
+Ian	10	RGB (s44)	Water	RGB (s44) - Water	units_hit	22.0	23.0	-1.0	-1.0	-5.0	2.0	5000	0.0
+Ian	10	RGB (s44)	Water	RGB (s44) - Water	partial_hits	102.0	119.0	-17.0	-16.0	-35.0	-3.0	5000	0.0
+Ian	10	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	6.0	3.0	3.0	3.0	0.0	8.0	5000	0.0
+Ian	5	RGB (s44)	Water	RGB (s44) - Water	ap_full	0.33895196635268166	0.7866293305499538	-0.4476773641972721	-0.43055681206353585	-0.5813753095467604	-0.2561434698052475	5000	0.0
+Ian	5	RGB (s44)	Water	RGB (s44) - Water	ap_partial_vs_nonflood	0.3310894650856039	0.8095403167459672	-0.4784508516603633	-0.46060128059334704	-0.6081523915725989	-0.28953172211752776	5000	0.0
+Ian	5	RGB (s44)	Water	RGB (s44) - Water	ap_total_vs_nonflood	0.02826894607965464	0.011399536963314506	0.016869409116340134	0.018187782816453647	0.004085313487325531	0.04933666369119459	4322	0.13560000000000005
+Ian	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	93.0	121.0	-28.0	-25.0	-57.0	-4.0	5000	0.0
+Ian	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	19.0	23.0	-4.0	-3.0	-8.0	0.0	5000	0.0
+Ian	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	87.0	115.0	-28.0	-25.0	-57.0	-4.0	5000	0.0
+Ian	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	6.0	6.0	0.0	0.0	-2.0	0.0	5000	0.0
+Ian	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	108.0	122.0	-14.0	-13.0	-31.02499999999999	-1.0	5000	0.0
+Ian	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	22.0	23.0	-1.0	-1.0	-4.0	0.0	5000	0.0
+Ian	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	102.0	116.0	-14.0	-13.0	-31.02499999999999	-1.0	5000	0.0
+Ian	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	6.0	6.0	0.0	0.0	0.0	0.0	5000	0.0
+Ian	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_full	0.33895196635268166	0.8721148091194604	-0.5331628427667787	-0.521669989299032	-0.6282693904928004	-0.404129559962115	5000	0.0
+Ian	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.3310894650856039	0.8758789665940301	-0.5447895015084262	-0.5328237390518649	-0.6413384392992721	-0.41107674440775505	5000	0.0
+Ian	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.02826894607965464	0.38151139721962457	-0.35324245113996994	-0.3556203286058044	-0.5600913284875135	-0.0015449394991505516	4322	0.13560000000000005
+Ian	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	118.0	118.0	0.0	-1.0	-9.0	6.0	5000	0.0
+Ian	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	22.0	22.0	0.0	0.0	-4.0	4.0	5000	0.0
+Ian	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	112.0	115.0	-3.0	-3.0	-10.024999999999991	2.0	5000	0.0
+Ian	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	6.0	3.0	3.0	2.0	0.0	8.0	5000	0.0
+Ian	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	124.0	122.0	2.0	2.0	-3.0	7.0	5000	0.0
+Ian	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	24.0	23.0	1.0	1.0	0.0	3.0	5000	0.0
+Ian	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	118.0	119.0	-1.0	-1.0	-4.0	0.0	5000	0.0
+Ian	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	6.0	3.0	3.0	3.0	0.0	8.0	5000	0.0
+Ian	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_full	0.7140674357625842	0.7866293305499538	-0.07256189478736952	-0.061484611356940944	-0.15834342882616848	0.029529190233587976	5000	0.0
+Ian	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_partial_vs_nonflood	0.719091745488255	0.8095403167459672	-0.09044857125771211	-0.07935137092405775	-0.17883565082944192	0.010342319822390728	5000	0.0
+Ian	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_total_vs_nonflood	0.04239020356550473	0.011399536963314506	0.03099066660219022	0.0342703547834384	0.006436090339762903	0.12421397605411826	4322	0.13560000000000005
+Ian	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	118.0	121.0	-3.0	-2.0	-10.024999999999991	5.0	5000	0.0
+Ian	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	22.0	23.0	-1.0	0.0	-3.0	4.0	5000	0.0
+Ian	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	112.0	115.0	-3.0	-1.0	-10.0	5.0	5000	0.0
+Ian	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	6.0	6.0	0.0	0.0	-3.0	0.0	5000	0.0
+Ian	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	124.0	122.0	2.0	2.0	0.0	6.0	5000	0.0
+Ian	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	24.0	23.0	1.0	1.0	0.0	3.0	5000	0.0
+Ian	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	118.0	116.0	2.0	2.0	0.0	6.0	5000	0.0
+Ian	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	6.0	6.0	0.0	0.0	0.0	0.0	5000	0.0
+Ian	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_full	0.7140674357625842	0.8721148091194604	-0.15804737335687613	-0.15007038487492674	-0.2924230335294444	-0.04364797315358501	5000	0.0
+Ian	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.719091745488255	0.8758789665940301	-0.15678722110577503	-0.14827918863593065	-0.2953354276406164	-0.037774585227424246	5000	0.0
+Ian	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.04239020356550473	0.38151139721962457	-0.33912119365411986	-0.3392258900653359	-0.5051731591665445	-0.004747430920664092	4322	0.13560000000000005
+Harvey	5	RGB	Water	RGB - Water	hits	130.0	145.0	-15.0	-13.0	-38.0	2.0	5000	0.0
+Harvey	5	RGB	Water	RGB - Water	units_hit	34.0	54.0	-20.0	-19.0	-30.0	-7.0	5000	0.0
+Harvey	5	RGB	Water	RGB - Water	partial_hits	104.0	74.0	30.0	28.0	3.9750000000000085	50.0	5000	0.0
+Harvey	5	RGB	Water	RGB - Water	total_flood_hits	26.0	71.0	-45.0	-42.0	-61.0	-24.0	5000	0.0
+Harvey	10	RGB	Water	RGB - Water	hits	273.0	287.0	-14.0	-15.0	-41.0	3.0	5000	0.0
+Harvey	10	RGB	Water	RGB - Water	units_hit	68.0	84.0	-16.0	-17.0	-28.0	-7.0	5000	0.0
+Harvey	10	RGB	Water	RGB - Water	partial_hits	190.0	131.0	59.0	57.0	32.0	83.0	5000	0.0
+Harvey	10	RGB	Water	RGB - Water	total_flood_hits	83.0	156.0	-73.0	-73.0	-100.0	-49.0	5000	0.0
+Harvey	5	RGB	Water	RGB - Water	ap_full	0.8034690674933712	0.9510171716301183	-0.14754810413674713	-0.14444346506722272	-0.2185019686579789	-0.07894675216052134	5000	0.0
+Harvey	5	RGB	Water	RGB - Water	ap_partial_vs_nonflood	0.7732537474174582	0.9169080026405348	-0.14365425522307662	-0.1353544630785824	-0.27619376587548555	0.002933153430121081	5000	0.0
+Harvey	5	RGB	Water	RGB - Water	ap_total_vs_nonflood	0.684873100647531	0.9197097762902082	-0.23483667564267718	-0.23045469098625043	-0.3220012163474759	-0.14446442523612738	5000	0.0
+Harvey	5	RGB	Water + Lab	RGB - Water + Lab	hits	130.0	140.0	-10.0	-8.0	-33.0	9.0	5000	0.0
+Harvey	5	RGB	Water + Lab	RGB - Water + Lab	units_hit	34.0	39.0	-5.0	-5.0	-15.0	4.0	5000	0.0
+Harvey	5	RGB	Water + Lab	RGB - Water + Lab	partial_hits	104.0	129.0	-25.0	-24.0	-46.0	-6.0	5000	0.0
+Harvey	5	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	26.0	11.0	15.0	15.0	1.0	31.0	5000	0.0
+Harvey	10	RGB	Water + Lab	RGB - Water + Lab	hits	273.0	280.0	-7.0	-6.0	-32.0	12.0	5000	0.0
+Harvey	10	RGB	Water + Lab	RGB - Water + Lab	units_hit	68.0	63.0	5.0	3.0	-7.0	12.0	5000	0.0
+Harvey	10	RGB	Water + Lab	RGB - Water + Lab	partial_hits	190.0	215.0	-25.0	-23.0	-42.0	-7.0	5000	0.0
+Harvey	10	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	83.0	65.0	18.0	17.0	-4.0	36.0	5000	0.0
+Harvey	5	RGB	Water + Lab	RGB - Water + Lab	ap_full	0.8034690674933712	0.9031407602124827	-0.09967169271911147	-0.09602613968084939	-0.16621406743350284	-0.033592426659532264	5000	0.0
+Harvey	5	RGB	Water + Lab	RGB - Water + Lab	ap_partial_vs_nonflood	0.7732537474174582	0.9227030439305435	-0.14944929651308525	-0.1400398686471947	-0.27638779257420815	-0.007702078925500166	5000	0.0
+Harvey	5	RGB	Water + Lab	RGB - Water + Lab	ap_total_vs_nonflood	0.684873100647531	0.8011166099685086	-0.1162435093209776	-0.11392516400234742	-0.2070758769825737	-0.02539570309470545	5000	0.0
+Harvey	5	Water + RGB	Water	Water + RGB - Water	hits	146.0	145.0	1.0	1.0	-2.0	4.0	5000	0.0
+Harvey	5	Water + RGB	Water	Water + RGB - Water	units_hit	41.0	54.0	-13.0	-12.0	-21.0	-3.0	5000	0.0
+Harvey	5	Water + RGB	Water	Water + RGB - Water	partial_hits	110.0	74.0	36.0	34.0	19.0	49.0	5000	0.0
+Harvey	5	Water + RGB	Water	Water + RGB - Water	total_flood_hits	36.0	71.0	-35.0	-32.0	-48.02499999999999	-17.0	5000	0.0
+Harvey	10	Water + RGB	Water	Water + RGB - Water	hits	290.0	287.0	3.0	2.0	-6.0	10.0	5000	0.0
+Harvey	10	Water + RGB	Water	Water + RGB - Water	units_hit	72.0	84.0	-12.0	-13.0	-23.0	-3.0	5000	0.0
+Harvey	10	Water + RGB	Water	Water + RGB - Water	partial_hits	195.0	131.0	64.0	65.0	42.0	88.0	5000	0.0
+Harvey	10	Water + RGB	Water	Water + RGB - Water	total_flood_hits	95.0	156.0	-61.0	-63.0	-86.0	-40.0	5000	0.0
+Harvey	5	Water + RGB	Water	Water + RGB - Water	ap_full	0.9496768851790016	0.9510171716301183	-0.0013402864511167234	-0.0017974635902234248	-0.01830134650177219	0.015372699365928777	5000	0.0
+Harvey	5	Water + RGB	Water	Water + RGB - Water	ap_partial_vs_nonflood	0.9514366940043095	0.9169080026405348	0.03452869136377468	0.03311971526546548	0.005259110036732124	0.0708443338139386	5000	0.0
+Harvey	5	Water + RGB	Water	Water + RGB - Water	ap_total_vs_nonflood	0.9027409546398311	0.9197097762902082	-0.016968821650377164	-0.01693307640881958	-0.049347739521291734	0.013186783024966307	5000	0.0
+Harvey	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	146.0	140.0	6.0	6.0	0.0	14.0	5000	0.0
+Harvey	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	41.0	39.0	2.0	2.0	-7.0	10.0	5000	0.0
+Harvey	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	110.0	129.0	-19.0	-18.0	-33.0	-6.0	5000	0.0
+Harvey	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	36.0	11.0	25.0	25.0	12.0	40.0	5000	0.0
+Harvey	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	290.0	280.0	10.0	11.0	3.0	23.0	5000	0.0
+Harvey	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	72.0	63.0	9.0	7.0	-1.0	15.0	5000	0.0
+Harvey	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	195.0	215.0	-20.0	-16.0	-31.0	-1.0	5000	0.0
+Harvey	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	95.0	65.0	30.0	27.0	12.0	43.0	5000	0.0
+Harvey	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_full	0.9496768851790016	0.9031407602124827	0.04653612496651893	0.04591174101353984	0.02119239822107688	0.0768547328990867	5000	0.0
+Harvey	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_partial_vs_nonflood	0.9514366940043095	0.9227030439305435	0.02873365007376605	0.028195778918345016	0.0036780736569425247	0.05962369067880382	5000	0.0
+Harvey	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_total_vs_nonflood	0.9027409546398311	0.8011166099685086	0.10162434467132242	0.09854708244482924	0.04920912574259098	0.15491277969665956	5000	0.0
+Harvey	5	RGB (s42)	Water	RGB (s42) - Water	hits	132.0	145.0	-13.0	-12.0	-34.0	2.0	5000	0.0
+Harvey	5	RGB (s42)	Water	RGB (s42) - Water	units_hit	36.0	54.0	-18.0	-15.0	-26.0	-2.0	5000	0.0
+Harvey	5	RGB (s42)	Water	RGB (s42) - Water	partial_hits	98.0	74.0	24.0	21.0	-2.0249999999999915	42.0	5000	0.0
+Harvey	5	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	34.0	71.0	-37.0	-34.0	-53.0	-14.0	5000	0.0
+Harvey	10	RGB (s42)	Water	RGB (s42) - Water	hits	273.0	287.0	-14.0	-14.0	-40.0	3.0	5000	0.0
+Harvey	10	RGB (s42)	Water	RGB (s42) - Water	units_hit	67.0	84.0	-17.0	-16.0	-27.0	-6.0	5000	0.0
+Harvey	10	RGB (s42)	Water	RGB (s42) - Water	partial_hits	181.0	131.0	50.0	48.0	24.0	73.0	5000	0.0
+Harvey	10	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	92.0	156.0	-64.0	-63.0	-89.0	-38.0	5000	0.0
+Harvey	5	RGB (s42)	Water	RGB (s42) - Water	ap_full	0.8056302514753694	0.9510171716301183	-0.14538692015474897	-0.14185499513501854	-0.21464404682730556	-0.07996301747301306	5000	0.0
+Harvey	5	RGB (s42)	Water	RGB (s42) - Water	ap_partial_vs_nonflood	0.7771538463434055	0.9169080026405348	-0.1397541562971294	-0.1312139951395182	-0.27111210507318184	-0.002209828083728056	5000	0.0
+Harvey	5	RGB (s42)	Water	RGB (s42) - Water	ap_total_vs_nonflood	0.6900779964226905	0.9197097762902082	-0.2296317798675177	-0.224874215821722	-0.31738385279189174	-0.14067527800955718	5000	0.0
+Harvey	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	132.0	140.0	-8.0	-7.0	-30.0	9.0	5000	0.0
+Harvey	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	36.0	39.0	-3.0	-1.0	-12.0	9.0	5000	0.0
+Harvey	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	98.0	129.0	-31.0	-31.0	-52.0	-13.0	5000	0.0
+Harvey	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	34.0	11.0	23.0	23.0	8.0	41.0	5000	0.0
+Harvey	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	273.0	280.0	-7.0	-5.0	-32.02499999999999	15.0	5000	0.0
+Harvey	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	67.0	63.0	4.0	4.0	-5.0	12.0	5000	0.0
+Harvey	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	181.0	215.0	-34.0	-33.0	-53.0	-14.0	5000	0.0
+Harvey	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	92.0	65.0	27.0	27.0	6.0	48.0	5000	0.0
+Harvey	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_full	0.8056302514753694	0.9031407602124827	-0.09751050873711331	-0.09421204604901728	-0.16312636810766118	-0.03285570777374202	5000	0.0
+Harvey	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.7771538463434055	0.9227030439305435	-0.14554919758713802	-0.13618593404191087	-0.2707196735020791	-0.012346460241398101	5000	0.0
+Harvey	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.6900779964226905	0.8011166099685086	-0.11103861354581812	-0.10913354882753679	-0.20502375761691344	-0.01856454300424496	5000	0.0
+Harvey	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	146.0	145.0	1.0	1.0	-3.0	4.0	5000	0.0
+Harvey	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	41.0	54.0	-13.0	-11.0	-19.0	-1.0	5000	0.0
+Harvey	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	107.0	74.0	33.0	30.0	12.0	47.0	5000	0.0
+Harvey	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	39.0	71.0	-32.0	-29.0	-46.0	-11.0	5000	0.0
+Harvey	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	291.0	287.0	4.0	3.0	-4.0	11.0	5000	0.0
+Harvey	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	70.0	84.0	-14.0	-13.0	-23.0	-4.0	5000	0.0
+Harvey	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	188.0	131.0	57.0	57.0	35.0	78.0	5000	0.0
+Harvey	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	103.0	156.0	-53.0	-54.0	-76.0	-31.0	5000	0.0
+Harvey	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_full	0.9509444406750092	0.9510171716301183	-7.273095510917926e-05	-0.0005622176339979412	-0.015301285320991934	0.015519469302948752	5000	0.0
+Harvey	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_partial_vs_nonflood	0.9503619382324027	0.9169080026405348	0.03345393559186782	0.0320018294892947	0.005309503725066332	0.06860103387225668	5000	0.0
+Harvey	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_total_vs_nonflood	0.9075632768463607	0.9197097762902082	-0.012146499443847492	-0.012281611978199047	-0.04096999806548815	0.01441786361709474	5000	0.0
+Harvey	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	146.0	140.0	6.0	6.0	0.0	14.0	5000	0.0
+Harvey	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	41.0	39.0	2.0	3.0	-6.0	12.0	5000	0.0
+Harvey	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	107.0	129.0	-22.0	-22.0	-37.0	-9.975000000000364	5000	0.0
+Harvey	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	39.0	11.0	28.0	28.0	15.0	44.0	5000	0.0
+Harvey	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	291.0	280.0	11.0	12.0	3.0	26.0	5000	0.0
+Harvey	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	70.0	63.0	7.0	7.0	-2.0	15.0	5000	0.0
+Harvey	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	188.0	215.0	-27.0	-24.0	-41.0	-8.0	5000	0.0
+Harvey	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	103.0	65.0	38.0	36.0	19.0	54.0	5000	0.0
+Harvey	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_full	0.9509444406750092	0.9031407602124827	0.04780368046252648	0.04707166586486855	0.022193005285028038	0.07846189679252566	5000	0.0
+Harvey	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.9503619382324027	0.9227030439305435	0.027658894301859194	0.0272114517299879	0.0030158090715234455	0.05757925376346127	5000	0.0
+Harvey	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.9075632768463607	0.8011166099685086	0.10644666687785209	0.10318488281705246	0.05322202349412285	0.1616794346601602	5000	0.0
+Harvey	5	RGB (s43)	Water	RGB (s43) - Water	hits	131.0	145.0	-14.0	-13.0	-35.0	2.0	5000	0.0
+Harvey	5	RGB (s43)	Water	RGB (s43) - Water	units_hit	32.0	54.0	-22.0	-20.0	-30.0	-8.0	5000	0.0
+Harvey	5	RGB (s43)	Water	RGB (s43) - Water	partial_hits	111.0	74.0	37.0	34.0	13.0	54.0	5000	0.0
+Harvey	5	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	20.0	71.0	-51.0	-48.0	-65.0	-32.0	5000	0.0
+Harvey	10	RGB (s43)	Water	RGB (s43) - Water	hits	270.0	287.0	-17.0	-15.0	-42.0	3.0	5000	0.0
+Harvey	10	RGB (s43)	Water	RGB (s43) - Water	units_hit	63.0	84.0	-21.0	-20.0	-31.0	-10.0	5000	0.0
+Harvey	10	RGB (s43)	Water	RGB (s43) - Water	partial_hits	198.0	131.0	67.0	64.0	37.0	92.0	5000	0.0
+Harvey	10	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	72.0	156.0	-84.0	-80.0	-108.0	-53.0	5000	0.0
+Harvey	5	RGB (s43)	Water	RGB (s43) - Water	ap_full	0.8142208112987641	0.9510171716301183	-0.13679636033135423	-0.1336022467228769	-0.20542859360976853	-0.06924437979275973	5000	0.0
+Harvey	5	RGB (s43)	Water	RGB (s43) - Water	ap_partial_vs_nonflood	0.7837230599559994	0.9169080026405348	-0.1331849426845354	-0.12475496787801832	-0.26480778859546017	0.009252400520650366	5000	0.0
+Harvey	5	RGB (s43)	Water	RGB (s43) - Water	ap_total_vs_nonflood	0.6986085350841185	0.9197097762902082	-0.22110124120608976	-0.21759885794210448	-0.30664485593885665	-0.13111703161052327	5000	0.0
+Harvey	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	131.0	140.0	-9.0	-8.0	-31.0	8.0	5000	0.0
+Harvey	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	32.0	39.0	-7.0	-6.0	-16.0	3.0	5000	0.0
+Harvey	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	111.0	129.0	-18.0	-18.0	-36.0	-2.0	5000	0.0
+Harvey	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	20.0	11.0	9.0	9.0	-2.0	23.0	5000	0.0
+Harvey	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	270.0	280.0	-10.0	-6.0	-32.0	12.0	5000	0.0
+Harvey	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	63.0	63.0	0.0	0.0	-9.0	8.0	5000	0.0
+Harvey	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	198.0	215.0	-17.0	-17.0	-35.0	0.0	5000	0.0
+Harvey	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	72.0	65.0	7.0	10.0	-10.0	29.0	5000	0.0
+Harvey	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_full	0.8142208112987641	0.9031407602124827	-0.08891994891371857	-0.08492435966912176	-0.15465414042449757	-0.024680696013022	5000	0.0
+Harvey	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.7837230599559994	0.9227030439305435	-0.13897998397454403	-0.12916800561323805	-0.2652540112227322	-0.0006543105297806657	5000	0.0
+Harvey	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.6986085350841185	0.8011166099685086	-0.10250807488439018	-0.10001181641070439	-0.18889934244650528	-0.015656598563615072	5000	0.0
+Harvey	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	147.0	145.0	2.0	1.0	-1.0	5.0	5000	0.0
+Harvey	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	40.0	54.0	-14.0	-13.0	-22.0	-3.0	5000	0.0
+Harvey	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	115.0	74.0	41.0	38.0	24.0	53.0	5000	0.0
+Harvey	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	32.0	71.0	-39.0	-36.0	-52.0	-23.0	5000	0.0
+Harvey	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	289.0	287.0	2.0	2.0	-7.0	10.0	5000	0.0
+Harvey	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	69.0	84.0	-15.0	-15.0	-25.0	-5.0	5000	0.0
+Harvey	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	203.0	131.0	72.0	71.0	46.0	96.0	5000	0.0
+Harvey	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	86.0	156.0	-70.0	-69.0	-94.0	-45.0	5000	0.0
+Harvey	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_full	0.9493986724973998	0.9510171716301183	-0.0016184991327184983	-0.0020666404000519445	-0.01921884906873369	0.015586528170983199	5000	0.0
+Harvey	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_partial_vs_nonflood	0.9522397371080235	0.9169080026405348	0.03533173446748861	0.0335650499680098	0.005288898996315429	0.07207815065160061	5000	0.0
+Harvey	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_total_vs_nonflood	0.9006265030278899	0.9197097762902082	-0.01908327326231829	-0.01920270018825021	-0.05211971952333773	0.012020277566927768	5000	0.0
+Harvey	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	147.0	140.0	7.0	6.0	0.0	14.0	5000	0.0
+Harvey	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	40.0	39.0	1.0	1.0	-7.0	9.0	5000	0.0
+Harvey	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	115.0	129.0	-14.0	-14.0	-25.0	-3.0	5000	0.0
+Harvey	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	32.0	11.0	21.0	20.0	9.0	33.0	5000	0.0
+Harvey	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	289.0	280.0	9.0	11.0	3.0	21.0	5000	0.0
+Harvey	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	69.0	63.0	6.0	5.0	-3.0	13.0	5000	0.0
+Harvey	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	203.0	215.0	-12.0	-10.0	-24.0	3.0	5000	0.0
+Harvey	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	86.0	65.0	21.0	21.0	6.0	36.0	5000	0.0
+Harvey	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_full	0.9493986724973998	0.9031407602124827	0.04625791228491716	0.04557415920840979	0.021486096050855243	0.07572583442601717	5000	0.0
+Harvey	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.9522397371080235	0.9227030439305435	0.029536693177479978	0.028532462770210543	0.004073765577103545	0.060726590645626945	5000	0.0
+Harvey	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.9006265030278899	0.8011166099685086	0.0995098930593813	0.09631556823064535	0.04889070063626748	0.15155614667459005	5000	0.0
+Harvey	5	RGB (s44)	Water	RGB (s44) - Water	hits	130.0	145.0	-15.0	-14.0	-38.0	2.0	5000	0.0
+Harvey	5	RGB (s44)	Water	RGB (s44) - Water	units_hit	34.0	54.0	-20.0	-19.0	-30.0	-5.0	5000	0.0
+Harvey	5	RGB (s44)	Water	RGB (s44) - Water	partial_hits	102.0	74.0	28.0	27.0	1.9750000000000085	48.0	5000	0.0
+Harvey	5	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	28.0	71.0	-43.0	-41.0	-61.0	-23.0	5000	0.0
+Harvey	10	RGB (s44)	Water	RGB (s44) - Water	hits	265.0	287.0	-22.0	-20.0	-46.0	-1.0	5000	0.0
+Harvey	10	RGB (s44)	Water	RGB (s44) - Water	units_hit	64.0	84.0	-20.0	-17.0	-28.0	-6.0	5000	0.0
+Harvey	10	RGB (s44)	Water	RGB (s44) - Water	partial_hits	182.0	131.0	51.0	52.0	27.0	77.0	5000	0.0
+Harvey	10	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	83.0	156.0	-73.0	-72.0	-99.0	-48.0	5000	0.0
+Harvey	5	RGB (s44)	Water	RGB (s44) - Water	ap_full	0.7602440627625293	0.9510171716301183	-0.19077310886758903	-0.1880954652263298	-0.26509018519512784	-0.11828709067533649	5000	0.0
+Harvey	5	RGB (s44)	Water	RGB (s44) - Water	ap_partial_vs_nonflood	0.7393713331406889	0.9169080026405348	-0.17753666949984592	-0.1690476517165258	-0.3105124455604859	-0.02563011111308703	5000	0.0
+Harvey	5	RGB (s44)	Water	RGB (s44) - Water	ap_total_vs_nonflood	0.6249779666845136	0.9197097762902082	-0.2947318096056947	-0.29047426522322867	-0.38421134568181237	-0.19932160241394697	5000	0.0
+Harvey	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	130.0	140.0	-10.0	-9.0	-34.0	8.0	5000	0.0
+Harvey	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	34.0	39.0	-5.0	-5.0	-16.0	6.0	5000	0.0
+Harvey	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	102.0	129.0	-27.0	-25.0	-47.0	-8.0	5000	0.0
+Harvey	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	28.0	11.0	17.0	16.0	2.0	31.0	5000	0.0
+Harvey	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	265.0	280.0	-15.0	-11.0	-37.0	8.0	5000	0.0
+Harvey	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	64.0	63.0	1.0	3.0	-7.0	12.0	5000	0.0
+Harvey	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	182.0	215.0	-33.0	-29.0	-49.0	-11.0	5000	0.0
+Harvey	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	83.0	65.0	18.0	18.0	-4.0	38.0	5000	0.0
+Harvey	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_full	0.7602440627625293	0.9031407602124827	-0.14289669744995337	-0.1394191476152593	-0.2122961249524774	-0.07295045044679539	5000	0.0
+Harvey	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.7393713331406889	0.9227030439305435	-0.18333171078985455	-0.17455694759186446	-0.3105720872045171	-0.03693466191441235	5000	0.0
+Harvey	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.6249779666845136	0.8011166099685086	-0.1761386432839951	-0.1737232685233825	-0.2674350056915469	-0.08306923178730706	5000	0.0
+Harvey	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	146.0	145.0	1.0	1.0	-3.0	5.0	5000	0.0
+Harvey	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	40.0	54.0	-14.0	-13.0	-22.0	-4.0	5000	0.0
+Harvey	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	111.0	74.0	37.0	35.0	18.0	51.0	5000	0.0
+Harvey	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	35.0	71.0	-36.0	-34.0	-51.0	-17.0	5000	0.0
+Harvey	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	288.0	287.0	1.0	1.0	-9.0	10.0	5000	0.0
+Harvey	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	72.0	84.0	-12.0	-11.0	-21.02499999999999	-1.0	5000	0.0
+Harvey	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	196.0	131.0	65.0	62.0	39.0	85.0	5000	0.0
+Harvey	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	92.0	156.0	-64.0	-61.0	-84.0	-38.0	5000	0.0
+Harvey	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_full	0.9459974763422615	0.9510171716301183	-0.00501969528785684	-0.005106431827663627	-0.024469098023162873	0.013129313355491778	5000	0.0
+Harvey	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_partial_vs_nonflood	0.9465383122005682	0.9169080026405348	0.02963030956003332	0.028067497927829366	-0.0013839891916273327	0.06695525451574369	5000	0.0
+Harvey	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_total_vs_nonflood	0.8954920593415183	0.9197097762902082	-0.024217716948689905	-0.0235718139156465	-0.06116764392134944	0.008606577600217748	5000	0.0
+Harvey	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	146.0	140.0	6.0	6.0	0.0	14.0	5000	0.0
+Harvey	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	40.0	39.0	1.0	1.0	-8.0	9.0	5000	0.0
+Harvey	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	111.0	129.0	-18.0	-17.0	-33.0	-4.0	5000	0.0
+Harvey	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	35.0	11.0	24.0	23.0	10.0	40.0	5000	0.0
+Harvey	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	288.0	280.0	8.0	10.0	3.0	20.0	5000	0.0
+Harvey	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	72.0	63.0	9.0	9.0	0.0	17.0	5000	0.0
+Harvey	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	196.0	215.0	-19.0	-19.0	-34.0	-4.0	5000	0.0
+Harvey	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	92.0	65.0	27.0	29.0	13.0	45.0	5000	0.0
+Harvey	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_full	0.9459974763422615	0.9031407602124827	0.042856716129778816	0.04231330938716327	0.016385423123992805	0.07384134422680036	5000	0.0
+Harvey	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.9465383122005682	0.9227030439305435	0.02383526827002469	0.023673854084214796	-0.0020419018481699133	0.05405291630799855	5000	0.0
+Harvey	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.8954920593415183	0.8011166099685086	0.09437544937300968	0.09156405829128067	0.04024767988083491	0.1482818432132215	5000	0.0
+Official-12	5	RGB	Water	RGB - Water	hits	155.0	172.0	-17.0	-14.0	-69.0	20.0	5000	0.0
+Official-12	5	RGB	Water	RGB - Water	units_hit	22.0	20.0	2.0	2.0	0.0	5.0	5000	0.0
+Official-12	5	RGB	Water	RGB - Water	partial_hits	72.0	69.0	3.0	2.0	-6.0	12.0	5000	0.0
+Official-12	5	RGB	Water	RGB - Water	total_flood_hits	83.0	103.0	-20.0	-17.0	-70.0	15.0	5000	0.0
+Official-12	10	RGB	Water	RGB - Water	hits	167.0	190.0	-23.0	-22.0	-73.0	5.0	5000	0.0
+Official-12	10	RGB	Water	RGB - Water	units_hit	22.0	23.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12	10	RGB	Water	RGB - Water	partial_hits	73.0	76.0	-3.0	-3.0	-11.0	2.0	5000	0.0
+Official-12	10	RGB	Water	RGB - Water	total_flood_hits	94.0	114.0	-20.0	-20.0	-69.0	6.0	5000	0.0
+Official-12	5	RGB	Water	RGB - Water	ap_full	0.6176339586517638	0.7070252663069977	-0.08939130765523384	-0.0762265947621335	-0.3527048265168692	0.19649679938256887	5000	0.0
+Official-12	5	RGB	Water	RGB - Water	ap_partial_vs_nonflood	0.7143201254690394	0.6807475078331876	0.03357261763585184	0.024868304093534188	-0.16919402658108573	0.26476587488555886	5000	0.0
+Official-12	5	RGB	Water	RGB - Water	ap_total_vs_nonflood	0.43434485435736503	0.5811414354020947	-0.1467965810447297	-0.1250490870892585	-0.5225056594827674	0.30724854351931574	5000	0.0
+Official-12	5	RGB	Water + Lab	RGB - Water + Lab	hits	155.0	182.0	-27.0	-24.0	-81.0	11.0	5000	0.0
+Official-12	5	RGB	Water + Lab	RGB - Water + Lab	units_hit	22.0	22.0	0.0	0.0	-3.0	3.0	5000	0.0
+Official-12	5	RGB	Water + Lab	RGB - Water + Lab	partial_hits	72.0	73.0	-1.0	-2.0	-12.0	9.0	5000	0.0
+Official-12	5	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	83.0	109.0	-26.0	-23.0	-77.0	10.0	5000	0.0
+Official-12	10	RGB	Water + Lab	RGB - Water + Lab	hits	167.0	196.0	-29.0	-27.0	-78.02499999999999	-1.0	5000	0.0
+Official-12	10	RGB	Water + Lab	RGB - Water + Lab	units_hit	22.0	23.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12	10	RGB	Water + Lab	RGB - Water + Lab	partial_hits	73.0	77.0	-4.0	-3.0	-12.0	1.0	5000	0.0
+Official-12	10	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	94.0	119.0	-25.0	-24.0	-72.0	1.0	5000	0.0
+Official-12	5	RGB	Water + Lab	RGB - Water + Lab	ap_full	0.6176339586517638	0.6324934309352954	-0.014859472283531572	-0.007302592162455268	-0.2773065744826028	0.24887267687355935	5000	0.0
+Official-12	5	RGB	Water + Lab	RGB - Water + Lab	ap_partial_vs_nonflood	0.7143201254690394	0.5703886034831035	0.14393152198593595	0.12203080840939579	-0.11012444040098818	0.3290398074707238	5000	0.0
+Official-12	5	RGB	Water + Lab	RGB - Water + Lab	ap_total_vs_nonflood	0.43434485435736503	0.4448077288620402	-0.010462874504675146	-0.005555019038905734	-0.3759324740765818	0.36703914661354287	5000	0.0
+Official-12	5	Water + RGB	Water	Water + RGB - Water	hits	188.0	172.0	16.0	15.0	3.0	33.0	5000	0.0
+Official-12	5	Water + RGB	Water	Water + RGB - Water	units_hit	22.0	20.0	2.0	2.0	0.0	5.0	5000	0.0
+Official-12	5	Water + RGB	Water	Water + RGB - Water	partial_hits	74.0	69.0	5.0	4.0	0.0	14.0	5000	0.0
+Official-12	5	Water + RGB	Water	Water + RGB - Water	total_flood_hits	114.0	103.0	11.0	10.0	2.0	26.0	5000	0.0
+Official-12	10	Water + RGB	Water	Water + RGB - Water	hits	194.0	190.0	4.0	4.0	-0.024999999999991473	11.0	5000	0.0
+Official-12	10	Water + RGB	Water	Water + RGB - Water	units_hit	23.0	23.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12	10	Water + RGB	Water	Water + RGB - Water	partial_hits	76.0	76.0	0.0	0.0	-2.0	3.0	5000	0.0
+Official-12	10	Water + RGB	Water	Water + RGB - Water	total_flood_hits	118.0	114.0	4.0	3.0	0.0	10.0	5000	0.0
+Official-12	5	Water + RGB	Water	Water + RGB - Water	ap_full	0.8359738074201557	0.7070252663069977	0.128948541113158	0.1287806703674919	0.0022507830062519336	0.32101680345954353	5000	0.0
+Official-12	5	Water + RGB	Water	Water + RGB - Water	ap_partial_vs_nonflood	0.8756740077671095	0.6807475078331876	0.19492649993392186	0.17990880832868003	0.023087799521885697	0.4298092069916109	5000	0.0
+Official-12	5	Water + RGB	Water	Water + RGB - Water	ap_total_vs_nonflood	0.7136154749658722	0.5811414354020947	0.13247403956377746	0.14127624897737656	-0.09918629183237478	0.42765853112634383	5000	0.0
+Official-12	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	188.0	182.0	6.0	5.0	-9.0	24.0	5000	0.0
+Official-12	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	22.0	22.0	0.0	0.0	-3.0	3.0	5000	0.0
+Official-12	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	74.0	73.0	1.0	1.0	-9.0	12.0	5000	0.0
+Official-12	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	114.0	109.0	5.0	4.0	-6.0	21.0	5000	0.0
+Official-12	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	194.0	196.0	-2.0	0.0	-6.0	5.0	5000	0.0
+Official-12	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	23.0	23.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	76.0	77.0	-1.0	0.0	-3.0	2.0	5000	0.0
+Official-12	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	118.0	119.0	-1.0	0.0	-6.0	4.0	5000	0.0
+Official-12	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_full	0.8359738074201557	0.6324934309352954	0.20348037648486028	0.1984653466052373	0.05060201839255114	0.38216058345304804	5000	0.0
+Official-12	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_partial_vs_nonflood	0.8756740077671095	0.5703886034831035	0.30528540428400597	0.2798399573846807	0.08876464586421019	0.4738544413678577	5000	0.0
+Official-12	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_total_vs_nonflood	0.7136154749658722	0.4448077288620402	0.268807746103832	0.2614482943416263	0.029375715070408613	0.4988671490039833	5000	0.0
+Official-12	5	RGB (s42)	Water	RGB (s42) - Water	hits	155.0	172.0	-17.0	-15.0	-70.0	20.0	5000	0.0
+Official-12	5	RGB (s42)	Water	RGB (s42) - Water	units_hit	22.0	20.0	2.0	2.0	0.0	5.0	5000	0.0
+Official-12	5	RGB (s42)	Water	RGB (s42) - Water	partial_hits	72.0	69.0	3.0	2.0	-5.0	12.0	5000	0.0
+Official-12	5	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	83.0	103.0	-20.0	-17.5	-71.0	15.0	5000	0.0
+Official-12	10	RGB (s42)	Water	RGB (s42) - Water	hits	168.0	190.0	-22.0	-20.0	-71.0	7.0	5000	0.0
+Official-12	10	RGB (s42)	Water	RGB (s42) - Water	units_hit	22.0	23.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12	10	RGB (s42)	Water	RGB (s42) - Water	partial_hits	73.0	76.0	-3.0	-3.0	-11.0	2.0	5000	0.0
+Official-12	10	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	95.0	114.0	-19.0	-18.0	-66.0	8.0	5000	0.0
+Official-12	5	RGB (s42)	Water	RGB (s42) - Water	ap_full	0.5834965102880869	0.7070252663069977	-0.12352875601891078	-0.11119556559146115	-0.38349693305178645	0.16162311423095357	5000	0.0
+Official-12	5	RGB (s42)	Water	RGB (s42) - Water	ap_partial_vs_nonflood	0.6198008439115447	0.6807475078331876	-0.06094666392164294	-0.06066668222919738	-0.28793391282252817	0.18499235358337518	5000	0.0
+Official-12	5	RGB (s42)	Water	RGB (s42) - Water	ap_total_vs_nonflood	0.4127104403466085	0.5811414354020947	-0.16843099505548625	-0.14720606698427652	-0.5356151370091862	0.27798561825551893	5000	0.0
+Official-12	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	155.0	182.0	-27.0	-25.0	-82.0	11.0	5000	0.0
+Official-12	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	22.0	22.0	0.0	0.0	-3.0	3.0	5000	0.0
+Official-12	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	72.0	73.0	-1.0	-1.0	-12.0	9.0	5000	0.0
+Official-12	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	83.0	109.0	-26.0	-23.0	-79.0	10.0	5000	0.0
+Official-12	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	168.0	196.0	-28.0	-25.0	-75.02499999999999	1.0	5000	0.0
+Official-12	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	22.0	23.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	73.0	77.0	-4.0	-3.0	-11.0	1.0	5000	0.0
+Official-12	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	95.0	119.0	-24.0	-22.0	-69.0	2.0	5000	0.0
+Official-12	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_full	0.5834965102880869	0.6324934309352954	-0.04899692064720851	-0.042719050914139745	-0.30561313497861553	0.21251197685835635	5000	0.0
+Official-12	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.6198008439115447	0.5703886034831035	0.04941224042844117	0.0333765332308778	-0.2141693587584338	0.24300093227024192	5000	0.0
+Official-12	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.4127104403466085	0.4448077288620402	-0.0320972885154317	-0.028521060353997346	-0.3892145372095446	0.34343294974030747	5000	0.0
+Official-12	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	186.0	172.0	14.0	13.0	2.0	29.0	5000	0.0
+Official-12	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	22.0	20.0	2.0	2.0	0.0	5.0	5000	0.0
+Official-12	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	74.0	69.0	5.0	4.0	0.0	14.0	5000	0.0
+Official-12	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	112.0	103.0	9.0	8.0	0.0	22.0	5000	0.0
+Official-12	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	194.0	190.0	4.0	4.0	-1.0	10.0	5000	0.0
+Official-12	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	23.0	23.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	76.0	76.0	0.0	0.0	-3.0	3.0	5000	0.0
+Official-12	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	118.0	114.0	4.0	3.0	0.0	10.0	5000	0.0
+Official-12	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_full	0.8197866290627907	0.7070252663069977	0.11276136275579296	0.11386648457631776	-0.021379861854867354	0.3044230147243442	5000	0.0
+Official-12	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_partial_vs_nonflood	0.8525765356751488	0.6807475078331876	0.1718290278419612	0.1547821417930338	0.000613232740843894	0.38765894670303785	5000	0.0
+Official-12	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_total_vs_nonflood	0.6934158467731114	0.5811414354020947	0.11227441137101668	0.1233254568825286	-0.13059177388332968	0.41758465466061656	5000	0.0
+Official-12	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	186.0	182.0	4.0	3.0	-11.0	21.0	5000	0.0
+Official-12	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	22.0	22.0	0.0	0.0	-3.0	3.0	5000	0.0
+Official-12	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	74.0	73.0	1.0	1.0	-9.0	12.0	5000	0.0
+Official-12	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	112.0	109.0	3.0	2.0	-8.0	17.0	5000	0.0
+Official-12	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	194.0	196.0	-2.0	-1.0	-6.0	4.0	5000	0.0
+Official-12	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	23.0	23.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	76.0	77.0	-1.0	0.0	-3.0	2.0	5000	0.0
+Official-12	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	118.0	119.0	-1.0	0.0	-6.0	4.0	5000	0.0
+Official-12	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_full	0.8197866290627907	0.6324934309352954	0.18729319812749523	0.18303817132171474	0.03299890727067394	0.3645547559140317	5000	0.0
+Official-12	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.8525765356751488	0.5703886034831035	0.2821879321920453	0.252956492264262	0.07491735857040191	0.43990605918982467	5000	0.0
+Official-12	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.6934158467731114	0.4448077288620402	0.24860811791107124	0.24142420209220067	0.008690914289322536	0.4863690025531241	5000	0.0
+Official-12	5	RGB (s43)	Water	RGB (s43) - Water	hits	152.0	172.0	-20.0	-18.0	-72.02499999999999	16.0	5000	0.0
+Official-12	5	RGB (s43)	Water	RGB (s43) - Water	units_hit	22.0	20.0	2.0	2.0	0.0	5.0	5000	0.0
+Official-12	5	RGB (s43)	Water	RGB (s43) - Water	partial_hits	72.0	69.0	3.0	2.0	-5.0	12.0	5000	0.0
+Official-12	5	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	80.0	103.0	-23.0	-21.0	-74.0	11.0	5000	0.0
+Official-12	10	RGB (s43)	Water	RGB (s43) - Water	hits	161.0	190.0	-29.0	-26.0	-81.0	3.0	5000	0.0
+Official-12	10	RGB (s43)	Water	RGB (s43) - Water	units_hit	22.0	23.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12	10	RGB (s43)	Water	RGB (s43) - Water	partial_hits	73.0	76.0	-3.0	-3.0	-11.0	2.0	5000	0.0
+Official-12	10	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	88.0	114.0	-26.0	-23.0	-77.0	4.0	5000	0.0
+Official-12	5	RGB (s43)	Water	RGB (s43) - Water	ap_full	0.5997173643910707	0.7070252663069977	-0.10730790191592698	-0.09424269352667652	-0.36984951492184975	0.17635451761727483	5000	0.0
+Official-12	5	RGB (s43)	Water	RGB (s43) - Water	ap_partial_vs_nonflood	0.7253252798784947	0.6807475078331876	0.04457777204530711	0.03342668645722949	-0.15534144938522207	0.26487688481257265	5000	0.0
+Official-12	5	RGB (s43)	Water	RGB (s43) - Water	ap_total_vs_nonflood	0.39490730794676154	0.5811414354020947	-0.1862341274553332	-0.1649772116685622	-0.5557402582887127	0.26034598422946953	5000	0.0
+Official-12	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	152.0	182.0	-30.0	-28.0	-84.0	8.0	5000	0.0
+Official-12	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	22.0	22.0	0.0	0.0	-3.0	3.0	5000	0.0
+Official-12	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	72.0	73.0	-1.0	-1.0	-12.0	9.0	5000	0.0
+Official-12	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	80.0	109.0	-29.0	-27.0	-81.0	7.0	5000	0.0
+Official-12	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	161.0	196.0	-35.0	-31.0	-86.0	-3.0	5000	0.0
+Official-12	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	22.0	23.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	73.0	77.0	-4.0	-3.0	-11.0	1.0	5000	0.0
+Official-12	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	88.0	119.0	-31.0	-27.0	-81.0	-1.0	5000	0.0
+Official-12	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_full	0.5997173643910707	0.6324934309352954	-0.03277606654422471	-0.02630840302295745	-0.29614324816436	0.22942268790078127	5000	0.0
+Official-12	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.7253252798784947	0.5703886034831035	0.15493667639539122	0.1303874762429732	-0.10347227619224314	0.3416828484520043	5000	0.0
+Official-12	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.39490730794676154	0.4448077288620402	-0.04990042091527863	-0.04506537455939713	-0.40980842482388785	0.3256040886796213	5000	0.0
+Official-12	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	188.0	172.0	16.0	15.0	3.0	33.0	5000	0.0
+Official-12	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	22.0	20.0	2.0	2.0	0.0	5.0	5000	0.0
+Official-12	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	74.0	69.0	5.0	4.0	0.0	14.0	5000	0.0
+Official-12	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	114.0	103.0	11.0	10.0	2.0	26.0	5000	0.0
+Official-12	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	194.0	190.0	4.0	4.0	-1.0	11.0	5000	0.0
+Official-12	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	23.0	23.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	76.0	76.0	0.0	0.0	-2.0	3.0	5000	0.0
+Official-12	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	118.0	114.0	4.0	3.0	0.0	10.0	5000	0.0
+Official-12	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_full	0.8222064005871744	0.7070252663069977	0.11518113428017673	0.11586477802409406	-0.019003608387564125	0.3151361348547387	5000	0.0
+Official-12	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_partial_vs_nonflood	0.8744668067209701	0.6807475078331876	0.1937192988877825	0.1808167262065284	0.020993586399808698	0.42619208349019166	5000	0.0
+Official-12	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_total_vs_nonflood	0.6816319711332628	0.5811414354020947	0.10049053573116806	0.11102282310961725	-0.14805191846131405	0.408028127173883	5000	0.0
+Official-12	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	188.0	182.0	6.0	5.0	-9.0	24.0	5000	0.0
+Official-12	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	22.0	22.0	0.0	0.0	-3.0	3.0	5000	0.0
+Official-12	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	74.0	73.0	1.0	1.0	-9.0	12.0	5000	0.0
+Official-12	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	114.0	109.0	5.0	4.0	-6.0	20.0	5000	0.0
+Official-12	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	194.0	196.0	-2.0	0.0	-6.0	5.0	5000	0.0
+Official-12	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	23.0	23.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	76.0	77.0	-1.0	0.0	-3.0	2.0	5000	0.0
+Official-12	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	118.0	119.0	-1.0	0.0	-6.0	4.0	5000	0.0
+Official-12	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_full	0.8222064005871744	0.6324934309352954	0.189712969651879	0.18527955294277593	0.036060255689142146	0.36534969082350605	5000	0.0
+Official-12	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.8744668067209701	0.5703886034831035	0.3040782032378666	0.2795497125670599	0.08193711892826683	0.47808766014912707	5000	0.0
+Official-12	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.6816319711332628	0.4448077288620402	0.23682424227122262	0.2312172005927969	-0.004556585432101643	0.4780075123855966	5000	0.0
+Official-12	5	RGB (s44)	Water	RGB (s44) - Water	hits	151.0	172.0	-21.0	-19.0	-74.0	18.0	5000	0.0
+Official-12	5	RGB (s44)	Water	RGB (s44) - Water	units_hit	21.0	20.0	1.0	1.0	-2.0	5.0	5000	0.0
+Official-12	5	RGB (s44)	Water	RGB (s44) - Water	partial_hits	71.0	69.0	2.0	1.0	-6.0	12.0	5000	0.0
+Official-12	5	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	80.0	103.0	-23.0	-20.0	-75.0	13.0	5000	0.0
+Official-12	10	RGB (s44)	Water	RGB (s44) - Water	hits	162.0	190.0	-28.0	-26.0	-80.02499999999999	3.0	5000	0.0
+Official-12	10	RGB (s44)	Water	RGB (s44) - Water	units_hit	22.0	23.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12	10	RGB (s44)	Water	RGB (s44) - Water	partial_hits	72.0	76.0	-4.0	-4.0	-13.0	2.0	5000	0.0
+Official-12	10	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	90.0	114.0	-24.0	-23.0	-75.0	4.0	5000	0.0
+Official-12	5	RGB (s44)	Water	RGB (s44) - Water	ap_full	0.6083712897588482	0.7070252663069977	-0.09865397654814945	-0.08593204259752213	-0.356894323520983	0.1894691499628033	5000	0.0
+Official-12	5	RGB (s44)	Water	RGB (s44) - Water	ap_partial_vs_nonflood	0.7075284128513519	0.6807475078331876	0.026780905018164325	0.018778121195854203	-0.16748646323509353	0.2606219212762852	5000	0.0
+Official-12	5	RGB (s44)	Water	RGB (s44) - Water	ap_total_vs_nonflood	0.4322310745771881	0.5811414354020947	-0.1489103608249066	-0.12922847303508506	-0.5260863029032459	0.3101055138036107	5000	0.0
+Official-12	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	151.0	182.0	-31.0	-29.0	-87.0	9.0	5000	0.0
+Official-12	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	21.0	22.0	-1.0	-1.0	-5.0	2.0	5000	0.0
+Official-12	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	71.0	73.0	-2.0	-2.0	-13.0	9.0	5000	0.0
+Official-12	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	80.0	109.0	-29.0	-26.0	-83.0	9.0	5000	0.0
+Official-12	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	162.0	196.0	-34.0	-31.0	-85.0	-3.0	5000	0.0
+Official-12	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	22.0	23.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	72.0	77.0	-5.0	-5.0	-13.0	0.0	5000	0.0
+Official-12	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	90.0	119.0	-29.0	-27.0	-79.0	-1.0	5000	0.0
+Official-12	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_full	0.6083712897588482	0.6324934309352954	-0.024122141176447176	-0.0168567931637037	-0.28284281921693194	0.2409843939688516	5000	0.0
+Official-12	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.7075284128513519	0.5703886034831035	0.13713980936824843	0.11566432232513851	-0.10764500378538172	0.3253000695772267	5000	0.0
+Official-12	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.4322310745771881	0.4448077288620402	-0.012576654284852051	-0.00795192427344868	-0.3767897284695173	0.36783985451238227	5000	0.0
+Official-12	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	187.0	172.0	15.0	14.0	3.0	32.0	5000	0.0
+Official-12	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	22.0	20.0	2.0	2.0	0.0	5.0	5000	0.0
+Official-12	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	74.0	69.0	5.0	4.0	0.0	14.0	5000	0.0
+Official-12	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	113.0	103.0	10.0	10.0	2.0	24.0	5000	0.0
+Official-12	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	196.0	190.0	6.0	5.0	0.0	12.0	5000	0.0
+Official-12	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	23.0	23.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	77.0	76.0	1.0	0.0	-2.0	3.0	5000	0.0
+Official-12	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	119.0	114.0	5.0	5.0	0.0	11.0	5000	0.0
+Official-12	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_full	0.8339868267130488	0.7070252663069977	0.1269615604060511	0.12671036752499631	0.0018552595869736545	0.315937576300266	5000	0.0
+Official-12	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_partial_vs_nonflood	0.8756785974603251	0.6807475078331876	0.19493108962713745	0.18070577485837636	0.023061282447166084	0.42880410463070634	5000	0.0
+Official-12	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_total_vs_nonflood	0.7102291882332661	0.5811414354020947	0.12908775283117135	0.13558588308418257	-0.10048372709980394	0.4254009289985611	5000	0.0
+Official-12	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	187.0	182.0	5.0	4.0	-10.0	24.0	5000	0.0
+Official-12	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	22.0	22.0	0.0	0.0	-3.0	3.0	5000	0.0
+Official-12	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	74.0	73.0	1.0	1.0	-9.0	12.0	5000	0.0
+Official-12	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	113.0	109.0	4.0	3.0	-7.0	20.0	5000	0.0
+Official-12	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	196.0	196.0	0.0	0.0	-3.0	5.0	5000	0.0
+Official-12	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	23.0	23.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	77.0	77.0	0.0	0.0	-2.0	2.0	5000	0.0
+Official-12	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	119.0	119.0	0.0	1.0	-2.0	5.0	5000	0.0
+Official-12	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_full	0.8339868267130488	0.6324934309352954	0.20149339577775338	0.19673743478266265	0.047729283506095004	0.38047106443934137	5000	0.0
+Official-12	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.8756785974603251	0.5703886034831035	0.30528999397722156	0.28128439366603275	0.08752184439733932	0.47792184581809705	5000	0.0
+Official-12	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.7102291882332661	0.4448077288620402	0.2654214593712259	0.2569829187956964	0.0282622604294963	0.49810286442287527	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB	Water	RGB - Water	hits	7.0	12.0	-5.0	-4.0	-12.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB	Water	RGB - Water	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB	Water	RGB - Water	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB	Water	RGB - Water	total_flood_hits	6.0	8.0	-2.0	-2.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB	Water	RGB - Water	hits	8.0	12.0	-4.0	-3.0	-11.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB	Water	RGB - Water	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB	Water	RGB - Water	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB	Water	RGB - Water	total_flood_hits	7.0	8.0	-1.0	0.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB	Water	RGB - Water	ap_full	0.08457786826055688	0.20956829267950228	-0.1249904244189454	-0.056068308979353956	-0.38362969231855093	0.09840029329200066	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	RGB	Water	RGB - Water	ap_partial_vs_nonflood	0.01043622297913351	0.007054542354589687	0.0033816806245438235	0.004206575480085271	-0.009764020119276295	0.12847562527961495	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	RGB	Water	RGB - Water	ap_total_vs_nonflood	0.10350045224946253	0.29856840645085403	-0.1950679542013915	-0.13189718947294377	-0.5952380952380953	0.09445355821443105	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	RGB	Water + Lab	RGB - Water + Lab	hits	7.0	12.0	-5.0	-5.0	-13.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB	Water + Lab	RGB - Water + Lab	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB	Water + Lab	RGB - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	6.0	8.0	-2.0	-2.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB	Water + Lab	RGB - Water + Lab	hits	8.0	12.0	-4.0	-3.0	-11.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB	Water + Lab	RGB - Water + Lab	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB	Water + Lab	RGB - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB	Water + Lab	RGB - Water + Lab	total_flood_hits	7.0	8.0	-1.0	0.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB	Water + Lab	RGB - Water + Lab	ap_full	0.08457786826055688	0.43465915912734826	-0.3500812908667914	-0.2920858559816407	-0.8947368421052632	-0.013607283131033267	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	RGB	Water + Lab	RGB - Water + Lab	ap_partial_vs_nonflood	0.01043622297913351	0.260421788366984	-0.24998556538785047	-0.24934544131780378	-0.9722222222222222	-0.006969590285072654	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	RGB	Water + Lab	RGB - Water + Lab	ap_total_vs_nonflood	0.10350045224946253	0.49956936148342396	-0.39606890923396143	-0.31559034651102735	-0.8359172169205064	-0.011119685917859792	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	Water + RGB	Water	Water + RGB - Water	hits	11.0	12.0	-1.0	-1.0	-6.0	1.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB	Water	Water + RGB - Water	units_hit	4.0	4.0	0.0	0.0	-2.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB	Water	Water + RGB - Water	partial_hits	3.0	4.0	-1.0	-1.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB	Water	Water + RGB - Water	total_flood_hits	8.0	8.0	0.0	0.0	0.0	2.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB	Water	Water + RGB - Water	hits	12.0	12.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB	Water	Water + RGB - Water	units_hit	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB	Water	Water + RGB - Water	partial_hits	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB	Water	Water + RGB - Water	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB	Water	Water + RGB - Water	ap_full	0.3573390393098921	0.20956829267950228	0.1477707466303898	0.12256634434722008	-0.0009221170300450625	0.4191954501782369	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	Water + RGB	Water	Water + RGB - Water	ap_partial_vs_nonflood	0.0530124218676689	0.007054542354589687	0.04595787951307921	0.07205486062937028	-0.00252718022217125	0.9765246788370517	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	Water + RGB	Water	Water + RGB - Water	ap_total_vs_nonflood	0.4589322200693311	0.29856840645085403	0.16036381361847707	0.12407472044707712	0.0021540321875748274	0.42090538537549416	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	11.0	12.0	-1.0	-1.0	-8.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	4.0	4.0	0.0	0.0	-2.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	3.0	4.0	-1.0	-1.0	-8.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	hits	12.0	12.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	units_hit	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	partial_hits	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB	Water + Lab	Water + RGB - Water + Lab	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_full	0.3573390393098921	0.43465915912734826	-0.07732011981745618	-0.06631232546018256	-0.5	0.009110219675163714	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_partial_vs_nonflood	0.0530124218676689	0.260421788366984	-0.20740936649931507	-0.17282714777290928	-0.8589285714285714	0.0	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	Water + RGB	Water + Lab	Water + RGB - Water + Lab	ap_total_vs_nonflood	0.4589322200693311	0.49956936148342396	-0.04063714141409286	-0.02989789741210841	-0.11805813384986823	0.033333333333333326	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water	RGB (s42) - Water	hits	7.0	12.0	-5.0	-4.0	-12.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water	RGB (s42) - Water	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water	RGB (s42) - Water	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	6.0	8.0	-2.0	-2.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s42)	Water	RGB (s42) - Water	hits	9.0	12.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s42)	Water	RGB (s42) - Water	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s42)	Water	RGB (s42) - Water	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s42)	Water	RGB (s42) - Water	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water	RGB (s42) - Water	ap_full	0.0655213018501156	0.20956829267950228	-0.14404699082938666	-0.10377610850478058	-0.44388773617793353	0.05377799100756421	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water	RGB (s42) - Water	ap_partial_vs_nonflood	0.009544211365117843	0.007054542354589687	0.0024896690105281555	0.0030137334216910365	-0.010351278878544267	0.11065656565656537	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water	RGB (s42) - Water	ap_total_vs_nonflood	0.07648333967122597	0.29856840645085403	-0.22208506677962805	-0.1897046210165123	-0.647908529490664	0.001710016042192137	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	7.0	12.0	-5.0	-5.0	-13.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	6.0	8.0	-2.0	-2.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	hits	9.0	12.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_full	0.0655213018501156	0.43465915912734826	-0.36913785727723264	-0.33459917204072753	-0.9090909090909091	-0.013476657278726597	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.009544211365117843	0.260421788366984	-0.25087757700186614	-0.25046085203830804	-0.9736842105263158	-0.007112979696238121	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	RGB (s42)	Water + Lab	RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.07648333967122597	0.49956936148342396	-0.423086021812198	-0.3929015760234239	-0.870452152014652	-0.009918255825543166	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	9.0	12.0	-3.0	-2.0	-9.0	1.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	3.0	4.0	-1.0	0.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	1.0	4.0	-3.0	-2.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	8.0	8.0	0.0	0.0	0.0	2.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	hits	12.0	12.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	units_hit	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	partial_hits	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s42)	Water	Water + RGB (s42) - Water	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_full	0.34617270033639086	0.20956829267950228	0.13660440765688858	0.11217948717948723	-0.001079327805561471	0.37003963996943146	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_partial_vs_nonflood	0.04440019618092528	0.007054542354589687	0.03734565382633559	0.04694788345266697	-0.003232552071776509	0.48915356151711364	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water	Water + RGB (s42) - Water	ap_total_vs_nonflood	0.4486899941314226	0.29856840645085403	0.15012158768056855	0.11519135028677592	0.00412423075110974	0.39571794626941686	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	9.0	12.0	-3.0	-2.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	3.0	4.0	-1.0	0.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	1.0	4.0	-3.0	-2.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	hits	12.0	12.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	units_hit	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	partial_hits	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_full	0.34617270033639086	0.43465915912734826	-0.0884864587909574	-0.07859449088274179	-0.6	-0.0004964501086320823	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_partial_vs_nonflood	0.04440019618092528	0.260421788366984	-0.2160215921860587	-0.1961734146326478	-0.8888888888888888	-0.004470015890640399	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	Water + RGB (s42)	Water + Lab	Water + RGB (s42) - Water + Lab	ap_total_vs_nonflood	0.4486899941314226	0.49956936148342396	-0.05087936735200138	-0.03946013701444573	-0.13888888888888884	0.01826138709840905	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water	RGB (s43) - Water	hits	7.0	12.0	-5.0	-4.0	-12.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water	RGB (s43) - Water	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water	RGB (s43) - Water	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	6.0	8.0	-2.0	-2.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s43)	Water	RGB (s43) - Water	hits	8.0	12.0	-4.0	-4.0	-12.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s43)	Water	RGB (s43) - Water	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s43)	Water	RGB (s43) - Water	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s43)	Water	RGB (s43) - Water	total_flood_hits	7.0	8.0	-1.0	-1.0	-4.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water	RGB (s43) - Water	ap_full	0.06255395154660234	0.20956829267950228	-0.14701434113289993	-0.11233550296004516	-0.44096007728038117	0.03590673818934687	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water	RGB (s43) - Water	ap_partial_vs_nonflood	0.00886065467476969	0.007054542354589687	0.0018061123201800035	0.002018988480021847	-0.00969500597199316	0.07452931108258448	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water	RGB (s43) - Water	ap_total_vs_nonflood	0.07359034872417251	0.29856840645085403	-0.2249780577266815	-0.19976117366996643	-0.6435284116924742	-0.001686121939076412	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	7.0	12.0	-5.0	-5.0	-13.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	6.0	8.0	-2.0	-2.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	hits	8.0	12.0	-4.0	-4.0	-12.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	total_flood_hits	7.0	8.0	-1.0	-1.0	-4.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_full	0.06255395154660234	0.43465915912734826	-0.37210520758074594	-0.3444971813988936	-0.9201578947368422	-0.013971738541887994	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.00886065467476969	0.260421788366984	-0.2515611336922143	-0.2514611686764685	-0.975	-0.006915386130531777	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	RGB (s43)	Water + Lab	RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.07359034872417251	0.49956936148342396	-0.42597901275925143	-0.4009896777705195	-0.8717005968497706	-0.011913114133443576	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	11.0	12.0	-1.0	-1.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	4.0	4.0	0.0	0.0	-2.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	3.0	4.0	-1.0	-1.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	8.0	8.0	0.0	0.0	0.0	1.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	hits	12.0	12.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	units_hit	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	partial_hits	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s43)	Water	Water + RGB (s43) - Water	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_full	0.3905945477471632	0.20956829267950228	0.1810262550676609	0.1505924286353939	-0.0007900661862083447	0.48741666666666666	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_partial_vs_nonflood	0.08645223868131445	0.007054542354589687	0.07939769632672476	0.11526956051313193	-0.0022861416386777207	0.9765246788370517	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water	Water + RGB (s43) - Water	ap_total_vs_nonflood	0.48854081583870806	0.29856840645085403	0.18997240938785404	0.15130751328449765	0.0020952184994101346	0.4590883104654291	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	11.0	12.0	-1.0	-1.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	4.0	4.0	0.0	0.0	-2.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	3.0	4.0	-1.0	-1.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	hits	12.0	12.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	units_hit	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	partial_hits	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_full	0.3905945477471632	0.43465915912734826	-0.04406461138018508	-0.03910517579233819	-0.33333333333333337	0.024299096541941873	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_partial_vs_nonflood	0.08645223868131445	0.260421788366984	-0.17396954968566952	-0.1316417837675715	-0.7527777777777777	0.0	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	Water + RGB (s43)	Water + Lab	Water + RGB (s43) - Water + Lab	ap_total_vs_nonflood	0.48854081583870806	0.49956936148342396	-0.011028545644715892	-0.012866270482571749	-0.07263549453273027	0.050000000000000044	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water	RGB (s44) - Water	hits	5.0	12.0	-7.0	-6.0	-18.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water	RGB (s44) - Water	units_hit	2.0	4.0	-2.0	-2.0	-5.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water	RGB (s44) - Water	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	4.0	8.0	-4.0	-4.0	-12.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s44)	Water	RGB (s44) - Water	hits	8.0	12.0	-4.0	-4.0	-11.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s44)	Water	RGB (s44) - Water	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s44)	Water	RGB (s44) - Water	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s44)	Water	RGB (s44) - Water	total_flood_hits	7.0	8.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water	RGB (s44) - Water	ap_full	0.08608240556339046	0.20956829267950228	-0.12348588711611182	-0.07919721671381319	-0.36472483585277127	0.04619972892295966	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water	RGB (s44) - Water	ap_partial_vs_nonflood	0.006892215722653491	0.007054542354589687	-0.00016232663193619604	-0.0008431141920337056	-0.010505804271742114	0.05306029674839504	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water	RGB (s44) - Water	ap_total_vs_nonflood	0.11316069448301548	0.29856840645085403	-0.18540771196783856	-0.1436674413965877	-0.570727770645175	0.03653644369237544	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	5.0	12.0	-7.0	-7.0	-18.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	2.0	4.0	-2.0	-2.0	-5.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	4.0	8.0	-4.0	-4.0	-12.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	hits	8.0	12.0	-4.0	-4.0	-11.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	units_hit	3.0	4.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	partial_hits	1.0	4.0	-3.0	-3.0	-9.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	total_flood_hits	7.0	8.0	-1.0	-1.0	-3.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_full	0.08608240556339046	0.43465915912734826	-0.3485767535639578	-0.3110271561998524	-0.9411764705882353	-0.014557789128907647	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.006892215722653491	0.260421788366984	-0.2535295726443305	-0.2538350387308819	-0.9807692307692307	-0.0069292192255125335	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	RGB (s44)	Water + Lab	RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.11316069448301548	0.49956936148342396	-0.3864086670004085	-0.3367342310224577	-0.8085667165206156	-0.012721687772608568	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	11.0	12.0	-1.0	-1.0	-5.0	1.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	4.0	4.0	0.0	0.0	-2.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	3.0	4.0	-1.0	-1.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	8.0	8.0	0.0	0.0	0.0	2.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	hits	12.0	12.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	units_hit	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	partial_hits	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s44)	Water	Water + RGB (s44) - Water	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_full	0.37971405695620747	0.20956829267950228	0.1701457642767052	0.14055003249008807	-0.001096431997052246	0.47188967136150217	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_partial_vs_nonflood	0.06562038403899366	0.007054542354589687	0.05856584168440397	0.07899627870192209	-0.002233007216951845	0.9765246788370517	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water	Water + RGB (s44) - Water	ap_total_vs_nonflood	0.4841824192015646	0.29856840645085403	0.18561401275071054	0.1457466096844779	0.0005982930275125886	0.4590883104654291	4336	0.13280000000000003
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	11.0	12.0	-1.0	-1.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	4.0	4.0	0.0	0.0	-2.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	3.0	4.0	-1.0	-1.0	-6.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	hits	12.0	12.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	units_hit	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	partial_hits	4.0	4.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	10	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	total_flood_hits	8.0	8.0	0.0	0.0	0.0	0.0	5000	0.0
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_full	0.37971405695620747	0.43465915912734826	-0.05494510217114079	-0.04642476986385824	-0.5	0.022388814112657147	4915	0.017000000000000015
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_partial_vs_nonflood	0.06562038403899366	0.260421788366984	-0.1948014043279903	-0.1378569634293692	-0.8333333333333334	0.0	4317	0.13660000000000005
+Official-12 (no Steinhatchee)	5	Water + RGB (s44)	Water + Lab	Water + RGB (s44) - Water + Lab	ap_total_vs_nonflood	0.4841824192015646	0.49956936148342396	-0.015386942281859384	-0.017053610248277947	-0.07872624799308128	0.050000000000000044	4336	0.13280000000000003

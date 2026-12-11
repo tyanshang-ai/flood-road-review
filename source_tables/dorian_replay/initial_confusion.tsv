@@ -1,0 +1,17 @@
+label_A	label_B	n
+dry	dry	84
+dry	partial	13
+dry	total	9
+dry	unreadable	5
+partial	dry	36
+partial	partial	126
+partial	total	50
+partial	unreadable	12
+total	dry	0
+total	partial	3
+total	total	21
+total	unreadable	13
+unreadable	dry	2
+unreadable	partial	2
+unreadable	total	9
+unreadable	unreadable	15

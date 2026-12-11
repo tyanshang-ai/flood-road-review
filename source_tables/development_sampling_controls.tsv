@@ -1,0 +1,13 @@
+event	method	n	k	hits	AP	edges	Partial_hits	Partial_vs_nonflood_AP	Total_hits	Total_vs_nonflood_AP
+Hurricane Laura	target_Lab_0p05m	1837	92	64	0.878654	11	28	0.869869	36	0.792119
+Hurricane Laura	target_Lab_0p20m	1837	92	64	0.880413	11	28	0.870266	36	0.797747
+Hurricane Laura	roadside_Lab_0p20m	1837	92	64	0.874794	11	29	0.901306	35	0.766335
+Hurricane Laura	target_fit_roadside_test	1837	92	56	0.840215	9	25	0.864344	31	0.725862
+Hurricane Ida	target_Lab_0p05m	1974	99	98	0.908012	18	4	0.564409	94	0.911427
+Hurricane Ida	target_Lab_0p20m	1974	99	98	0.906703	18	4	0.558654	94	0.909902
+Hurricane Ida	roadside_Lab_0p20m	1974	99	79	0.674805	16	18	0.322477	61	0.631257
+Hurricane Ida	target_fit_roadside_test	1974	99	77	0.662095	19	17	0.305387	60	0.619816
+Hurricane Ian	target_Lab_0p05m	7413	371	121	0.871670	23	115	0.875318	6	0.382035
+Hurricane Ian	target_Lab_0p20m	7413	371	121	0.872115	23	115	0.875879	6	0.381511
+Hurricane Ian	roadside_Lab_0p20m	7413	371	117	0.603084	22	114	0.606042	3	0.037683
+Hurricane Ian	target_fit_roadside_test	7413	371	114	0.705058	20	108	0.705140	6	0.070512

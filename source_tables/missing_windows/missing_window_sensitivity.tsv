@@ -1,0 +1,16 @@
+event	rule	n	slots	empty_n	empty_positive	empty_selected	empty_positive_selected	hits	flooded_units	partial	total	ap_full	replacements_vs_archive
+Hurricane Laura	archived_zero	1837	92	47	0	0	0	64	11	28	36	0.880413144	0
+Hurricane Laura	mean_fixed_coefficients	1837	92	47	0	0	0	64	11	28	36	0.880413144	0
+Hurricane Laura	mean_refit	1837	92	47	0	0	0	64	11	28	36	0.880413144	0
+Hurricane Ida	archived_zero	1974	99	0	0	0	0	98	18	4	94	0.906703163	0
+Hurricane Ida	mean_fixed_coefficients	1974	99	0	0	0	0	98	18	4	94	0.906703163	0
+Hurricane Ida	mean_refit	1974	99	0	0	0	0	98	17	4	94	0.902407750	6
+Hurricane Ian	archived_zero	7413	371	0	0	0	0	121	23	115	6	0.872114809	0
+Hurricane Ian	mean_fixed_coefficients	7413	371	0	0	0	0	121	23	115	6	0.872114809	0
+Hurricane Ian	mean_refit	7413	371	0	0	0	0	119	21	113	6	0.876332387	11
+Hurricane Harvey	archived_zero	2960	148	63	15	0	0	140	39	129	11	0.903140760	0
+Hurricane Harvey	mean_fixed_coefficients	2960	148	63	15	0	0	140	39	129	11	0.907818337	0
+Hurricane Harvey	mean_refit	2960	148	63	15	0	0	140	39	129	11	0.905662553	1
+Official full	archived_zero	15940	797	3	0	0	0	182	22	73	109	0.632493431	0
+Official full	mean_fixed_coefficients	15940	797	3	0	0	0	182	22	73	109	0.632493335	0
+Official full	mean_refit	15940	797	3	0	0	0	182	22	73	109	0.623950213	8

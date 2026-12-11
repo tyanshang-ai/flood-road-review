@@ -1,0 +1,79 @@
+{
+  "status": "Verified against frozen source files and an independently implemented CPU replay.",
+  "official_candidate_file_sha256": "4ff138f48bd0008934975de161b9efb0ad43ab1740960ffbdbd6612dd370d0a7",
+  "extraction_feature_checksums_by_image": {
+    "05-08-2020-MussettBayouFire-01": "8e85d449905214724d4ea0447f40f2c4414f06c31254754adaa277e795134f97",
+    "05-08-2020-MussettBayouFire-NorthOf98": "ed7ec498afff51fb14f10887e7fbc22ea84658db6990cd36bf6b2786be39fa2a",
+    "05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr": "ab26d11f386c4ae3b541cfac3851ada0862b3e1aababec83e97cdfcdfb163407",
+    "05-08-2020-MussettBayouFire-SouthOf98-DelbertLn": "64948382d2d5defafc721924bc7f065be7604411326bb08849c54b96763efcd4",
+    "05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove": "d8f54966b68f658b1d815b5a810167e572ecf4652f82cf1b0a55228c650b6ce2",
+    "10132018-MexicoBeach": "28f4cfc0e94a4275ca528b1bde9501672bdb7d9ddcfa06504e9f802207d5c861",
+    "10142018-MexicoBeach": "7890a28da79afc373f8b6a5376c5df8d715737b3f607cdbd87c31be1ada972c4",
+    "20211213-Candle-Factory-AO": "34d9c7a390a0b5b8879fc84415158ee6dea206d5ae5478f337eaa01438407dac",
+    "20211214-Mayfield": "442764183d1b2702f352fbf500f89d8774665f7164391501ea9269d9fd58ad96",
+    "20211215-Russelville-Middle": "aa7413d112888323f555ac2134741d30e462ea9035b859ce95cb0b515f773a21",
+    "20230830-SteinhatcheeRiver": "e693fa062d490e0e04b636930dd64338d0f684706015bbfe8daa93c8f02a75d7",
+    "20230831-Jena-SteinhatcheeRiverSouth": "3fe4cbf395580c6c79c907e6214aaa9ceda49b540919bcc4fc8b490b3b15cf1c"
+  },
+  "candidate_ids_unique_and_joined": 15940,
+  "feature_files_verified": 12,
+  "full_order_sha256_verified": 10,
+  "prefix_files_hashes_and_exact_order_verified": 20,
+  "full_and_reduced_primary_table_rows": 20,
+  "image_breakdown_rows": 230,
+  "bootstrap_rows_recomputed": 112,
+  "paired_bootstrap_draws_per_pool": 5000,
+  "bootstrap_seeds": {
+    "full_pool": 202612035,
+    "drop_dominant": 202612036
+  },
+  "physical_expansion_cross_checks": {
+    "draw_numbers_one_based": [
+      1,
+      2500,
+      5000
+    ],
+    "pools": 2,
+    "methods": 5,
+    "budgets": 2,
+    "metrics_per_budget": 7
+  },
+  "maximum_allowed_absolute_error_for_6_decimal_report": 5.1e-07,
+  "frozen_score_reconstruction_absolute_tolerance": 1e-12,
+  "raw_geometry_lines_sum_across_12_original_geometries": 3264,
+  "original_line_ids_with_eligible_segments": 3202,
+  "all_graph_u2": 1192,
+  "u2_with_eligible_segments": 1182,
+  "original_candidates_unlabeled_csv_sha256": "764902b5c99d6775bfae505ca97142be6d5b81c6c52b50160df1b18f636b6244",
+  "candidate_and_label_provenance": "CRASAR reference project manifest at the path in r1_freeze_inputs.json. Published compact reference includes only segment ID, binary label, and majority category.",
+  "legacy_diagnostic_provenance": {
+    "input": "v5_followup_runs/step3_unified_eval/unified_crasar_predictions.parquet",
+    "filter": "scope=official_test/raw, calibration=common_full, method=WaterBuf_blend; one row per identical segment ID",
+    "sha256_portable_file": "95f06c9e97333287d24cbca7b169c56d961e8e7855217ceb965b57d1b1a51f9e"
+  },
+  "dependencies": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.2",
+    "scikit-learn": "1.4.2"
+  },
+  "window_validity": {
+    "n_candidates": 15940,
+    "raw_center_oob": 0,
+    "aligned_center_oob": 0,
+    "ribbon_alpha_mean_lt_0p65": 327,
+    "feature_nd_frac_gt_0p35": 197,
+    "central_valid_fraction_lt_0p90": 156,
+    "central_valid_fraction_zero": 3,
+    "zero_central_window_segment_ids": [
+      "20230830-SteinhatcheeRiver|333239e0|S8",
+      "20230830-SteinhatcheeRiver|57c08b11|S9",
+      "20230830-SteinhatcheeRiver|78986039|S5"
+    ],
+    "zero_central_window_reference_positive_count": 0
+  },
+  "archived_pipeline_sha256": {
+    "remote_r1_extract_official12.py": "f602bc1ff11f213e8919843bf8b50e72f63ba9a373b0d0aa05006681b4321f2a",
+    "eval_r1_official12_frozen.py": "2045df8a94383d6ab2d55daa85d1f192e008e333b2ceff86a4494f0b52ceec30",
+    "eval_r1_bootstrap.py": "f15199b5b5099dcb5069ecd91ec25e3645433b4058f5702fc81e460bd44c1bf1"
+  }
+}

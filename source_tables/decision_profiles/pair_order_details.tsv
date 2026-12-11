@@ -1,0 +1,1201 @@
+pool	budget_percent	slots	metric_x	metric_y	method_a	method_b	includes_lightness	x_a	x_b	y_a	y_b	ordering
+Laura	5	92	hits	units_hit	Water	B3 raw	0	64	65	11	11	tied_y_only
+Laura	5	92	hits	units_hit	Water	B3 smoothed	0	64	64	11	11	tied_both
+Laura	5	92	hits	units_hit	Water	Water + Lab	0	64	64	11	11	tied_both
+Laura	5	92	hits	units_hit	Water	Water + L*	1	64	64	11	11	tied_both
+Laura	5	92	hits	units_hit	B3 raw	B3 smoothed	0	65	64	11	11	tied_y_only
+Laura	5	92	hits	units_hit	B3 raw	Water + Lab	0	65	64	11	11	tied_y_only
+Laura	5	92	hits	units_hit	B3 raw	Water + L*	1	65	64	11	11	tied_y_only
+Laura	5	92	hits	units_hit	B3 smoothed	Water + Lab	0	64	64	11	11	tied_both
+Laura	5	92	hits	units_hit	B3 smoothed	Water + L*	1	64	64	11	11	tied_both
+Laura	5	92	hits	units_hit	Water + Lab	Water + L*	1	64	64	11	11	tied_both
+Laura	5	92	hits	partial_hits	Water	B3 raw	0	64	65	29	29	tied_y_only
+Laura	5	92	hits	partial_hits	Water	B3 smoothed	0	64	64	29	28	tied_x_only
+Laura	5	92	hits	partial_hits	Water	Water + Lab	0	64	64	29	28	tied_x_only
+Laura	5	92	hits	partial_hits	Water	Water + L*	1	64	64	29	28	tied_x_only
+Laura	5	92	hits	partial_hits	B3 raw	B3 smoothed	0	65	64	29	28	concordant
+Laura	5	92	hits	partial_hits	B3 raw	Water + Lab	0	65	64	29	28	concordant
+Laura	5	92	hits	partial_hits	B3 raw	Water + L*	1	65	64	29	28	concordant
+Laura	5	92	hits	partial_hits	B3 smoothed	Water + Lab	0	64	64	28	28	tied_both
+Laura	5	92	hits	partial_hits	B3 smoothed	Water + L*	1	64	64	28	28	tied_both
+Laura	5	92	hits	partial_hits	Water + Lab	Water + L*	1	64	64	28	28	tied_both
+Laura	5	92	hits	total_flood_hits	Water	B3 raw	0	64	65	35	36	concordant
+Laura	5	92	hits	total_flood_hits	Water	B3 smoothed	0	64	64	35	36	tied_x_only
+Laura	5	92	hits	total_flood_hits	Water	Water + Lab	0	64	64	35	36	tied_x_only
+Laura	5	92	hits	total_flood_hits	Water	Water + L*	1	64	64	35	36	tied_x_only
+Laura	5	92	hits	total_flood_hits	B3 raw	B3 smoothed	0	65	64	36	36	tied_y_only
+Laura	5	92	hits	total_flood_hits	B3 raw	Water + Lab	0	65	64	36	36	tied_y_only
+Laura	5	92	hits	total_flood_hits	B3 raw	Water + L*	1	65	64	36	36	tied_y_only
+Laura	5	92	hits	total_flood_hits	B3 smoothed	Water + Lab	0	64	64	36	36	tied_both
+Laura	5	92	hits	total_flood_hits	B3 smoothed	Water + L*	1	64	64	36	36	tied_both
+Laura	5	92	hits	total_flood_hits	Water + Lab	Water + L*	1	64	64	36	36	tied_both
+Laura	5	92	hits	ap_full	Water	B3 raw	0	64	65	0.862005	0.89306	concordant
+Laura	5	92	hits	ap_full	Water	B3 smoothed	0	64	64	0.862005	0.887159	tied_x_only
+Laura	5	92	hits	ap_full	Water	Water + Lab	0	64	64	0.862005	0.880413	tied_x_only
+Laura	5	92	hits	ap_full	Water	Water + L*	1	64	64	0.862005	0.911374	tied_x_only
+Laura	5	92	hits	ap_full	B3 raw	B3 smoothed	0	65	64	0.89306	0.887159	concordant
+Laura	5	92	hits	ap_full	B3 raw	Water + Lab	0	65	64	0.89306	0.880413	concordant
+Laura	5	92	hits	ap_full	B3 raw	Water + L*	1	65	64	0.89306	0.911374	discordant
+Laura	5	92	hits	ap_full	B3 smoothed	Water + Lab	0	64	64	0.887159	0.880413	tied_x_only
+Laura	5	92	hits	ap_full	B3 smoothed	Water + L*	1	64	64	0.887159	0.911374	tied_x_only
+Laura	5	92	hits	ap_full	Water + Lab	Water + L*	1	64	64	0.880413	0.911374	tied_x_only
+Laura	5	92	units_hit	partial_hits	Water	B3 raw	0	11	11	29	29	tied_both
+Laura	5	92	units_hit	partial_hits	Water	B3 smoothed	0	11	11	29	28	tied_x_only
+Laura	5	92	units_hit	partial_hits	Water	Water + Lab	0	11	11	29	28	tied_x_only
+Laura	5	92	units_hit	partial_hits	Water	Water + L*	1	11	11	29	28	tied_x_only
+Laura	5	92	units_hit	partial_hits	B3 raw	B3 smoothed	0	11	11	29	28	tied_x_only
+Laura	5	92	units_hit	partial_hits	B3 raw	Water + Lab	0	11	11	29	28	tied_x_only
+Laura	5	92	units_hit	partial_hits	B3 raw	Water + L*	1	11	11	29	28	tied_x_only
+Laura	5	92	units_hit	partial_hits	B3 smoothed	Water + Lab	0	11	11	28	28	tied_both
+Laura	5	92	units_hit	partial_hits	B3 smoothed	Water + L*	1	11	11	28	28	tied_both
+Laura	5	92	units_hit	partial_hits	Water + Lab	Water + L*	1	11	11	28	28	tied_both
+Laura	5	92	units_hit	total_flood_hits	Water	B3 raw	0	11	11	35	36	tied_x_only
+Laura	5	92	units_hit	total_flood_hits	Water	B3 smoothed	0	11	11	35	36	tied_x_only
+Laura	5	92	units_hit	total_flood_hits	Water	Water + Lab	0	11	11	35	36	tied_x_only
+Laura	5	92	units_hit	total_flood_hits	Water	Water + L*	1	11	11	35	36	tied_x_only
+Laura	5	92	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	11	11	36	36	tied_both
+Laura	5	92	units_hit	total_flood_hits	B3 raw	Water + Lab	0	11	11	36	36	tied_both
+Laura	5	92	units_hit	total_flood_hits	B3 raw	Water + L*	1	11	11	36	36	tied_both
+Laura	5	92	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	11	11	36	36	tied_both
+Laura	5	92	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	11	11	36	36	tied_both
+Laura	5	92	units_hit	total_flood_hits	Water + Lab	Water + L*	1	11	11	36	36	tied_both
+Laura	5	92	units_hit	ap_full	Water	B3 raw	0	11	11	0.862005	0.89306	tied_x_only
+Laura	5	92	units_hit	ap_full	Water	B3 smoothed	0	11	11	0.862005	0.887159	tied_x_only
+Laura	5	92	units_hit	ap_full	Water	Water + Lab	0	11	11	0.862005	0.880413	tied_x_only
+Laura	5	92	units_hit	ap_full	Water	Water + L*	1	11	11	0.862005	0.911374	tied_x_only
+Laura	5	92	units_hit	ap_full	B3 raw	B3 smoothed	0	11	11	0.89306	0.887159	tied_x_only
+Laura	5	92	units_hit	ap_full	B3 raw	Water + Lab	0	11	11	0.89306	0.880413	tied_x_only
+Laura	5	92	units_hit	ap_full	B3 raw	Water + L*	1	11	11	0.89306	0.911374	tied_x_only
+Laura	5	92	units_hit	ap_full	B3 smoothed	Water + Lab	0	11	11	0.887159	0.880413	tied_x_only
+Laura	5	92	units_hit	ap_full	B3 smoothed	Water + L*	1	11	11	0.887159	0.911374	tied_x_only
+Laura	5	92	units_hit	ap_full	Water + Lab	Water + L*	1	11	11	0.880413	0.911374	tied_x_only
+Laura	5	92	partial_hits	total_flood_hits	Water	B3 raw	0	29	29	35	36	tied_x_only
+Laura	5	92	partial_hits	total_flood_hits	Water	B3 smoothed	0	29	28	35	36	discordant
+Laura	5	92	partial_hits	total_flood_hits	Water	Water + Lab	0	29	28	35	36	discordant
+Laura	5	92	partial_hits	total_flood_hits	Water	Water + L*	1	29	28	35	36	discordant
+Laura	5	92	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	29	28	36	36	tied_y_only
+Laura	5	92	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	29	28	36	36	tied_y_only
+Laura	5	92	partial_hits	total_flood_hits	B3 raw	Water + L*	1	29	28	36	36	tied_y_only
+Laura	5	92	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	28	28	36	36	tied_both
+Laura	5	92	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	28	28	36	36	tied_both
+Laura	5	92	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	28	28	36	36	tied_both
+Laura	5	92	partial_hits	ap_full	Water	B3 raw	0	29	29	0.862005	0.89306	tied_x_only
+Laura	5	92	partial_hits	ap_full	Water	B3 smoothed	0	29	28	0.862005	0.887159	discordant
+Laura	5	92	partial_hits	ap_full	Water	Water + Lab	0	29	28	0.862005	0.880413	discordant
+Laura	5	92	partial_hits	ap_full	Water	Water + L*	1	29	28	0.862005	0.911374	discordant
+Laura	5	92	partial_hits	ap_full	B3 raw	B3 smoothed	0	29	28	0.89306	0.887159	concordant
+Laura	5	92	partial_hits	ap_full	B3 raw	Water + Lab	0	29	28	0.89306	0.880413	concordant
+Laura	5	92	partial_hits	ap_full	B3 raw	Water + L*	1	29	28	0.89306	0.911374	discordant
+Laura	5	92	partial_hits	ap_full	B3 smoothed	Water + Lab	0	28	28	0.887159	0.880413	tied_x_only
+Laura	5	92	partial_hits	ap_full	B3 smoothed	Water + L*	1	28	28	0.887159	0.911374	tied_x_only
+Laura	5	92	partial_hits	ap_full	Water + Lab	Water + L*	1	28	28	0.880413	0.911374	tied_x_only
+Laura	5	92	total_flood_hits	ap_full	Water	B3 raw	0	35	36	0.862005	0.89306	concordant
+Laura	5	92	total_flood_hits	ap_full	Water	B3 smoothed	0	35	36	0.862005	0.887159	concordant
+Laura	5	92	total_flood_hits	ap_full	Water	Water + Lab	0	35	36	0.862005	0.880413	concordant
+Laura	5	92	total_flood_hits	ap_full	Water	Water + L*	1	35	36	0.862005	0.911374	concordant
+Laura	5	92	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	36	36	0.89306	0.887159	tied_x_only
+Laura	5	92	total_flood_hits	ap_full	B3 raw	Water + Lab	0	36	36	0.89306	0.880413	tied_x_only
+Laura	5	92	total_flood_hits	ap_full	B3 raw	Water + L*	1	36	36	0.89306	0.911374	tied_x_only
+Laura	5	92	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	36	36	0.887159	0.880413	tied_x_only
+Laura	5	92	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	36	36	0.887159	0.911374	tied_x_only
+Laura	5	92	total_flood_hits	ap_full	Water + Lab	Water + L*	1	36	36	0.880413	0.911374	tied_x_only
+Laura	10	184	hits	units_hit	Water	B3 raw	0	65	65	11	11	tied_both
+Laura	10	184	hits	units_hit	Water	B3 smoothed	0	65	65	11	11	tied_both
+Laura	10	184	hits	units_hit	Water	Water + Lab	0	65	66	11	11	tied_y_only
+Laura	10	184	hits	units_hit	Water	Water + L*	1	65	67	11	11	tied_y_only
+Laura	10	184	hits	units_hit	B3 raw	B3 smoothed	0	65	65	11	11	tied_both
+Laura	10	184	hits	units_hit	B3 raw	Water + Lab	0	65	66	11	11	tied_y_only
+Laura	10	184	hits	units_hit	B3 raw	Water + L*	1	65	67	11	11	tied_y_only
+Laura	10	184	hits	units_hit	B3 smoothed	Water + Lab	0	65	66	11	11	tied_y_only
+Laura	10	184	hits	units_hit	B3 smoothed	Water + L*	1	65	67	11	11	tied_y_only
+Laura	10	184	hits	units_hit	Water + Lab	Water + L*	1	66	67	11	11	tied_y_only
+Laura	10	184	hits	partial_hits	Water	B3 raw	0	65	65	29	29	tied_both
+Laura	10	184	hits	partial_hits	Water	B3 smoothed	0	65	65	29	29	tied_both
+Laura	10	184	hits	partial_hits	Water	Water + Lab	0	65	66	29	28	discordant
+Laura	10	184	hits	partial_hits	Water	Water + L*	1	65	67	29	29	tied_y_only
+Laura	10	184	hits	partial_hits	B3 raw	B3 smoothed	0	65	65	29	29	tied_both
+Laura	10	184	hits	partial_hits	B3 raw	Water + Lab	0	65	66	29	28	discordant
+Laura	10	184	hits	partial_hits	B3 raw	Water + L*	1	65	67	29	29	tied_y_only
+Laura	10	184	hits	partial_hits	B3 smoothed	Water + Lab	0	65	66	29	28	discordant
+Laura	10	184	hits	partial_hits	B3 smoothed	Water + L*	1	65	67	29	29	tied_y_only
+Laura	10	184	hits	partial_hits	Water + Lab	Water + L*	1	66	67	28	29	concordant
+Laura	10	184	hits	total_flood_hits	Water	B3 raw	0	65	65	36	36	tied_both
+Laura	10	184	hits	total_flood_hits	Water	B3 smoothed	0	65	65	36	36	tied_both
+Laura	10	184	hits	total_flood_hits	Water	Water + Lab	0	65	66	36	38	concordant
+Laura	10	184	hits	total_flood_hits	Water	Water + L*	1	65	67	36	38	concordant
+Laura	10	184	hits	total_flood_hits	B3 raw	B3 smoothed	0	65	65	36	36	tied_both
+Laura	10	184	hits	total_flood_hits	B3 raw	Water + Lab	0	65	66	36	38	concordant
+Laura	10	184	hits	total_flood_hits	B3 raw	Water + L*	1	65	67	36	38	concordant
+Laura	10	184	hits	total_flood_hits	B3 smoothed	Water + Lab	0	65	66	36	38	concordant
+Laura	10	184	hits	total_flood_hits	B3 smoothed	Water + L*	1	65	67	36	38	concordant
+Laura	10	184	hits	total_flood_hits	Water + Lab	Water + L*	1	66	67	38	38	tied_y_only
+Laura	10	184	hits	ap_full	Water	B3 raw	0	65	65	0.862005	0.89306	tied_x_only
+Laura	10	184	hits	ap_full	Water	B3 smoothed	0	65	65	0.862005	0.887159	tied_x_only
+Laura	10	184	hits	ap_full	Water	Water + Lab	0	65	66	0.862005	0.880413	concordant
+Laura	10	184	hits	ap_full	Water	Water + L*	1	65	67	0.862005	0.911374	concordant
+Laura	10	184	hits	ap_full	B3 raw	B3 smoothed	0	65	65	0.89306	0.887159	tied_x_only
+Laura	10	184	hits	ap_full	B3 raw	Water + Lab	0	65	66	0.89306	0.880413	discordant
+Laura	10	184	hits	ap_full	B3 raw	Water + L*	1	65	67	0.89306	0.911374	concordant
+Laura	10	184	hits	ap_full	B3 smoothed	Water + Lab	0	65	66	0.887159	0.880413	discordant
+Laura	10	184	hits	ap_full	B3 smoothed	Water + L*	1	65	67	0.887159	0.911374	concordant
+Laura	10	184	hits	ap_full	Water + Lab	Water + L*	1	66	67	0.880413	0.911374	concordant
+Laura	10	184	units_hit	partial_hits	Water	B3 raw	0	11	11	29	29	tied_both
+Laura	10	184	units_hit	partial_hits	Water	B3 smoothed	0	11	11	29	29	tied_both
+Laura	10	184	units_hit	partial_hits	Water	Water + Lab	0	11	11	29	28	tied_x_only
+Laura	10	184	units_hit	partial_hits	Water	Water + L*	1	11	11	29	29	tied_both
+Laura	10	184	units_hit	partial_hits	B3 raw	B3 smoothed	0	11	11	29	29	tied_both
+Laura	10	184	units_hit	partial_hits	B3 raw	Water + Lab	0	11	11	29	28	tied_x_only
+Laura	10	184	units_hit	partial_hits	B3 raw	Water + L*	1	11	11	29	29	tied_both
+Laura	10	184	units_hit	partial_hits	B3 smoothed	Water + Lab	0	11	11	29	28	tied_x_only
+Laura	10	184	units_hit	partial_hits	B3 smoothed	Water + L*	1	11	11	29	29	tied_both
+Laura	10	184	units_hit	partial_hits	Water + Lab	Water + L*	1	11	11	28	29	tied_x_only
+Laura	10	184	units_hit	total_flood_hits	Water	B3 raw	0	11	11	36	36	tied_both
+Laura	10	184	units_hit	total_flood_hits	Water	B3 smoothed	0	11	11	36	36	tied_both
+Laura	10	184	units_hit	total_flood_hits	Water	Water + Lab	0	11	11	36	38	tied_x_only
+Laura	10	184	units_hit	total_flood_hits	Water	Water + L*	1	11	11	36	38	tied_x_only
+Laura	10	184	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	11	11	36	36	tied_both
+Laura	10	184	units_hit	total_flood_hits	B3 raw	Water + Lab	0	11	11	36	38	tied_x_only
+Laura	10	184	units_hit	total_flood_hits	B3 raw	Water + L*	1	11	11	36	38	tied_x_only
+Laura	10	184	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	11	11	36	38	tied_x_only
+Laura	10	184	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	11	11	36	38	tied_x_only
+Laura	10	184	units_hit	total_flood_hits	Water + Lab	Water + L*	1	11	11	38	38	tied_both
+Laura	10	184	units_hit	ap_full	Water	B3 raw	0	11	11	0.862005	0.89306	tied_x_only
+Laura	10	184	units_hit	ap_full	Water	B3 smoothed	0	11	11	0.862005	0.887159	tied_x_only
+Laura	10	184	units_hit	ap_full	Water	Water + Lab	0	11	11	0.862005	0.880413	tied_x_only
+Laura	10	184	units_hit	ap_full	Water	Water + L*	1	11	11	0.862005	0.911374	tied_x_only
+Laura	10	184	units_hit	ap_full	B3 raw	B3 smoothed	0	11	11	0.89306	0.887159	tied_x_only
+Laura	10	184	units_hit	ap_full	B3 raw	Water + Lab	0	11	11	0.89306	0.880413	tied_x_only
+Laura	10	184	units_hit	ap_full	B3 raw	Water + L*	1	11	11	0.89306	0.911374	tied_x_only
+Laura	10	184	units_hit	ap_full	B3 smoothed	Water + Lab	0	11	11	0.887159	0.880413	tied_x_only
+Laura	10	184	units_hit	ap_full	B3 smoothed	Water + L*	1	11	11	0.887159	0.911374	tied_x_only
+Laura	10	184	units_hit	ap_full	Water + Lab	Water + L*	1	11	11	0.880413	0.911374	tied_x_only
+Laura	10	184	partial_hits	total_flood_hits	Water	B3 raw	0	29	29	36	36	tied_both
+Laura	10	184	partial_hits	total_flood_hits	Water	B3 smoothed	0	29	29	36	36	tied_both
+Laura	10	184	partial_hits	total_flood_hits	Water	Water + Lab	0	29	28	36	38	discordant
+Laura	10	184	partial_hits	total_flood_hits	Water	Water + L*	1	29	29	36	38	tied_x_only
+Laura	10	184	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	29	29	36	36	tied_both
+Laura	10	184	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	29	28	36	38	discordant
+Laura	10	184	partial_hits	total_flood_hits	B3 raw	Water + L*	1	29	29	36	38	tied_x_only
+Laura	10	184	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	29	28	36	38	discordant
+Laura	10	184	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	29	29	36	38	tied_x_only
+Laura	10	184	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	28	29	38	38	tied_y_only
+Laura	10	184	partial_hits	ap_full	Water	B3 raw	0	29	29	0.862005	0.89306	tied_x_only
+Laura	10	184	partial_hits	ap_full	Water	B3 smoothed	0	29	29	0.862005	0.887159	tied_x_only
+Laura	10	184	partial_hits	ap_full	Water	Water + Lab	0	29	28	0.862005	0.880413	discordant
+Laura	10	184	partial_hits	ap_full	Water	Water + L*	1	29	29	0.862005	0.911374	tied_x_only
+Laura	10	184	partial_hits	ap_full	B3 raw	B3 smoothed	0	29	29	0.89306	0.887159	tied_x_only
+Laura	10	184	partial_hits	ap_full	B3 raw	Water + Lab	0	29	28	0.89306	0.880413	concordant
+Laura	10	184	partial_hits	ap_full	B3 raw	Water + L*	1	29	29	0.89306	0.911374	tied_x_only
+Laura	10	184	partial_hits	ap_full	B3 smoothed	Water + Lab	0	29	28	0.887159	0.880413	concordant
+Laura	10	184	partial_hits	ap_full	B3 smoothed	Water + L*	1	29	29	0.887159	0.911374	tied_x_only
+Laura	10	184	partial_hits	ap_full	Water + Lab	Water + L*	1	28	29	0.880413	0.911374	concordant
+Laura	10	184	total_flood_hits	ap_full	Water	B3 raw	0	36	36	0.862005	0.89306	tied_x_only
+Laura	10	184	total_flood_hits	ap_full	Water	B3 smoothed	0	36	36	0.862005	0.887159	tied_x_only
+Laura	10	184	total_flood_hits	ap_full	Water	Water + Lab	0	36	38	0.862005	0.880413	concordant
+Laura	10	184	total_flood_hits	ap_full	Water	Water + L*	1	36	38	0.862005	0.911374	concordant
+Laura	10	184	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	36	36	0.89306	0.887159	tied_x_only
+Laura	10	184	total_flood_hits	ap_full	B3 raw	Water + Lab	0	36	38	0.89306	0.880413	discordant
+Laura	10	184	total_flood_hits	ap_full	B3 raw	Water + L*	1	36	38	0.89306	0.911374	concordant
+Laura	10	184	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	36	38	0.887159	0.880413	discordant
+Laura	10	184	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	36	38	0.887159	0.911374	concordant
+Laura	10	184	total_flood_hits	ap_full	Water + Lab	Water + L*	1	38	38	0.880413	0.911374	tied_x_only
+Ida	5	99	hits	units_hit	Water	B3 raw	0	85	99	17	20	concordant
+Ida	5	99	hits	units_hit	Water	B3 smoothed	0	85	99	17	18	concordant
+Ida	5	99	hits	units_hit	Water	Water + Lab	0	85	98	17	18	concordant
+Ida	5	99	hits	units_hit	Water	Water + L*	1	85	99	17	18	concordant
+Ida	5	99	hits	units_hit	B3 raw	B3 smoothed	0	99	99	20	18	tied_x_only
+Ida	5	99	hits	units_hit	B3 raw	Water + Lab	0	99	98	20	18	concordant
+Ida	5	99	hits	units_hit	B3 raw	Water + L*	1	99	99	20	18	tied_x_only
+Ida	5	99	hits	units_hit	B3 smoothed	Water + Lab	0	99	98	18	18	tied_y_only
+Ida	5	99	hits	units_hit	B3 smoothed	Water + L*	1	99	99	18	18	tied_both
+Ida	5	99	hits	units_hit	Water + Lab	Water + L*	1	98	99	18	18	tied_y_only
+Ida	5	99	hits	partial_hits	Water	B3 raw	0	85	99	18	6	discordant
+Ida	5	99	hits	partial_hits	Water	B3 smoothed	0	85	99	18	6	discordant
+Ida	5	99	hits	partial_hits	Water	Water + Lab	0	85	98	18	4	discordant
+Ida	5	99	hits	partial_hits	Water	Water + L*	1	85	99	18	8	discordant
+Ida	5	99	hits	partial_hits	B3 raw	B3 smoothed	0	99	99	6	6	tied_both
+Ida	5	99	hits	partial_hits	B3 raw	Water + Lab	0	99	98	6	4	concordant
+Ida	5	99	hits	partial_hits	B3 raw	Water + L*	1	99	99	6	8	tied_x_only
+Ida	5	99	hits	partial_hits	B3 smoothed	Water + Lab	0	99	98	6	4	concordant
+Ida	5	99	hits	partial_hits	B3 smoothed	Water + L*	1	99	99	6	8	tied_x_only
+Ida	5	99	hits	partial_hits	Water + Lab	Water + L*	1	98	99	4	8	concordant
+Ida	5	99	hits	total_flood_hits	Water	B3 raw	0	85	99	67	93	concordant
+Ida	5	99	hits	total_flood_hits	Water	B3 smoothed	0	85	99	67	93	concordant
+Ida	5	99	hits	total_flood_hits	Water	Water + Lab	0	85	98	67	94	concordant
+Ida	5	99	hits	total_flood_hits	Water	Water + L*	1	85	99	67	91	concordant
+Ida	5	99	hits	total_flood_hits	B3 raw	B3 smoothed	0	99	99	93	93	tied_both
+Ida	5	99	hits	total_flood_hits	B3 raw	Water + Lab	0	99	98	93	94	discordant
+Ida	5	99	hits	total_flood_hits	B3 raw	Water + L*	1	99	99	93	91	tied_x_only
+Ida	5	99	hits	total_flood_hits	B3 smoothed	Water + Lab	0	99	98	93	94	discordant
+Ida	5	99	hits	total_flood_hits	B3 smoothed	Water + L*	1	99	99	93	91	tied_x_only
+Ida	5	99	hits	total_flood_hits	Water + Lab	Water + L*	1	98	99	94	91	discordant
+Ida	5	99	hits	ap_full	Water	B3 raw	0	85	99	0.777919	0.889944	concordant
+Ida	5	99	hits	ap_full	Water	B3 smoothed	0	85	99	0.777919	0.895938	concordant
+Ida	5	99	hits	ap_full	Water	Water + Lab	0	85	98	0.777919	0.906703	concordant
+Ida	5	99	hits	ap_full	Water	Water + L*	1	85	99	0.777919	0.882819	concordant
+Ida	5	99	hits	ap_full	B3 raw	B3 smoothed	0	99	99	0.889944	0.895938	tied_x_only
+Ida	5	99	hits	ap_full	B3 raw	Water + Lab	0	99	98	0.889944	0.906703	discordant
+Ida	5	99	hits	ap_full	B3 raw	Water + L*	1	99	99	0.889944	0.882819	tied_x_only
+Ida	5	99	hits	ap_full	B3 smoothed	Water + Lab	0	99	98	0.895938	0.906703	discordant
+Ida	5	99	hits	ap_full	B3 smoothed	Water + L*	1	99	99	0.895938	0.882819	tied_x_only
+Ida	5	99	hits	ap_full	Water + Lab	Water + L*	1	98	99	0.906703	0.882819	discordant
+Ida	5	99	units_hit	partial_hits	Water	B3 raw	0	17	20	18	6	discordant
+Ida	5	99	units_hit	partial_hits	Water	B3 smoothed	0	17	18	18	6	discordant
+Ida	5	99	units_hit	partial_hits	Water	Water + Lab	0	17	18	18	4	discordant
+Ida	5	99	units_hit	partial_hits	Water	Water + L*	1	17	18	18	8	discordant
+Ida	5	99	units_hit	partial_hits	B3 raw	B3 smoothed	0	20	18	6	6	tied_y_only
+Ida	5	99	units_hit	partial_hits	B3 raw	Water + Lab	0	20	18	6	4	concordant
+Ida	5	99	units_hit	partial_hits	B3 raw	Water + L*	1	20	18	6	8	discordant
+Ida	5	99	units_hit	partial_hits	B3 smoothed	Water + Lab	0	18	18	6	4	tied_x_only
+Ida	5	99	units_hit	partial_hits	B3 smoothed	Water + L*	1	18	18	6	8	tied_x_only
+Ida	5	99	units_hit	partial_hits	Water + Lab	Water + L*	1	18	18	4	8	tied_x_only
+Ida	5	99	units_hit	total_flood_hits	Water	B3 raw	0	17	20	67	93	concordant
+Ida	5	99	units_hit	total_flood_hits	Water	B3 smoothed	0	17	18	67	93	concordant
+Ida	5	99	units_hit	total_flood_hits	Water	Water + Lab	0	17	18	67	94	concordant
+Ida	5	99	units_hit	total_flood_hits	Water	Water + L*	1	17	18	67	91	concordant
+Ida	5	99	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	20	18	93	93	tied_y_only
+Ida	5	99	units_hit	total_flood_hits	B3 raw	Water + Lab	0	20	18	93	94	discordant
+Ida	5	99	units_hit	total_flood_hits	B3 raw	Water + L*	1	20	18	93	91	concordant
+Ida	5	99	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	18	18	93	94	tied_x_only
+Ida	5	99	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	18	18	93	91	tied_x_only
+Ida	5	99	units_hit	total_flood_hits	Water + Lab	Water + L*	1	18	18	94	91	tied_x_only
+Ida	5	99	units_hit	ap_full	Water	B3 raw	0	17	20	0.777919	0.889944	concordant
+Ida	5	99	units_hit	ap_full	Water	B3 smoothed	0	17	18	0.777919	0.895938	concordant
+Ida	5	99	units_hit	ap_full	Water	Water + Lab	0	17	18	0.777919	0.906703	concordant
+Ida	5	99	units_hit	ap_full	Water	Water + L*	1	17	18	0.777919	0.882819	concordant
+Ida	5	99	units_hit	ap_full	B3 raw	B3 smoothed	0	20	18	0.889944	0.895938	discordant
+Ida	5	99	units_hit	ap_full	B3 raw	Water + Lab	0	20	18	0.889944	0.906703	discordant
+Ida	5	99	units_hit	ap_full	B3 raw	Water + L*	1	20	18	0.889944	0.882819	concordant
+Ida	5	99	units_hit	ap_full	B3 smoothed	Water + Lab	0	18	18	0.895938	0.906703	tied_x_only
+Ida	5	99	units_hit	ap_full	B3 smoothed	Water + L*	1	18	18	0.895938	0.882819	tied_x_only
+Ida	5	99	units_hit	ap_full	Water + Lab	Water + L*	1	18	18	0.906703	0.882819	tied_x_only
+Ida	5	99	partial_hits	total_flood_hits	Water	B3 raw	0	18	6	67	93	discordant
+Ida	5	99	partial_hits	total_flood_hits	Water	B3 smoothed	0	18	6	67	93	discordant
+Ida	5	99	partial_hits	total_flood_hits	Water	Water + Lab	0	18	4	67	94	discordant
+Ida	5	99	partial_hits	total_flood_hits	Water	Water + L*	1	18	8	67	91	discordant
+Ida	5	99	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	6	6	93	93	tied_both
+Ida	5	99	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	6	4	93	94	discordant
+Ida	5	99	partial_hits	total_flood_hits	B3 raw	Water + L*	1	6	8	93	91	discordant
+Ida	5	99	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	6	4	93	94	discordant
+Ida	5	99	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	6	8	93	91	discordant
+Ida	5	99	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	4	8	94	91	discordant
+Ida	5	99	partial_hits	ap_full	Water	B3 raw	0	18	6	0.777919	0.889944	discordant
+Ida	5	99	partial_hits	ap_full	Water	B3 smoothed	0	18	6	0.777919	0.895938	discordant
+Ida	5	99	partial_hits	ap_full	Water	Water + Lab	0	18	4	0.777919	0.906703	discordant
+Ida	5	99	partial_hits	ap_full	Water	Water + L*	1	18	8	0.777919	0.882819	discordant
+Ida	5	99	partial_hits	ap_full	B3 raw	B3 smoothed	0	6	6	0.889944	0.895938	tied_x_only
+Ida	5	99	partial_hits	ap_full	B3 raw	Water + Lab	0	6	4	0.889944	0.906703	discordant
+Ida	5	99	partial_hits	ap_full	B3 raw	Water + L*	1	6	8	0.889944	0.882819	discordant
+Ida	5	99	partial_hits	ap_full	B3 smoothed	Water + Lab	0	6	4	0.895938	0.906703	discordant
+Ida	5	99	partial_hits	ap_full	B3 smoothed	Water + L*	1	6	8	0.895938	0.882819	discordant
+Ida	5	99	partial_hits	ap_full	Water + Lab	Water + L*	1	4	8	0.906703	0.882819	discordant
+Ida	5	99	total_flood_hits	ap_full	Water	B3 raw	0	67	93	0.777919	0.889944	concordant
+Ida	5	99	total_flood_hits	ap_full	Water	B3 smoothed	0	67	93	0.777919	0.895938	concordant
+Ida	5	99	total_flood_hits	ap_full	Water	Water + Lab	0	67	94	0.777919	0.906703	concordant
+Ida	5	99	total_flood_hits	ap_full	Water	Water + L*	1	67	91	0.777919	0.882819	concordant
+Ida	5	99	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	93	93	0.889944	0.895938	tied_x_only
+Ida	5	99	total_flood_hits	ap_full	B3 raw	Water + Lab	0	93	94	0.889944	0.906703	concordant
+Ida	5	99	total_flood_hits	ap_full	B3 raw	Water + L*	1	93	91	0.889944	0.882819	concordant
+Ida	5	99	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	93	94	0.895938	0.906703	concordant
+Ida	5	99	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	93	91	0.895938	0.882819	concordant
+Ida	5	99	total_flood_hits	ap_full	Water + Lab	Water + L*	1	94	91	0.906703	0.882819	concordant
+Ida	10	198	hits	units_hit	Water	B3 raw	0	171	197	24	25	concordant
+Ida	10	198	hits	units_hit	Water	B3 smoothed	0	171	197	24	21	discordant
+Ida	10	198	hits	units_hit	Water	Water + Lab	0	171	195	24	24	tied_y_only
+Ida	10	198	hits	units_hit	Water	Water + L*	1	171	195	24	24	tied_y_only
+Ida	10	198	hits	units_hit	B3 raw	B3 smoothed	0	197	197	25	21	tied_x_only
+Ida	10	198	hits	units_hit	B3 raw	Water + Lab	0	197	195	25	24	concordant
+Ida	10	198	hits	units_hit	B3 raw	Water + L*	1	197	195	25	24	concordant
+Ida	10	198	hits	units_hit	B3 smoothed	Water + Lab	0	197	195	21	24	discordant
+Ida	10	198	hits	units_hit	B3 smoothed	Water + L*	1	197	195	21	24	discordant
+Ida	10	198	hits	units_hit	Water + Lab	Water + L*	1	195	195	24	24	tied_both
+Ida	10	198	hits	partial_hits	Water	B3 raw	0	171	197	23	12	discordant
+Ida	10	198	hits	partial_hits	Water	B3 smoothed	0	171	197	23	10	discordant
+Ida	10	198	hits	partial_hits	Water	Water + Lab	0	171	195	23	9	discordant
+Ida	10	198	hits	partial_hits	Water	Water + L*	1	171	195	23	18	discordant
+Ida	10	198	hits	partial_hits	B3 raw	B3 smoothed	0	197	197	12	10	tied_x_only
+Ida	10	198	hits	partial_hits	B3 raw	Water + Lab	0	197	195	12	9	concordant
+Ida	10	198	hits	partial_hits	B3 raw	Water + L*	1	197	195	12	18	discordant
+Ida	10	198	hits	partial_hits	B3 smoothed	Water + Lab	0	197	195	10	9	concordant
+Ida	10	198	hits	partial_hits	B3 smoothed	Water + L*	1	197	195	10	18	discordant
+Ida	10	198	hits	partial_hits	Water + Lab	Water + L*	1	195	195	9	18	tied_x_only
+Ida	10	198	hits	total_flood_hits	Water	B3 raw	0	171	197	148	185	concordant
+Ida	10	198	hits	total_flood_hits	Water	B3 smoothed	0	171	197	148	187	concordant
+Ida	10	198	hits	total_flood_hits	Water	Water + Lab	0	171	195	148	186	concordant
+Ida	10	198	hits	total_flood_hits	Water	Water + L*	1	171	195	148	177	concordant
+Ida	10	198	hits	total_flood_hits	B3 raw	B3 smoothed	0	197	197	185	187	tied_x_only
+Ida	10	198	hits	total_flood_hits	B3 raw	Water + Lab	0	197	195	185	186	discordant
+Ida	10	198	hits	total_flood_hits	B3 raw	Water + L*	1	197	195	185	177	concordant
+Ida	10	198	hits	total_flood_hits	B3 smoothed	Water + Lab	0	197	195	187	186	concordant
+Ida	10	198	hits	total_flood_hits	B3 smoothed	Water + L*	1	197	195	187	177	concordant
+Ida	10	198	hits	total_flood_hits	Water + Lab	Water + L*	1	195	195	186	177	tied_x_only
+Ida	10	198	hits	ap_full	Water	B3 raw	0	171	197	0.777919	0.889944	concordant
+Ida	10	198	hits	ap_full	Water	B3 smoothed	0	171	197	0.777919	0.895938	concordant
+Ida	10	198	hits	ap_full	Water	Water + Lab	0	171	195	0.777919	0.906703	concordant
+Ida	10	198	hits	ap_full	Water	Water + L*	1	171	195	0.777919	0.882819	concordant
+Ida	10	198	hits	ap_full	B3 raw	B3 smoothed	0	197	197	0.889944	0.895938	tied_x_only
+Ida	10	198	hits	ap_full	B3 raw	Water + Lab	0	197	195	0.889944	0.906703	discordant
+Ida	10	198	hits	ap_full	B3 raw	Water + L*	1	197	195	0.889944	0.882819	concordant
+Ida	10	198	hits	ap_full	B3 smoothed	Water + Lab	0	197	195	0.895938	0.906703	discordant
+Ida	10	198	hits	ap_full	B3 smoothed	Water + L*	1	197	195	0.895938	0.882819	concordant
+Ida	10	198	hits	ap_full	Water + Lab	Water + L*	1	195	195	0.906703	0.882819	tied_x_only
+Ida	10	198	units_hit	partial_hits	Water	B3 raw	0	24	25	23	12	discordant
+Ida	10	198	units_hit	partial_hits	Water	B3 smoothed	0	24	21	23	10	concordant
+Ida	10	198	units_hit	partial_hits	Water	Water + Lab	0	24	24	23	9	tied_x_only
+Ida	10	198	units_hit	partial_hits	Water	Water + L*	1	24	24	23	18	tied_x_only
+Ida	10	198	units_hit	partial_hits	B3 raw	B3 smoothed	0	25	21	12	10	concordant
+Ida	10	198	units_hit	partial_hits	B3 raw	Water + Lab	0	25	24	12	9	concordant
+Ida	10	198	units_hit	partial_hits	B3 raw	Water + L*	1	25	24	12	18	discordant
+Ida	10	198	units_hit	partial_hits	B3 smoothed	Water + Lab	0	21	24	10	9	discordant
+Ida	10	198	units_hit	partial_hits	B3 smoothed	Water + L*	1	21	24	10	18	concordant
+Ida	10	198	units_hit	partial_hits	Water + Lab	Water + L*	1	24	24	9	18	tied_x_only
+Ida	10	198	units_hit	total_flood_hits	Water	B3 raw	0	24	25	148	185	concordant
+Ida	10	198	units_hit	total_flood_hits	Water	B3 smoothed	0	24	21	148	187	discordant
+Ida	10	198	units_hit	total_flood_hits	Water	Water + Lab	0	24	24	148	186	tied_x_only
+Ida	10	198	units_hit	total_flood_hits	Water	Water + L*	1	24	24	148	177	tied_x_only
+Ida	10	198	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	25	21	185	187	discordant
+Ida	10	198	units_hit	total_flood_hits	B3 raw	Water + Lab	0	25	24	185	186	discordant
+Ida	10	198	units_hit	total_flood_hits	B3 raw	Water + L*	1	25	24	185	177	concordant
+Ida	10	198	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	21	24	187	186	discordant
+Ida	10	198	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	21	24	187	177	discordant
+Ida	10	198	units_hit	total_flood_hits	Water + Lab	Water + L*	1	24	24	186	177	tied_x_only
+Ida	10	198	units_hit	ap_full	Water	B3 raw	0	24	25	0.777919	0.889944	concordant
+Ida	10	198	units_hit	ap_full	Water	B3 smoothed	0	24	21	0.777919	0.895938	discordant
+Ida	10	198	units_hit	ap_full	Water	Water + Lab	0	24	24	0.777919	0.906703	tied_x_only
+Ida	10	198	units_hit	ap_full	Water	Water + L*	1	24	24	0.777919	0.882819	tied_x_only
+Ida	10	198	units_hit	ap_full	B3 raw	B3 smoothed	0	25	21	0.889944	0.895938	discordant
+Ida	10	198	units_hit	ap_full	B3 raw	Water + Lab	0	25	24	0.889944	0.906703	discordant
+Ida	10	198	units_hit	ap_full	B3 raw	Water + L*	1	25	24	0.889944	0.882819	concordant
+Ida	10	198	units_hit	ap_full	B3 smoothed	Water + Lab	0	21	24	0.895938	0.906703	concordant
+Ida	10	198	units_hit	ap_full	B3 smoothed	Water + L*	1	21	24	0.895938	0.882819	discordant
+Ida	10	198	units_hit	ap_full	Water + Lab	Water + L*	1	24	24	0.906703	0.882819	tied_x_only
+Ida	10	198	partial_hits	total_flood_hits	Water	B3 raw	0	23	12	148	185	discordant
+Ida	10	198	partial_hits	total_flood_hits	Water	B3 smoothed	0	23	10	148	187	discordant
+Ida	10	198	partial_hits	total_flood_hits	Water	Water + Lab	0	23	9	148	186	discordant
+Ida	10	198	partial_hits	total_flood_hits	Water	Water + L*	1	23	18	148	177	discordant
+Ida	10	198	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	12	10	185	187	discordant
+Ida	10	198	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	12	9	185	186	discordant
+Ida	10	198	partial_hits	total_flood_hits	B3 raw	Water + L*	1	12	18	185	177	discordant
+Ida	10	198	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	10	9	187	186	concordant
+Ida	10	198	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	10	18	187	177	discordant
+Ida	10	198	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	9	18	186	177	discordant
+Ida	10	198	partial_hits	ap_full	Water	B3 raw	0	23	12	0.777919	0.889944	discordant
+Ida	10	198	partial_hits	ap_full	Water	B3 smoothed	0	23	10	0.777919	0.895938	discordant
+Ida	10	198	partial_hits	ap_full	Water	Water + Lab	0	23	9	0.777919	0.906703	discordant
+Ida	10	198	partial_hits	ap_full	Water	Water + L*	1	23	18	0.777919	0.882819	discordant
+Ida	10	198	partial_hits	ap_full	B3 raw	B3 smoothed	0	12	10	0.889944	0.895938	discordant
+Ida	10	198	partial_hits	ap_full	B3 raw	Water + Lab	0	12	9	0.889944	0.906703	discordant
+Ida	10	198	partial_hits	ap_full	B3 raw	Water + L*	1	12	18	0.889944	0.882819	discordant
+Ida	10	198	partial_hits	ap_full	B3 smoothed	Water + Lab	0	10	9	0.895938	0.906703	discordant
+Ida	10	198	partial_hits	ap_full	B3 smoothed	Water + L*	1	10	18	0.895938	0.882819	discordant
+Ida	10	198	partial_hits	ap_full	Water + Lab	Water + L*	1	9	18	0.906703	0.882819	discordant
+Ida	10	198	total_flood_hits	ap_full	Water	B3 raw	0	148	185	0.777919	0.889944	concordant
+Ida	10	198	total_flood_hits	ap_full	Water	B3 smoothed	0	148	187	0.777919	0.895938	concordant
+Ida	10	198	total_flood_hits	ap_full	Water	Water + Lab	0	148	186	0.777919	0.906703	concordant
+Ida	10	198	total_flood_hits	ap_full	Water	Water + L*	1	148	177	0.777919	0.882819	concordant
+Ida	10	198	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	185	187	0.889944	0.895938	concordant
+Ida	10	198	total_flood_hits	ap_full	B3 raw	Water + Lab	0	185	186	0.889944	0.906703	concordant
+Ida	10	198	total_flood_hits	ap_full	B3 raw	Water + L*	1	185	177	0.889944	0.882819	concordant
+Ida	10	198	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	187	186	0.895938	0.906703	discordant
+Ida	10	198	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	187	177	0.895938	0.882819	concordant
+Ida	10	198	total_flood_hits	ap_full	Water + Lab	Water + L*	1	186	177	0.906703	0.882819	concordant
+Ian	5	371	hits	units_hit	Water	B3 raw	0	118	119	22	22	tied_y_only
+Ian	5	371	hits	units_hit	Water	B3 smoothed	0	118	118	22	21	tied_x_only
+Ian	5	371	hits	units_hit	Water	Water + Lab	0	118	121	22	23	concordant
+Ian	5	371	hits	units_hit	Water	Water + L*	1	118	114	22	18	concordant
+Ian	5	371	hits	units_hit	B3 raw	B3 smoothed	0	119	118	22	21	concordant
+Ian	5	371	hits	units_hit	B3 raw	Water + Lab	0	119	121	22	23	concordant
+Ian	5	371	hits	units_hit	B3 raw	Water + L*	1	119	114	22	18	concordant
+Ian	5	371	hits	units_hit	B3 smoothed	Water + Lab	0	118	121	21	23	concordant
+Ian	5	371	hits	units_hit	B3 smoothed	Water + L*	1	118	114	21	18	concordant
+Ian	5	371	hits	units_hit	Water + Lab	Water + L*	1	121	114	23	18	concordant
+Ian	5	371	hits	partial_hits	Water	B3 raw	0	118	119	115	116	concordant
+Ian	5	371	hits	partial_hits	Water	B3 smoothed	0	118	118	115	115	tied_both
+Ian	5	371	hits	partial_hits	Water	Water + Lab	0	118	121	115	115	tied_y_only
+Ian	5	371	hits	partial_hits	Water	Water + L*	1	118	114	115	108	concordant
+Ian	5	371	hits	partial_hits	B3 raw	B3 smoothed	0	119	118	116	115	concordant
+Ian	5	371	hits	partial_hits	B3 raw	Water + Lab	0	119	121	116	115	discordant
+Ian	5	371	hits	partial_hits	B3 raw	Water + L*	1	119	114	116	108	concordant
+Ian	5	371	hits	partial_hits	B3 smoothed	Water + Lab	0	118	121	115	115	tied_y_only
+Ian	5	371	hits	partial_hits	B3 smoothed	Water + L*	1	118	114	115	108	concordant
+Ian	5	371	hits	partial_hits	Water + Lab	Water + L*	1	121	114	115	108	concordant
+Ian	5	371	hits	total_flood_hits	Water	B3 raw	0	118	119	3	3	tied_y_only
+Ian	5	371	hits	total_flood_hits	Water	B3 smoothed	0	118	118	3	3	tied_both
+Ian	5	371	hits	total_flood_hits	Water	Water + Lab	0	118	121	3	6	concordant
+Ian	5	371	hits	total_flood_hits	Water	Water + L*	1	118	114	3	6	discordant
+Ian	5	371	hits	total_flood_hits	B3 raw	B3 smoothed	0	119	118	3	3	tied_y_only
+Ian	5	371	hits	total_flood_hits	B3 raw	Water + Lab	0	119	121	3	6	concordant
+Ian	5	371	hits	total_flood_hits	B3 raw	Water + L*	1	119	114	3	6	discordant
+Ian	5	371	hits	total_flood_hits	B3 smoothed	Water + Lab	0	118	121	3	6	concordant
+Ian	5	371	hits	total_flood_hits	B3 smoothed	Water + L*	1	118	114	3	6	discordant
+Ian	5	371	hits	total_flood_hits	Water + Lab	Water + L*	1	121	114	6	6	tied_y_only
+Ian	5	371	hits	ap_full	Water	B3 raw	0	118	119	0.786629	0.801428	concordant
+Ian	5	371	hits	ap_full	Water	B3 smoothed	0	118	118	0.786629	0.80903	tied_x_only
+Ian	5	371	hits	ap_full	Water	Water + Lab	0	118	121	0.786629	0.872115	concordant
+Ian	5	371	hits	ap_full	Water	Water + L*	1	118	114	0.786629	0.474759	concordant
+Ian	5	371	hits	ap_full	B3 raw	B3 smoothed	0	119	118	0.801428	0.80903	discordant
+Ian	5	371	hits	ap_full	B3 raw	Water + Lab	0	119	121	0.801428	0.872115	concordant
+Ian	5	371	hits	ap_full	B3 raw	Water + L*	1	119	114	0.801428	0.474759	concordant
+Ian	5	371	hits	ap_full	B3 smoothed	Water + Lab	0	118	121	0.80903	0.872115	concordant
+Ian	5	371	hits	ap_full	B3 smoothed	Water + L*	1	118	114	0.80903	0.474759	concordant
+Ian	5	371	hits	ap_full	Water + Lab	Water + L*	1	121	114	0.872115	0.474759	concordant
+Ian	5	371	units_hit	partial_hits	Water	B3 raw	0	22	22	115	116	tied_x_only
+Ian	5	371	units_hit	partial_hits	Water	B3 smoothed	0	22	21	115	115	tied_y_only
+Ian	5	371	units_hit	partial_hits	Water	Water + Lab	0	22	23	115	115	tied_y_only
+Ian	5	371	units_hit	partial_hits	Water	Water + L*	1	22	18	115	108	concordant
+Ian	5	371	units_hit	partial_hits	B3 raw	B3 smoothed	0	22	21	116	115	concordant
+Ian	5	371	units_hit	partial_hits	B3 raw	Water + Lab	0	22	23	116	115	discordant
+Ian	5	371	units_hit	partial_hits	B3 raw	Water + L*	1	22	18	116	108	concordant
+Ian	5	371	units_hit	partial_hits	B3 smoothed	Water + Lab	0	21	23	115	115	tied_y_only
+Ian	5	371	units_hit	partial_hits	B3 smoothed	Water + L*	1	21	18	115	108	concordant
+Ian	5	371	units_hit	partial_hits	Water + Lab	Water + L*	1	23	18	115	108	concordant
+Ian	5	371	units_hit	total_flood_hits	Water	B3 raw	0	22	22	3	3	tied_both
+Ian	5	371	units_hit	total_flood_hits	Water	B3 smoothed	0	22	21	3	3	tied_y_only
+Ian	5	371	units_hit	total_flood_hits	Water	Water + Lab	0	22	23	3	6	concordant
+Ian	5	371	units_hit	total_flood_hits	Water	Water + L*	1	22	18	3	6	discordant
+Ian	5	371	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	22	21	3	3	tied_y_only
+Ian	5	371	units_hit	total_flood_hits	B3 raw	Water + Lab	0	22	23	3	6	concordant
+Ian	5	371	units_hit	total_flood_hits	B3 raw	Water + L*	1	22	18	3	6	discordant
+Ian	5	371	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	21	23	3	6	concordant
+Ian	5	371	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	21	18	3	6	discordant
+Ian	5	371	units_hit	total_flood_hits	Water + Lab	Water + L*	1	23	18	6	6	tied_y_only
+Ian	5	371	units_hit	ap_full	Water	B3 raw	0	22	22	0.786629	0.801428	tied_x_only
+Ian	5	371	units_hit	ap_full	Water	B3 smoothed	0	22	21	0.786629	0.80903	discordant
+Ian	5	371	units_hit	ap_full	Water	Water + Lab	0	22	23	0.786629	0.872115	concordant
+Ian	5	371	units_hit	ap_full	Water	Water + L*	1	22	18	0.786629	0.474759	concordant
+Ian	5	371	units_hit	ap_full	B3 raw	B3 smoothed	0	22	21	0.801428	0.80903	discordant
+Ian	5	371	units_hit	ap_full	B3 raw	Water + Lab	0	22	23	0.801428	0.872115	concordant
+Ian	5	371	units_hit	ap_full	B3 raw	Water + L*	1	22	18	0.801428	0.474759	concordant
+Ian	5	371	units_hit	ap_full	B3 smoothed	Water + Lab	0	21	23	0.80903	0.872115	concordant
+Ian	5	371	units_hit	ap_full	B3 smoothed	Water + L*	1	21	18	0.80903	0.474759	concordant
+Ian	5	371	units_hit	ap_full	Water + Lab	Water + L*	1	23	18	0.872115	0.474759	concordant
+Ian	5	371	partial_hits	total_flood_hits	Water	B3 raw	0	115	116	3	3	tied_y_only
+Ian	5	371	partial_hits	total_flood_hits	Water	B3 smoothed	0	115	115	3	3	tied_both
+Ian	5	371	partial_hits	total_flood_hits	Water	Water + Lab	0	115	115	3	6	tied_x_only
+Ian	5	371	partial_hits	total_flood_hits	Water	Water + L*	1	115	108	3	6	discordant
+Ian	5	371	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	116	115	3	3	tied_y_only
+Ian	5	371	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	116	115	3	6	discordant
+Ian	5	371	partial_hits	total_flood_hits	B3 raw	Water + L*	1	116	108	3	6	discordant
+Ian	5	371	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	115	115	3	6	tied_x_only
+Ian	5	371	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	115	108	3	6	discordant
+Ian	5	371	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	115	108	6	6	tied_y_only
+Ian	5	371	partial_hits	ap_full	Water	B3 raw	0	115	116	0.786629	0.801428	concordant
+Ian	5	371	partial_hits	ap_full	Water	B3 smoothed	0	115	115	0.786629	0.80903	tied_x_only
+Ian	5	371	partial_hits	ap_full	Water	Water + Lab	0	115	115	0.786629	0.872115	tied_x_only
+Ian	5	371	partial_hits	ap_full	Water	Water + L*	1	115	108	0.786629	0.474759	concordant
+Ian	5	371	partial_hits	ap_full	B3 raw	B3 smoothed	0	116	115	0.801428	0.80903	discordant
+Ian	5	371	partial_hits	ap_full	B3 raw	Water + Lab	0	116	115	0.801428	0.872115	discordant
+Ian	5	371	partial_hits	ap_full	B3 raw	Water + L*	1	116	108	0.801428	0.474759	concordant
+Ian	5	371	partial_hits	ap_full	B3 smoothed	Water + Lab	0	115	115	0.80903	0.872115	tied_x_only
+Ian	5	371	partial_hits	ap_full	B3 smoothed	Water + L*	1	115	108	0.80903	0.474759	concordant
+Ian	5	371	partial_hits	ap_full	Water + Lab	Water + L*	1	115	108	0.872115	0.474759	concordant
+Ian	5	371	total_flood_hits	ap_full	Water	B3 raw	0	3	3	0.786629	0.801428	tied_x_only
+Ian	5	371	total_flood_hits	ap_full	Water	B3 smoothed	0	3	3	0.786629	0.80903	tied_x_only
+Ian	5	371	total_flood_hits	ap_full	Water	Water + Lab	0	3	6	0.786629	0.872115	concordant
+Ian	5	371	total_flood_hits	ap_full	Water	Water + L*	1	3	6	0.786629	0.474759	discordant
+Ian	5	371	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	3	3	0.801428	0.80903	tied_x_only
+Ian	5	371	total_flood_hits	ap_full	B3 raw	Water + Lab	0	3	6	0.801428	0.872115	concordant
+Ian	5	371	total_flood_hits	ap_full	B3 raw	Water + L*	1	3	6	0.801428	0.474759	discordant
+Ian	5	371	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	3	6	0.80903	0.872115	concordant
+Ian	5	371	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	3	6	0.80903	0.474759	discordant
+Ian	5	371	total_flood_hits	ap_full	Water + Lab	Water + L*	1	6	6	0.872115	0.474759	tied_x_only
+Ian	10	742	hits	units_hit	Water	B3 raw	0	122	123	23	24	concordant
+Ian	10	742	hits	units_hit	Water	B3 smoothed	0	122	124	23	24	concordant
+Ian	10	742	hits	units_hit	Water	Water + Lab	0	122	122	23	23	tied_both
+Ian	10	742	hits	units_hit	Water	Water + L*	1	122	122	23	23	tied_both
+Ian	10	742	hits	units_hit	B3 raw	B3 smoothed	0	123	124	24	24	tied_y_only
+Ian	10	742	hits	units_hit	B3 raw	Water + Lab	0	123	122	24	23	concordant
+Ian	10	742	hits	units_hit	B3 raw	Water + L*	1	123	122	24	23	concordant
+Ian	10	742	hits	units_hit	B3 smoothed	Water + Lab	0	124	122	24	23	concordant
+Ian	10	742	hits	units_hit	B3 smoothed	Water + L*	1	124	122	24	23	concordant
+Ian	10	742	hits	units_hit	Water + Lab	Water + L*	1	122	122	23	23	tied_both
+Ian	10	742	hits	partial_hits	Water	B3 raw	0	122	123	119	119	tied_y_only
+Ian	10	742	hits	partial_hits	Water	B3 smoothed	0	122	124	119	119	tied_y_only
+Ian	10	742	hits	partial_hits	Water	Water + Lab	0	122	122	119	116	tied_x_only
+Ian	10	742	hits	partial_hits	Water	Water + L*	1	122	122	119	116	tied_x_only
+Ian	10	742	hits	partial_hits	B3 raw	B3 smoothed	0	123	124	119	119	tied_y_only
+Ian	10	742	hits	partial_hits	B3 raw	Water + Lab	0	123	122	119	116	concordant
+Ian	10	742	hits	partial_hits	B3 raw	Water + L*	1	123	122	119	116	concordant
+Ian	10	742	hits	partial_hits	B3 smoothed	Water + Lab	0	124	122	119	116	concordant
+Ian	10	742	hits	partial_hits	B3 smoothed	Water + L*	1	124	122	119	116	concordant
+Ian	10	742	hits	partial_hits	Water + Lab	Water + L*	1	122	122	116	116	tied_both
+Ian	10	742	hits	total_flood_hits	Water	B3 raw	0	122	123	3	4	concordant
+Ian	10	742	hits	total_flood_hits	Water	B3 smoothed	0	122	124	3	5	concordant
+Ian	10	742	hits	total_flood_hits	Water	Water + Lab	0	122	122	3	6	tied_x_only
+Ian	10	742	hits	total_flood_hits	Water	Water + L*	1	122	122	3	6	tied_x_only
+Ian	10	742	hits	total_flood_hits	B3 raw	B3 smoothed	0	123	124	4	5	concordant
+Ian	10	742	hits	total_flood_hits	B3 raw	Water + Lab	0	123	122	4	6	discordant
+Ian	10	742	hits	total_flood_hits	B3 raw	Water + L*	1	123	122	4	6	discordant
+Ian	10	742	hits	total_flood_hits	B3 smoothed	Water + Lab	0	124	122	5	6	discordant
+Ian	10	742	hits	total_flood_hits	B3 smoothed	Water + L*	1	124	122	5	6	discordant
+Ian	10	742	hits	total_flood_hits	Water + Lab	Water + L*	1	122	122	6	6	tied_both
+Ian	10	742	hits	ap_full	Water	B3 raw	0	122	123	0.786629	0.801428	concordant
+Ian	10	742	hits	ap_full	Water	B3 smoothed	0	122	124	0.786629	0.80903	concordant
+Ian	10	742	hits	ap_full	Water	Water + Lab	0	122	122	0.786629	0.872115	tied_x_only
+Ian	10	742	hits	ap_full	Water	Water + L*	1	122	122	0.786629	0.474759	tied_x_only
+Ian	10	742	hits	ap_full	B3 raw	B3 smoothed	0	123	124	0.801428	0.80903	concordant
+Ian	10	742	hits	ap_full	B3 raw	Water + Lab	0	123	122	0.801428	0.872115	discordant
+Ian	10	742	hits	ap_full	B3 raw	Water + L*	1	123	122	0.801428	0.474759	concordant
+Ian	10	742	hits	ap_full	B3 smoothed	Water + Lab	0	124	122	0.80903	0.872115	discordant
+Ian	10	742	hits	ap_full	B3 smoothed	Water + L*	1	124	122	0.80903	0.474759	concordant
+Ian	10	742	hits	ap_full	Water + Lab	Water + L*	1	122	122	0.872115	0.474759	tied_x_only
+Ian	10	742	units_hit	partial_hits	Water	B3 raw	0	23	24	119	119	tied_y_only
+Ian	10	742	units_hit	partial_hits	Water	B3 smoothed	0	23	24	119	119	tied_y_only
+Ian	10	742	units_hit	partial_hits	Water	Water + Lab	0	23	23	119	116	tied_x_only
+Ian	10	742	units_hit	partial_hits	Water	Water + L*	1	23	23	119	116	tied_x_only
+Ian	10	742	units_hit	partial_hits	B3 raw	B3 smoothed	0	24	24	119	119	tied_both
+Ian	10	742	units_hit	partial_hits	B3 raw	Water + Lab	0	24	23	119	116	concordant
+Ian	10	742	units_hit	partial_hits	B3 raw	Water + L*	1	24	23	119	116	concordant
+Ian	10	742	units_hit	partial_hits	B3 smoothed	Water + Lab	0	24	23	119	116	concordant
+Ian	10	742	units_hit	partial_hits	B3 smoothed	Water + L*	1	24	23	119	116	concordant
+Ian	10	742	units_hit	partial_hits	Water + Lab	Water + L*	1	23	23	116	116	tied_both
+Ian	10	742	units_hit	total_flood_hits	Water	B3 raw	0	23	24	3	4	concordant
+Ian	10	742	units_hit	total_flood_hits	Water	B3 smoothed	0	23	24	3	5	concordant
+Ian	10	742	units_hit	total_flood_hits	Water	Water + Lab	0	23	23	3	6	tied_x_only
+Ian	10	742	units_hit	total_flood_hits	Water	Water + L*	1	23	23	3	6	tied_x_only
+Ian	10	742	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	24	24	4	5	tied_x_only
+Ian	10	742	units_hit	total_flood_hits	B3 raw	Water + Lab	0	24	23	4	6	discordant
+Ian	10	742	units_hit	total_flood_hits	B3 raw	Water + L*	1	24	23	4	6	discordant
+Ian	10	742	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	24	23	5	6	discordant
+Ian	10	742	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	24	23	5	6	discordant
+Ian	10	742	units_hit	total_flood_hits	Water + Lab	Water + L*	1	23	23	6	6	tied_both
+Ian	10	742	units_hit	ap_full	Water	B3 raw	0	23	24	0.786629	0.801428	concordant
+Ian	10	742	units_hit	ap_full	Water	B3 smoothed	0	23	24	0.786629	0.80903	concordant
+Ian	10	742	units_hit	ap_full	Water	Water + Lab	0	23	23	0.786629	0.872115	tied_x_only
+Ian	10	742	units_hit	ap_full	Water	Water + L*	1	23	23	0.786629	0.474759	tied_x_only
+Ian	10	742	units_hit	ap_full	B3 raw	B3 smoothed	0	24	24	0.801428	0.80903	tied_x_only
+Ian	10	742	units_hit	ap_full	B3 raw	Water + Lab	0	24	23	0.801428	0.872115	discordant
+Ian	10	742	units_hit	ap_full	B3 raw	Water + L*	1	24	23	0.801428	0.474759	concordant
+Ian	10	742	units_hit	ap_full	B3 smoothed	Water + Lab	0	24	23	0.80903	0.872115	discordant
+Ian	10	742	units_hit	ap_full	B3 smoothed	Water + L*	1	24	23	0.80903	0.474759	concordant
+Ian	10	742	units_hit	ap_full	Water + Lab	Water + L*	1	23	23	0.872115	0.474759	tied_x_only
+Ian	10	742	partial_hits	total_flood_hits	Water	B3 raw	0	119	119	3	4	tied_x_only
+Ian	10	742	partial_hits	total_flood_hits	Water	B3 smoothed	0	119	119	3	5	tied_x_only
+Ian	10	742	partial_hits	total_flood_hits	Water	Water + Lab	0	119	116	3	6	discordant
+Ian	10	742	partial_hits	total_flood_hits	Water	Water + L*	1	119	116	3	6	discordant
+Ian	10	742	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	119	119	4	5	tied_x_only
+Ian	10	742	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	119	116	4	6	discordant
+Ian	10	742	partial_hits	total_flood_hits	B3 raw	Water + L*	1	119	116	4	6	discordant
+Ian	10	742	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	119	116	5	6	discordant
+Ian	10	742	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	119	116	5	6	discordant
+Ian	10	742	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	116	116	6	6	tied_both
+Ian	10	742	partial_hits	ap_full	Water	B3 raw	0	119	119	0.786629	0.801428	tied_x_only
+Ian	10	742	partial_hits	ap_full	Water	B3 smoothed	0	119	119	0.786629	0.80903	tied_x_only
+Ian	10	742	partial_hits	ap_full	Water	Water + Lab	0	119	116	0.786629	0.872115	discordant
+Ian	10	742	partial_hits	ap_full	Water	Water + L*	1	119	116	0.786629	0.474759	concordant
+Ian	10	742	partial_hits	ap_full	B3 raw	B3 smoothed	0	119	119	0.801428	0.80903	tied_x_only
+Ian	10	742	partial_hits	ap_full	B3 raw	Water + Lab	0	119	116	0.801428	0.872115	discordant
+Ian	10	742	partial_hits	ap_full	B3 raw	Water + L*	1	119	116	0.801428	0.474759	concordant
+Ian	10	742	partial_hits	ap_full	B3 smoothed	Water + Lab	0	119	116	0.80903	0.872115	discordant
+Ian	10	742	partial_hits	ap_full	B3 smoothed	Water + L*	1	119	116	0.80903	0.474759	concordant
+Ian	10	742	partial_hits	ap_full	Water + Lab	Water + L*	1	116	116	0.872115	0.474759	tied_x_only
+Ian	10	742	total_flood_hits	ap_full	Water	B3 raw	0	3	4	0.786629	0.801428	concordant
+Ian	10	742	total_flood_hits	ap_full	Water	B3 smoothed	0	3	5	0.786629	0.80903	concordant
+Ian	10	742	total_flood_hits	ap_full	Water	Water + Lab	0	3	6	0.786629	0.872115	concordant
+Ian	10	742	total_flood_hits	ap_full	Water	Water + L*	1	3	6	0.786629	0.474759	discordant
+Ian	10	742	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	4	5	0.801428	0.80903	concordant
+Ian	10	742	total_flood_hits	ap_full	B3 raw	Water + Lab	0	4	6	0.801428	0.872115	concordant
+Ian	10	742	total_flood_hits	ap_full	B3 raw	Water + L*	1	4	6	0.801428	0.474759	discordant
+Ian	10	742	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	5	6	0.80903	0.872115	concordant
+Ian	10	742	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	5	6	0.80903	0.474759	discordant
+Ian	10	742	total_flood_hits	ap_full	Water + Lab	Water + L*	1	6	6	0.872115	0.474759	tied_x_only
+Harvey	5	148	hits	units_hit	Water	B3 raw	0	145	141	54	53	concordant
+Harvey	5	148	hits	units_hit	Water	B3 smoothed	0	145	142	54	43	concordant
+Harvey	5	148	hits	units_hit	Water	Water + Lab	0	145	140	54	39	concordant
+Harvey	5	148	hits	units_hit	Water	Water + L*	1	145	148	54	50	discordant
+Harvey	5	148	hits	units_hit	B3 raw	B3 smoothed	0	141	142	53	43	discordant
+Harvey	5	148	hits	units_hit	B3 raw	Water + Lab	0	141	140	53	39	concordant
+Harvey	5	148	hits	units_hit	B3 raw	Water + L*	1	141	148	53	50	discordant
+Harvey	5	148	hits	units_hit	B3 smoothed	Water + Lab	0	142	140	43	39	concordant
+Harvey	5	148	hits	units_hit	B3 smoothed	Water + L*	1	142	148	43	50	concordant
+Harvey	5	148	hits	units_hit	Water + Lab	Water + L*	1	140	148	39	50	concordant
+Harvey	5	148	hits	partial_hits	Water	B3 raw	0	145	141	74	95	discordant
+Harvey	5	148	hits	partial_hits	Water	B3 smoothed	0	145	142	74	96	discordant
+Harvey	5	148	hits	partial_hits	Water	Water + Lab	0	145	140	74	129	discordant
+Harvey	5	148	hits	partial_hits	Water	Water + L*	1	145	148	74	64	discordant
+Harvey	5	148	hits	partial_hits	B3 raw	B3 smoothed	0	141	142	95	96	concordant
+Harvey	5	148	hits	partial_hits	B3 raw	Water + Lab	0	141	140	95	129	discordant
+Harvey	5	148	hits	partial_hits	B3 raw	Water + L*	1	141	148	95	64	discordant
+Harvey	5	148	hits	partial_hits	B3 smoothed	Water + Lab	0	142	140	96	129	discordant
+Harvey	5	148	hits	partial_hits	B3 smoothed	Water + L*	1	142	148	96	64	discordant
+Harvey	5	148	hits	partial_hits	Water + Lab	Water + L*	1	140	148	129	64	discordant
+Harvey	5	148	hits	total_flood_hits	Water	B3 raw	0	145	141	71	46	concordant
+Harvey	5	148	hits	total_flood_hits	Water	B3 smoothed	0	145	142	71	46	concordant
+Harvey	5	148	hits	total_flood_hits	Water	Water + Lab	0	145	140	71	11	concordant
+Harvey	5	148	hits	total_flood_hits	Water	Water + L*	1	145	148	71	84	concordant
+Harvey	5	148	hits	total_flood_hits	B3 raw	B3 smoothed	0	141	142	46	46	tied_y_only
+Harvey	5	148	hits	total_flood_hits	B3 raw	Water + Lab	0	141	140	46	11	concordant
+Harvey	5	148	hits	total_flood_hits	B3 raw	Water + L*	1	141	148	46	84	concordant
+Harvey	5	148	hits	total_flood_hits	B3 smoothed	Water + Lab	0	142	140	46	11	concordant
+Harvey	5	148	hits	total_flood_hits	B3 smoothed	Water + L*	1	142	148	46	84	concordant
+Harvey	5	148	hits	total_flood_hits	Water + Lab	Water + L*	1	140	148	11	84	concordant
+Harvey	5	148	hits	ap_full	Water	B3 raw	0	145	141	0.951017	0.93107	concordant
+Harvey	5	148	hits	ap_full	Water	B3 smoothed	0	145	142	0.951017	0.932534	concordant
+Harvey	5	148	hits	ap_full	Water	Water + Lab	0	145	140	0.951017	0.903141	concordant
+Harvey	5	148	hits	ap_full	Water	Water + L*	1	145	148	0.951017	0.97783	concordant
+Harvey	5	148	hits	ap_full	B3 raw	B3 smoothed	0	141	142	0.93107	0.932534	concordant
+Harvey	5	148	hits	ap_full	B3 raw	Water + Lab	0	141	140	0.93107	0.903141	concordant
+Harvey	5	148	hits	ap_full	B3 raw	Water + L*	1	141	148	0.93107	0.97783	concordant
+Harvey	5	148	hits	ap_full	B3 smoothed	Water + Lab	0	142	140	0.932534	0.903141	concordant
+Harvey	5	148	hits	ap_full	B3 smoothed	Water + L*	1	142	148	0.932534	0.97783	concordant
+Harvey	5	148	hits	ap_full	Water + Lab	Water + L*	1	140	148	0.903141	0.97783	concordant
+Harvey	5	148	units_hit	partial_hits	Water	B3 raw	0	54	53	74	95	discordant
+Harvey	5	148	units_hit	partial_hits	Water	B3 smoothed	0	54	43	74	96	discordant
+Harvey	5	148	units_hit	partial_hits	Water	Water + Lab	0	54	39	74	129	discordant
+Harvey	5	148	units_hit	partial_hits	Water	Water + L*	1	54	50	74	64	concordant
+Harvey	5	148	units_hit	partial_hits	B3 raw	B3 smoothed	0	53	43	95	96	discordant
+Harvey	5	148	units_hit	partial_hits	B3 raw	Water + Lab	0	53	39	95	129	discordant
+Harvey	5	148	units_hit	partial_hits	B3 raw	Water + L*	1	53	50	95	64	concordant
+Harvey	5	148	units_hit	partial_hits	B3 smoothed	Water + Lab	0	43	39	96	129	discordant
+Harvey	5	148	units_hit	partial_hits	B3 smoothed	Water + L*	1	43	50	96	64	discordant
+Harvey	5	148	units_hit	partial_hits	Water + Lab	Water + L*	1	39	50	129	64	discordant
+Harvey	5	148	units_hit	total_flood_hits	Water	B3 raw	0	54	53	71	46	concordant
+Harvey	5	148	units_hit	total_flood_hits	Water	B3 smoothed	0	54	43	71	46	concordant
+Harvey	5	148	units_hit	total_flood_hits	Water	Water + Lab	0	54	39	71	11	concordant
+Harvey	5	148	units_hit	total_flood_hits	Water	Water + L*	1	54	50	71	84	discordant
+Harvey	5	148	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	53	43	46	46	tied_y_only
+Harvey	5	148	units_hit	total_flood_hits	B3 raw	Water + Lab	0	53	39	46	11	concordant
+Harvey	5	148	units_hit	total_flood_hits	B3 raw	Water + L*	1	53	50	46	84	discordant
+Harvey	5	148	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	43	39	46	11	concordant
+Harvey	5	148	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	43	50	46	84	concordant
+Harvey	5	148	units_hit	total_flood_hits	Water + Lab	Water + L*	1	39	50	11	84	concordant
+Harvey	5	148	units_hit	ap_full	Water	B3 raw	0	54	53	0.951017	0.93107	concordant
+Harvey	5	148	units_hit	ap_full	Water	B3 smoothed	0	54	43	0.951017	0.932534	concordant
+Harvey	5	148	units_hit	ap_full	Water	Water + Lab	0	54	39	0.951017	0.903141	concordant
+Harvey	5	148	units_hit	ap_full	Water	Water + L*	1	54	50	0.951017	0.97783	discordant
+Harvey	5	148	units_hit	ap_full	B3 raw	B3 smoothed	0	53	43	0.93107	0.932534	discordant
+Harvey	5	148	units_hit	ap_full	B3 raw	Water + Lab	0	53	39	0.93107	0.903141	concordant
+Harvey	5	148	units_hit	ap_full	B3 raw	Water + L*	1	53	50	0.93107	0.97783	discordant
+Harvey	5	148	units_hit	ap_full	B3 smoothed	Water + Lab	0	43	39	0.932534	0.903141	concordant
+Harvey	5	148	units_hit	ap_full	B3 smoothed	Water + L*	1	43	50	0.932534	0.97783	concordant
+Harvey	5	148	units_hit	ap_full	Water + Lab	Water + L*	1	39	50	0.903141	0.97783	concordant
+Harvey	5	148	partial_hits	total_flood_hits	Water	B3 raw	0	74	95	71	46	discordant
+Harvey	5	148	partial_hits	total_flood_hits	Water	B3 smoothed	0	74	96	71	46	discordant
+Harvey	5	148	partial_hits	total_flood_hits	Water	Water + Lab	0	74	129	71	11	discordant
+Harvey	5	148	partial_hits	total_flood_hits	Water	Water + L*	1	74	64	71	84	discordant
+Harvey	5	148	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	95	96	46	46	tied_y_only
+Harvey	5	148	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	95	129	46	11	discordant
+Harvey	5	148	partial_hits	total_flood_hits	B3 raw	Water + L*	1	95	64	46	84	discordant
+Harvey	5	148	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	96	129	46	11	discordant
+Harvey	5	148	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	96	64	46	84	discordant
+Harvey	5	148	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	129	64	11	84	discordant
+Harvey	5	148	partial_hits	ap_full	Water	B3 raw	0	74	95	0.951017	0.93107	discordant
+Harvey	5	148	partial_hits	ap_full	Water	B3 smoothed	0	74	96	0.951017	0.932534	discordant
+Harvey	5	148	partial_hits	ap_full	Water	Water + Lab	0	74	129	0.951017	0.903141	discordant
+Harvey	5	148	partial_hits	ap_full	Water	Water + L*	1	74	64	0.951017	0.97783	discordant
+Harvey	5	148	partial_hits	ap_full	B3 raw	B3 smoothed	0	95	96	0.93107	0.932534	concordant
+Harvey	5	148	partial_hits	ap_full	B3 raw	Water + Lab	0	95	129	0.93107	0.903141	discordant
+Harvey	5	148	partial_hits	ap_full	B3 raw	Water + L*	1	95	64	0.93107	0.97783	discordant
+Harvey	5	148	partial_hits	ap_full	B3 smoothed	Water + Lab	0	96	129	0.932534	0.903141	discordant
+Harvey	5	148	partial_hits	ap_full	B3 smoothed	Water + L*	1	96	64	0.932534	0.97783	discordant
+Harvey	5	148	partial_hits	ap_full	Water + Lab	Water + L*	1	129	64	0.903141	0.97783	discordant
+Harvey	5	148	total_flood_hits	ap_full	Water	B3 raw	0	71	46	0.951017	0.93107	concordant
+Harvey	5	148	total_flood_hits	ap_full	Water	B3 smoothed	0	71	46	0.951017	0.932534	concordant
+Harvey	5	148	total_flood_hits	ap_full	Water	Water + Lab	0	71	11	0.951017	0.903141	concordant
+Harvey	5	148	total_flood_hits	ap_full	Water	Water + L*	1	71	84	0.951017	0.97783	concordant
+Harvey	5	148	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	46	46	0.93107	0.932534	tied_x_only
+Harvey	5	148	total_flood_hits	ap_full	B3 raw	Water + Lab	0	46	11	0.93107	0.903141	concordant
+Harvey	5	148	total_flood_hits	ap_full	B3 raw	Water + L*	1	46	84	0.93107	0.97783	concordant
+Harvey	5	148	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	46	11	0.932534	0.903141	concordant
+Harvey	5	148	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	46	84	0.932534	0.97783	concordant
+Harvey	5	148	total_flood_hits	ap_full	Water + Lab	Water + L*	1	11	84	0.903141	0.97783	concordant
+Harvey	10	296	hits	units_hit	Water	B3 raw	0	287	275	84	73	concordant
+Harvey	10	296	hits	units_hit	Water	B3 smoothed	0	287	273	84	65	concordant
+Harvey	10	296	hits	units_hit	Water	Water + Lab	0	287	280	84	63	concordant
+Harvey	10	296	hits	units_hit	Water	Water + L*	1	287	295	84	73	discordant
+Harvey	10	296	hits	units_hit	B3 raw	B3 smoothed	0	275	273	73	65	concordant
+Harvey	10	296	hits	units_hit	B3 raw	Water + Lab	0	275	280	73	63	discordant
+Harvey	10	296	hits	units_hit	B3 raw	Water + L*	1	275	295	73	73	tied_y_only
+Harvey	10	296	hits	units_hit	B3 smoothed	Water + Lab	0	273	280	65	63	discordant
+Harvey	10	296	hits	units_hit	B3 smoothed	Water + L*	1	273	295	65	73	concordant
+Harvey	10	296	hits	units_hit	Water + Lab	Water + L*	1	280	295	63	73	concordant
+Harvey	10	296	hits	partial_hits	Water	B3 raw	0	287	275	131	149	discordant
+Harvey	10	296	hits	partial_hits	Water	B3 smoothed	0	287	273	131	151	discordant
+Harvey	10	296	hits	partial_hits	Water	Water + Lab	0	287	280	131	215	discordant
+Harvey	10	296	hits	partial_hits	Water	Water + L*	1	287	295	131	118	discordant
+Harvey	10	296	hits	partial_hits	B3 raw	B3 smoothed	0	275	273	149	151	discordant
+Harvey	10	296	hits	partial_hits	B3 raw	Water + Lab	0	275	280	149	215	concordant
+Harvey	10	296	hits	partial_hits	B3 raw	Water + L*	1	275	295	149	118	discordant
+Harvey	10	296	hits	partial_hits	B3 smoothed	Water + Lab	0	273	280	151	215	concordant
+Harvey	10	296	hits	partial_hits	B3 smoothed	Water + L*	1	273	295	151	118	discordant
+Harvey	10	296	hits	partial_hits	Water + Lab	Water + L*	1	280	295	215	118	discordant
+Harvey	10	296	hits	total_flood_hits	Water	B3 raw	0	287	275	156	126	concordant
+Harvey	10	296	hits	total_flood_hits	Water	B3 smoothed	0	287	273	156	122	concordant
+Harvey	10	296	hits	total_flood_hits	Water	Water + Lab	0	287	280	156	65	concordant
+Harvey	10	296	hits	total_flood_hits	Water	Water + L*	1	287	295	156	177	concordant
+Harvey	10	296	hits	total_flood_hits	B3 raw	B3 smoothed	0	275	273	126	122	concordant
+Harvey	10	296	hits	total_flood_hits	B3 raw	Water + Lab	0	275	280	126	65	discordant
+Harvey	10	296	hits	total_flood_hits	B3 raw	Water + L*	1	275	295	126	177	concordant
+Harvey	10	296	hits	total_flood_hits	B3 smoothed	Water + Lab	0	273	280	122	65	discordant
+Harvey	10	296	hits	total_flood_hits	B3 smoothed	Water + L*	1	273	295	122	177	concordant
+Harvey	10	296	hits	total_flood_hits	Water + Lab	Water + L*	1	280	295	65	177	concordant
+Harvey	10	296	hits	ap_full	Water	B3 raw	0	287	275	0.951017	0.93107	concordant
+Harvey	10	296	hits	ap_full	Water	B3 smoothed	0	287	273	0.951017	0.932534	concordant
+Harvey	10	296	hits	ap_full	Water	Water + Lab	0	287	280	0.951017	0.903141	concordant
+Harvey	10	296	hits	ap_full	Water	Water + L*	1	287	295	0.951017	0.97783	concordant
+Harvey	10	296	hits	ap_full	B3 raw	B3 smoothed	0	275	273	0.93107	0.932534	discordant
+Harvey	10	296	hits	ap_full	B3 raw	Water + Lab	0	275	280	0.93107	0.903141	discordant
+Harvey	10	296	hits	ap_full	B3 raw	Water + L*	1	275	295	0.93107	0.97783	concordant
+Harvey	10	296	hits	ap_full	B3 smoothed	Water + Lab	0	273	280	0.932534	0.903141	discordant
+Harvey	10	296	hits	ap_full	B3 smoothed	Water + L*	1	273	295	0.932534	0.97783	concordant
+Harvey	10	296	hits	ap_full	Water + Lab	Water + L*	1	280	295	0.903141	0.97783	concordant
+Harvey	10	296	units_hit	partial_hits	Water	B3 raw	0	84	73	131	149	discordant
+Harvey	10	296	units_hit	partial_hits	Water	B3 smoothed	0	84	65	131	151	discordant
+Harvey	10	296	units_hit	partial_hits	Water	Water + Lab	0	84	63	131	215	discordant
+Harvey	10	296	units_hit	partial_hits	Water	Water + L*	1	84	73	131	118	concordant
+Harvey	10	296	units_hit	partial_hits	B3 raw	B3 smoothed	0	73	65	149	151	discordant
+Harvey	10	296	units_hit	partial_hits	B3 raw	Water + Lab	0	73	63	149	215	discordant
+Harvey	10	296	units_hit	partial_hits	B3 raw	Water + L*	1	73	73	149	118	tied_x_only
+Harvey	10	296	units_hit	partial_hits	B3 smoothed	Water + Lab	0	65	63	151	215	discordant
+Harvey	10	296	units_hit	partial_hits	B3 smoothed	Water + L*	1	65	73	151	118	discordant
+Harvey	10	296	units_hit	partial_hits	Water + Lab	Water + L*	1	63	73	215	118	discordant
+Harvey	10	296	units_hit	total_flood_hits	Water	B3 raw	0	84	73	156	126	concordant
+Harvey	10	296	units_hit	total_flood_hits	Water	B3 smoothed	0	84	65	156	122	concordant
+Harvey	10	296	units_hit	total_flood_hits	Water	Water + Lab	0	84	63	156	65	concordant
+Harvey	10	296	units_hit	total_flood_hits	Water	Water + L*	1	84	73	156	177	discordant
+Harvey	10	296	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	73	65	126	122	concordant
+Harvey	10	296	units_hit	total_flood_hits	B3 raw	Water + Lab	0	73	63	126	65	concordant
+Harvey	10	296	units_hit	total_flood_hits	B3 raw	Water + L*	1	73	73	126	177	tied_x_only
+Harvey	10	296	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	65	63	122	65	concordant
+Harvey	10	296	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	65	73	122	177	concordant
+Harvey	10	296	units_hit	total_flood_hits	Water + Lab	Water + L*	1	63	73	65	177	concordant
+Harvey	10	296	units_hit	ap_full	Water	B3 raw	0	84	73	0.951017	0.93107	concordant
+Harvey	10	296	units_hit	ap_full	Water	B3 smoothed	0	84	65	0.951017	0.932534	concordant
+Harvey	10	296	units_hit	ap_full	Water	Water + Lab	0	84	63	0.951017	0.903141	concordant
+Harvey	10	296	units_hit	ap_full	Water	Water + L*	1	84	73	0.951017	0.97783	discordant
+Harvey	10	296	units_hit	ap_full	B3 raw	B3 smoothed	0	73	65	0.93107	0.932534	discordant
+Harvey	10	296	units_hit	ap_full	B3 raw	Water + Lab	0	73	63	0.93107	0.903141	concordant
+Harvey	10	296	units_hit	ap_full	B3 raw	Water + L*	1	73	73	0.93107	0.97783	tied_x_only
+Harvey	10	296	units_hit	ap_full	B3 smoothed	Water + Lab	0	65	63	0.932534	0.903141	concordant
+Harvey	10	296	units_hit	ap_full	B3 smoothed	Water + L*	1	65	73	0.932534	0.97783	concordant
+Harvey	10	296	units_hit	ap_full	Water + Lab	Water + L*	1	63	73	0.903141	0.97783	concordant
+Harvey	10	296	partial_hits	total_flood_hits	Water	B3 raw	0	131	149	156	126	discordant
+Harvey	10	296	partial_hits	total_flood_hits	Water	B3 smoothed	0	131	151	156	122	discordant
+Harvey	10	296	partial_hits	total_flood_hits	Water	Water + Lab	0	131	215	156	65	discordant
+Harvey	10	296	partial_hits	total_flood_hits	Water	Water + L*	1	131	118	156	177	discordant
+Harvey	10	296	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	149	151	126	122	discordant
+Harvey	10	296	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	149	215	126	65	discordant
+Harvey	10	296	partial_hits	total_flood_hits	B3 raw	Water + L*	1	149	118	126	177	discordant
+Harvey	10	296	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	151	215	122	65	discordant
+Harvey	10	296	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	151	118	122	177	discordant
+Harvey	10	296	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	215	118	65	177	discordant
+Harvey	10	296	partial_hits	ap_full	Water	B3 raw	0	131	149	0.951017	0.93107	discordant
+Harvey	10	296	partial_hits	ap_full	Water	B3 smoothed	0	131	151	0.951017	0.932534	discordant
+Harvey	10	296	partial_hits	ap_full	Water	Water + Lab	0	131	215	0.951017	0.903141	discordant
+Harvey	10	296	partial_hits	ap_full	Water	Water + L*	1	131	118	0.951017	0.97783	discordant
+Harvey	10	296	partial_hits	ap_full	B3 raw	B3 smoothed	0	149	151	0.93107	0.932534	concordant
+Harvey	10	296	partial_hits	ap_full	B3 raw	Water + Lab	0	149	215	0.93107	0.903141	discordant
+Harvey	10	296	partial_hits	ap_full	B3 raw	Water + L*	1	149	118	0.93107	0.97783	discordant
+Harvey	10	296	partial_hits	ap_full	B3 smoothed	Water + Lab	0	151	215	0.932534	0.903141	discordant
+Harvey	10	296	partial_hits	ap_full	B3 smoothed	Water + L*	1	151	118	0.932534	0.97783	discordant
+Harvey	10	296	partial_hits	ap_full	Water + Lab	Water + L*	1	215	118	0.903141	0.97783	discordant
+Harvey	10	296	total_flood_hits	ap_full	Water	B3 raw	0	156	126	0.951017	0.93107	concordant
+Harvey	10	296	total_flood_hits	ap_full	Water	B3 smoothed	0	156	122	0.951017	0.932534	concordant
+Harvey	10	296	total_flood_hits	ap_full	Water	Water + Lab	0	156	65	0.951017	0.903141	concordant
+Harvey	10	296	total_flood_hits	ap_full	Water	Water + L*	1	156	177	0.951017	0.97783	concordant
+Harvey	10	296	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	126	122	0.93107	0.932534	discordant
+Harvey	10	296	total_flood_hits	ap_full	B3 raw	Water + Lab	0	126	65	0.93107	0.903141	concordant
+Harvey	10	296	total_flood_hits	ap_full	B3 raw	Water + L*	1	126	177	0.93107	0.97783	concordant
+Harvey	10	296	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	122	65	0.932534	0.903141	concordant
+Harvey	10	296	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	122	177	0.932534	0.97783	concordant
+Harvey	10	296	total_flood_hits	ap_full	Water + Lab	Water + L*	1	65	177	0.903141	0.97783	concordant
+Official full	5	797	hits	units_hit	Water	B3 raw	0	172	170	20	20	tied_y_only
+Official full	5	797	hits	units_hit	Water	B3 smoothed	0	172	179	20	21	concordant
+Official full	5	797	hits	units_hit	Water	Water + Lab	0	172	182	20	22	concordant
+Official full	5	797	hits	units_hit	Water	Water + L*	1	172	183	20	22	concordant
+Official full	5	797	hits	units_hit	B3 raw	B3 smoothed	0	170	179	20	21	concordant
+Official full	5	797	hits	units_hit	B3 raw	Water + Lab	0	170	182	20	22	concordant
+Official full	5	797	hits	units_hit	B3 raw	Water + L*	1	170	183	20	22	concordant
+Official full	5	797	hits	units_hit	B3 smoothed	Water + Lab	0	179	182	21	22	concordant
+Official full	5	797	hits	units_hit	B3 smoothed	Water + L*	1	179	183	21	22	concordant
+Official full	5	797	hits	units_hit	Water + Lab	Water + L*	1	182	183	22	22	tied_y_only
+Official full	5	797	hits	partial_hits	Water	B3 raw	0	172	170	69	69	tied_y_only
+Official full	5	797	hits	partial_hits	Water	B3 smoothed	0	172	179	69	72	concordant
+Official full	5	797	hits	partial_hits	Water	Water + Lab	0	172	182	69	73	concordant
+Official full	5	797	hits	partial_hits	Water	Water + L*	1	172	183	69	73	concordant
+Official full	5	797	hits	partial_hits	B3 raw	B3 smoothed	0	170	179	69	72	concordant
+Official full	5	797	hits	partial_hits	B3 raw	Water + Lab	0	170	182	69	73	concordant
+Official full	5	797	hits	partial_hits	B3 raw	Water + L*	1	170	183	69	73	concordant
+Official full	5	797	hits	partial_hits	B3 smoothed	Water + Lab	0	179	182	72	73	concordant
+Official full	5	797	hits	partial_hits	B3 smoothed	Water + L*	1	179	183	72	73	concordant
+Official full	5	797	hits	partial_hits	Water + Lab	Water + L*	1	182	183	73	73	tied_y_only
+Official full	5	797	hits	total_flood_hits	Water	B3 raw	0	172	170	103	101	concordant
+Official full	5	797	hits	total_flood_hits	Water	B3 smoothed	0	172	179	103	107	concordant
+Official full	5	797	hits	total_flood_hits	Water	Water + Lab	0	172	182	103	109	concordant
+Official full	5	797	hits	total_flood_hits	Water	Water + L*	1	172	183	103	110	concordant
+Official full	5	797	hits	total_flood_hits	B3 raw	B3 smoothed	0	170	179	101	107	concordant
+Official full	5	797	hits	total_flood_hits	B3 raw	Water + Lab	0	170	182	101	109	concordant
+Official full	5	797	hits	total_flood_hits	B3 raw	Water + L*	1	170	183	101	110	concordant
+Official full	5	797	hits	total_flood_hits	B3 smoothed	Water + Lab	0	179	182	107	109	concordant
+Official full	5	797	hits	total_flood_hits	B3 smoothed	Water + L*	1	179	183	107	110	concordant
+Official full	5	797	hits	total_flood_hits	Water + Lab	Water + L*	1	182	183	109	110	concordant
+Official full	5	797	hits	ap_full	Water	B3 raw	0	172	170	0.707025	0.574833	concordant
+Official full	5	797	hits	ap_full	Water	B3 smoothed	0	172	179	0.707025	0.643461	discordant
+Official full	5	797	hits	ap_full	Water	Water + Lab	0	172	182	0.707025	0.632493	discordant
+Official full	5	797	hits	ap_full	Water	Water + L*	1	172	183	0.707025	0.581629	discordant
+Official full	5	797	hits	ap_full	B3 raw	B3 smoothed	0	170	179	0.574833	0.643461	concordant
+Official full	5	797	hits	ap_full	B3 raw	Water + Lab	0	170	182	0.574833	0.632493	concordant
+Official full	5	797	hits	ap_full	B3 raw	Water + L*	1	170	183	0.574833	0.581629	concordant
+Official full	5	797	hits	ap_full	B3 smoothed	Water + Lab	0	179	182	0.643461	0.632493	discordant
+Official full	5	797	hits	ap_full	B3 smoothed	Water + L*	1	179	183	0.643461	0.581629	discordant
+Official full	5	797	hits	ap_full	Water + Lab	Water + L*	1	182	183	0.632493	0.581629	discordant
+Official full	5	797	units_hit	partial_hits	Water	B3 raw	0	20	20	69	69	tied_both
+Official full	5	797	units_hit	partial_hits	Water	B3 smoothed	0	20	21	69	72	concordant
+Official full	5	797	units_hit	partial_hits	Water	Water + Lab	0	20	22	69	73	concordant
+Official full	5	797	units_hit	partial_hits	Water	Water + L*	1	20	22	69	73	concordant
+Official full	5	797	units_hit	partial_hits	B3 raw	B3 smoothed	0	20	21	69	72	concordant
+Official full	5	797	units_hit	partial_hits	B3 raw	Water + Lab	0	20	22	69	73	concordant
+Official full	5	797	units_hit	partial_hits	B3 raw	Water + L*	1	20	22	69	73	concordant
+Official full	5	797	units_hit	partial_hits	B3 smoothed	Water + Lab	0	21	22	72	73	concordant
+Official full	5	797	units_hit	partial_hits	B3 smoothed	Water + L*	1	21	22	72	73	concordant
+Official full	5	797	units_hit	partial_hits	Water + Lab	Water + L*	1	22	22	73	73	tied_both
+Official full	5	797	units_hit	total_flood_hits	Water	B3 raw	0	20	20	103	101	tied_x_only
+Official full	5	797	units_hit	total_flood_hits	Water	B3 smoothed	0	20	21	103	107	concordant
+Official full	5	797	units_hit	total_flood_hits	Water	Water + Lab	0	20	22	103	109	concordant
+Official full	5	797	units_hit	total_flood_hits	Water	Water + L*	1	20	22	103	110	concordant
+Official full	5	797	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	20	21	101	107	concordant
+Official full	5	797	units_hit	total_flood_hits	B3 raw	Water + Lab	0	20	22	101	109	concordant
+Official full	5	797	units_hit	total_flood_hits	B3 raw	Water + L*	1	20	22	101	110	concordant
+Official full	5	797	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	21	22	107	109	concordant
+Official full	5	797	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	21	22	107	110	concordant
+Official full	5	797	units_hit	total_flood_hits	Water + Lab	Water + L*	1	22	22	109	110	tied_x_only
+Official full	5	797	units_hit	ap_full	Water	B3 raw	0	20	20	0.707025	0.574833	tied_x_only
+Official full	5	797	units_hit	ap_full	Water	B3 smoothed	0	20	21	0.707025	0.643461	discordant
+Official full	5	797	units_hit	ap_full	Water	Water + Lab	0	20	22	0.707025	0.632493	discordant
+Official full	5	797	units_hit	ap_full	Water	Water + L*	1	20	22	0.707025	0.581629	discordant
+Official full	5	797	units_hit	ap_full	B3 raw	B3 smoothed	0	20	21	0.574833	0.643461	concordant
+Official full	5	797	units_hit	ap_full	B3 raw	Water + Lab	0	20	22	0.574833	0.632493	concordant
+Official full	5	797	units_hit	ap_full	B3 raw	Water + L*	1	20	22	0.574833	0.581629	concordant
+Official full	5	797	units_hit	ap_full	B3 smoothed	Water + Lab	0	21	22	0.643461	0.632493	discordant
+Official full	5	797	units_hit	ap_full	B3 smoothed	Water + L*	1	21	22	0.643461	0.581629	discordant
+Official full	5	797	units_hit	ap_full	Water + Lab	Water + L*	1	22	22	0.632493	0.581629	tied_x_only
+Official full	5	797	partial_hits	total_flood_hits	Water	B3 raw	0	69	69	103	101	tied_x_only
+Official full	5	797	partial_hits	total_flood_hits	Water	B3 smoothed	0	69	72	103	107	concordant
+Official full	5	797	partial_hits	total_flood_hits	Water	Water + Lab	0	69	73	103	109	concordant
+Official full	5	797	partial_hits	total_flood_hits	Water	Water + L*	1	69	73	103	110	concordant
+Official full	5	797	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	69	72	101	107	concordant
+Official full	5	797	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	69	73	101	109	concordant
+Official full	5	797	partial_hits	total_flood_hits	B3 raw	Water + L*	1	69	73	101	110	concordant
+Official full	5	797	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	72	73	107	109	concordant
+Official full	5	797	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	72	73	107	110	concordant
+Official full	5	797	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	73	73	109	110	tied_x_only
+Official full	5	797	partial_hits	ap_full	Water	B3 raw	0	69	69	0.707025	0.574833	tied_x_only
+Official full	5	797	partial_hits	ap_full	Water	B3 smoothed	0	69	72	0.707025	0.643461	discordant
+Official full	5	797	partial_hits	ap_full	Water	Water + Lab	0	69	73	0.707025	0.632493	discordant
+Official full	5	797	partial_hits	ap_full	Water	Water + L*	1	69	73	0.707025	0.581629	discordant
+Official full	5	797	partial_hits	ap_full	B3 raw	B3 smoothed	0	69	72	0.574833	0.643461	concordant
+Official full	5	797	partial_hits	ap_full	B3 raw	Water + Lab	0	69	73	0.574833	0.632493	concordant
+Official full	5	797	partial_hits	ap_full	B3 raw	Water + L*	1	69	73	0.574833	0.581629	concordant
+Official full	5	797	partial_hits	ap_full	B3 smoothed	Water + Lab	0	72	73	0.643461	0.632493	discordant
+Official full	5	797	partial_hits	ap_full	B3 smoothed	Water + L*	1	72	73	0.643461	0.581629	discordant
+Official full	5	797	partial_hits	ap_full	Water + Lab	Water + L*	1	73	73	0.632493	0.581629	tied_x_only
+Official full	5	797	total_flood_hits	ap_full	Water	B3 raw	0	103	101	0.707025	0.574833	concordant
+Official full	5	797	total_flood_hits	ap_full	Water	B3 smoothed	0	103	107	0.707025	0.643461	discordant
+Official full	5	797	total_flood_hits	ap_full	Water	Water + Lab	0	103	109	0.707025	0.632493	discordant
+Official full	5	797	total_flood_hits	ap_full	Water	Water + L*	1	103	110	0.707025	0.581629	discordant
+Official full	5	797	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	101	107	0.574833	0.643461	concordant
+Official full	5	797	total_flood_hits	ap_full	B3 raw	Water + Lab	0	101	109	0.574833	0.632493	concordant
+Official full	5	797	total_flood_hits	ap_full	B3 raw	Water + L*	1	101	110	0.574833	0.581629	concordant
+Official full	5	797	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	107	109	0.643461	0.632493	discordant
+Official full	5	797	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	107	110	0.643461	0.581629	discordant
+Official full	5	797	total_flood_hits	ap_full	Water + Lab	Water + L*	1	109	110	0.632493	0.581629	discordant
+Official full	10	1594	hits	units_hit	Water	B3 raw	0	190	190	23	23	tied_both
+Official full	10	1594	hits	units_hit	Water	B3 smoothed	0	190	192	23	23	tied_y_only
+Official full	10	1594	hits	units_hit	Water	Water + Lab	0	190	196	23	23	tied_y_only
+Official full	10	1594	hits	units_hit	Water	Water + L*	1	190	194	23	23	tied_y_only
+Official full	10	1594	hits	units_hit	B3 raw	B3 smoothed	0	190	192	23	23	tied_y_only
+Official full	10	1594	hits	units_hit	B3 raw	Water + Lab	0	190	196	23	23	tied_y_only
+Official full	10	1594	hits	units_hit	B3 raw	Water + L*	1	190	194	23	23	tied_y_only
+Official full	10	1594	hits	units_hit	B3 smoothed	Water + Lab	0	192	196	23	23	tied_y_only
+Official full	10	1594	hits	units_hit	B3 smoothed	Water + L*	1	192	194	23	23	tied_y_only
+Official full	10	1594	hits	units_hit	Water + Lab	Water + L*	1	196	194	23	23	tied_y_only
+Official full	10	1594	hits	partial_hits	Water	B3 raw	0	190	190	76	76	tied_both
+Official full	10	1594	hits	partial_hits	Water	B3 smoothed	0	190	192	76	77	concordant
+Official full	10	1594	hits	partial_hits	Water	Water + Lab	0	190	196	76	77	concordant
+Official full	10	1594	hits	partial_hits	Water	Water + L*	1	190	194	76	77	concordant
+Official full	10	1594	hits	partial_hits	B3 raw	B3 smoothed	0	190	192	76	77	concordant
+Official full	10	1594	hits	partial_hits	B3 raw	Water + Lab	0	190	196	76	77	concordant
+Official full	10	1594	hits	partial_hits	B3 raw	Water + L*	1	190	194	76	77	concordant
+Official full	10	1594	hits	partial_hits	B3 smoothed	Water + Lab	0	192	196	77	77	tied_y_only
+Official full	10	1594	hits	partial_hits	B3 smoothed	Water + L*	1	192	194	77	77	tied_y_only
+Official full	10	1594	hits	partial_hits	Water + Lab	Water + L*	1	196	194	77	77	tied_y_only
+Official full	10	1594	hits	total_flood_hits	Water	B3 raw	0	190	190	114	114	tied_both
+Official full	10	1594	hits	total_flood_hits	Water	B3 smoothed	0	190	192	114	115	concordant
+Official full	10	1594	hits	total_flood_hits	Water	Water + Lab	0	190	196	114	119	concordant
+Official full	10	1594	hits	total_flood_hits	Water	Water + L*	1	190	194	114	117	concordant
+Official full	10	1594	hits	total_flood_hits	B3 raw	B3 smoothed	0	190	192	114	115	concordant
+Official full	10	1594	hits	total_flood_hits	B3 raw	Water + Lab	0	190	196	114	119	concordant
+Official full	10	1594	hits	total_flood_hits	B3 raw	Water + L*	1	190	194	114	117	concordant
+Official full	10	1594	hits	total_flood_hits	B3 smoothed	Water + Lab	0	192	196	115	119	concordant
+Official full	10	1594	hits	total_flood_hits	B3 smoothed	Water + L*	1	192	194	115	117	concordant
+Official full	10	1594	hits	total_flood_hits	Water + Lab	Water + L*	1	196	194	119	117	concordant
+Official full	10	1594	hits	ap_full	Water	B3 raw	0	190	190	0.707025	0.574833	tied_x_only
+Official full	10	1594	hits	ap_full	Water	B3 smoothed	0	190	192	0.707025	0.643461	discordant
+Official full	10	1594	hits	ap_full	Water	Water + Lab	0	190	196	0.707025	0.632493	discordant
+Official full	10	1594	hits	ap_full	Water	Water + L*	1	190	194	0.707025	0.581629	discordant
+Official full	10	1594	hits	ap_full	B3 raw	B3 smoothed	0	190	192	0.574833	0.643461	concordant
+Official full	10	1594	hits	ap_full	B3 raw	Water + Lab	0	190	196	0.574833	0.632493	concordant
+Official full	10	1594	hits	ap_full	B3 raw	Water + L*	1	190	194	0.574833	0.581629	concordant
+Official full	10	1594	hits	ap_full	B3 smoothed	Water + Lab	0	192	196	0.643461	0.632493	discordant
+Official full	10	1594	hits	ap_full	B3 smoothed	Water + L*	1	192	194	0.643461	0.581629	discordant
+Official full	10	1594	hits	ap_full	Water + Lab	Water + L*	1	196	194	0.632493	0.581629	concordant
+Official full	10	1594	units_hit	partial_hits	Water	B3 raw	0	23	23	76	76	tied_both
+Official full	10	1594	units_hit	partial_hits	Water	B3 smoothed	0	23	23	76	77	tied_x_only
+Official full	10	1594	units_hit	partial_hits	Water	Water + Lab	0	23	23	76	77	tied_x_only
+Official full	10	1594	units_hit	partial_hits	Water	Water + L*	1	23	23	76	77	tied_x_only
+Official full	10	1594	units_hit	partial_hits	B3 raw	B3 smoothed	0	23	23	76	77	tied_x_only
+Official full	10	1594	units_hit	partial_hits	B3 raw	Water + Lab	0	23	23	76	77	tied_x_only
+Official full	10	1594	units_hit	partial_hits	B3 raw	Water + L*	1	23	23	76	77	tied_x_only
+Official full	10	1594	units_hit	partial_hits	B3 smoothed	Water + Lab	0	23	23	77	77	tied_both
+Official full	10	1594	units_hit	partial_hits	B3 smoothed	Water + L*	1	23	23	77	77	tied_both
+Official full	10	1594	units_hit	partial_hits	Water + Lab	Water + L*	1	23	23	77	77	tied_both
+Official full	10	1594	units_hit	total_flood_hits	Water	B3 raw	0	23	23	114	114	tied_both
+Official full	10	1594	units_hit	total_flood_hits	Water	B3 smoothed	0	23	23	114	115	tied_x_only
+Official full	10	1594	units_hit	total_flood_hits	Water	Water + Lab	0	23	23	114	119	tied_x_only
+Official full	10	1594	units_hit	total_flood_hits	Water	Water + L*	1	23	23	114	117	tied_x_only
+Official full	10	1594	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	23	23	114	115	tied_x_only
+Official full	10	1594	units_hit	total_flood_hits	B3 raw	Water + Lab	0	23	23	114	119	tied_x_only
+Official full	10	1594	units_hit	total_flood_hits	B3 raw	Water + L*	1	23	23	114	117	tied_x_only
+Official full	10	1594	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	23	23	115	119	tied_x_only
+Official full	10	1594	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	23	23	115	117	tied_x_only
+Official full	10	1594	units_hit	total_flood_hits	Water + Lab	Water + L*	1	23	23	119	117	tied_x_only
+Official full	10	1594	units_hit	ap_full	Water	B3 raw	0	23	23	0.707025	0.574833	tied_x_only
+Official full	10	1594	units_hit	ap_full	Water	B3 smoothed	0	23	23	0.707025	0.643461	tied_x_only
+Official full	10	1594	units_hit	ap_full	Water	Water + Lab	0	23	23	0.707025	0.632493	tied_x_only
+Official full	10	1594	units_hit	ap_full	Water	Water + L*	1	23	23	0.707025	0.581629	tied_x_only
+Official full	10	1594	units_hit	ap_full	B3 raw	B3 smoothed	0	23	23	0.574833	0.643461	tied_x_only
+Official full	10	1594	units_hit	ap_full	B3 raw	Water + Lab	0	23	23	0.574833	0.632493	tied_x_only
+Official full	10	1594	units_hit	ap_full	B3 raw	Water + L*	1	23	23	0.574833	0.581629	tied_x_only
+Official full	10	1594	units_hit	ap_full	B3 smoothed	Water + Lab	0	23	23	0.643461	0.632493	tied_x_only
+Official full	10	1594	units_hit	ap_full	B3 smoothed	Water + L*	1	23	23	0.643461	0.581629	tied_x_only
+Official full	10	1594	units_hit	ap_full	Water + Lab	Water + L*	1	23	23	0.632493	0.581629	tied_x_only
+Official full	10	1594	partial_hits	total_flood_hits	Water	B3 raw	0	76	76	114	114	tied_both
+Official full	10	1594	partial_hits	total_flood_hits	Water	B3 smoothed	0	76	77	114	115	concordant
+Official full	10	1594	partial_hits	total_flood_hits	Water	Water + Lab	0	76	77	114	119	concordant
+Official full	10	1594	partial_hits	total_flood_hits	Water	Water + L*	1	76	77	114	117	concordant
+Official full	10	1594	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	76	77	114	115	concordant
+Official full	10	1594	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	76	77	114	119	concordant
+Official full	10	1594	partial_hits	total_flood_hits	B3 raw	Water + L*	1	76	77	114	117	concordant
+Official full	10	1594	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	77	77	115	119	tied_x_only
+Official full	10	1594	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	77	77	115	117	tied_x_only
+Official full	10	1594	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	77	77	119	117	tied_x_only
+Official full	10	1594	partial_hits	ap_full	Water	B3 raw	0	76	76	0.707025	0.574833	tied_x_only
+Official full	10	1594	partial_hits	ap_full	Water	B3 smoothed	0	76	77	0.707025	0.643461	discordant
+Official full	10	1594	partial_hits	ap_full	Water	Water + Lab	0	76	77	0.707025	0.632493	discordant
+Official full	10	1594	partial_hits	ap_full	Water	Water + L*	1	76	77	0.707025	0.581629	discordant
+Official full	10	1594	partial_hits	ap_full	B3 raw	B3 smoothed	0	76	77	0.574833	0.643461	concordant
+Official full	10	1594	partial_hits	ap_full	B3 raw	Water + Lab	0	76	77	0.574833	0.632493	concordant
+Official full	10	1594	partial_hits	ap_full	B3 raw	Water + L*	1	76	77	0.574833	0.581629	concordant
+Official full	10	1594	partial_hits	ap_full	B3 smoothed	Water + Lab	0	77	77	0.643461	0.632493	tied_x_only
+Official full	10	1594	partial_hits	ap_full	B3 smoothed	Water + L*	1	77	77	0.643461	0.581629	tied_x_only
+Official full	10	1594	partial_hits	ap_full	Water + Lab	Water + L*	1	77	77	0.632493	0.581629	tied_x_only
+Official full	10	1594	total_flood_hits	ap_full	Water	B3 raw	0	114	114	0.707025	0.574833	tied_x_only
+Official full	10	1594	total_flood_hits	ap_full	Water	B3 smoothed	0	114	115	0.707025	0.643461	discordant
+Official full	10	1594	total_flood_hits	ap_full	Water	Water + Lab	0	114	119	0.707025	0.632493	discordant
+Official full	10	1594	total_flood_hits	ap_full	Water	Water + L*	1	114	117	0.707025	0.581629	discordant
+Official full	10	1594	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	114	115	0.574833	0.643461	concordant
+Official full	10	1594	total_flood_hits	ap_full	B3 raw	Water + Lab	0	114	119	0.574833	0.632493	concordant
+Official full	10	1594	total_flood_hits	ap_full	B3 raw	Water + L*	1	114	117	0.574833	0.581629	concordant
+Official full	10	1594	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	115	119	0.643461	0.632493	discordant
+Official full	10	1594	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	115	117	0.643461	0.581629	discordant
+Official full	10	1594	total_flood_hits	ap_full	Water + Lab	Water + L*	1	119	117	0.632493	0.581629	concordant
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	Water	B3 raw	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	Water	B3 smoothed	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	Water	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	Water	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	B3 raw	B3 smoothed	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	B3 raw	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	B3 raw	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	B3 smoothed	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	B3 smoothed	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	units_hit	Water + Lab	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	Water	B3 raw	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	Water	B3 smoothed	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	Water	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	Water	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	B3 raw	B3 smoothed	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	B3 raw	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	B3 raw	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	B3 smoothed	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	B3 smoothed	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	partial_hits	Water + Lab	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	Water	B3 raw	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	Water	B3 smoothed	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	Water	Water + Lab	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	Water	Water + L*	1	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	B3 raw	B3 smoothed	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	B3 raw	Water + Lab	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	B3 raw	Water + L*	1	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	B3 smoothed	Water + Lab	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	B3 smoothed	Water + L*	1	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	total_flood_hits	Water + Lab	Water + L*	1	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	Water	B3 raw	0	12	12	0.209568	0.227077	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	Water	B3 smoothed	0	12	12	0.209568	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	Water	Water + Lab	0	12	12	0.209568	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	Water	Water + L*	1	12	12	0.209568	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	B3 raw	B3 smoothed	0	12	12	0.227077	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	B3 raw	Water + Lab	0	12	12	0.227077	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	B3 raw	Water + L*	1	12	12	0.227077	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	B3 smoothed	Water + Lab	0	12	12	0.274446	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	B3 smoothed	Water + L*	1	12	12	0.274446	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	hits	ap_full	Water + Lab	Water + L*	1	12	12	0.434659	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	Water	B3 raw	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	Water	B3 smoothed	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	Water	Water + Lab	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	Water	Water + L*	1	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	B3 raw	B3 smoothed	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	B3 raw	Water + Lab	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	B3 raw	Water + L*	1	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	B3 smoothed	Water + Lab	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	B3 smoothed	Water + L*	1	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	partial_hits	Water + Lab	Water + L*	1	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	Water	B3 raw	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	Water	B3 smoothed	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	Water	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	Water	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	B3 raw	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	B3 raw	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	total_flood_hits	Water + Lab	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	Water	B3 raw	0	4	4	0.209568	0.227077	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	Water	B3 smoothed	0	4	4	0.209568	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	Water	Water + Lab	0	4	4	0.209568	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	Water	Water + L*	1	4	4	0.209568	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	B3 raw	B3 smoothed	0	4	4	0.227077	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	B3 raw	Water + Lab	0	4	4	0.227077	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	B3 raw	Water + L*	1	4	4	0.227077	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	B3 smoothed	Water + Lab	0	4	4	0.274446	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	B3 smoothed	Water + L*	1	4	4	0.274446	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	units_hit	ap_full	Water + Lab	Water + L*	1	4	4	0.434659	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	Water	B3 raw	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	Water	B3 smoothed	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	Water	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	Water	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	B3 raw	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	Water	B3 raw	0	4	4	0.209568	0.227077	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	Water	B3 smoothed	0	4	4	0.209568	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	Water	Water + Lab	0	4	4	0.209568	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	Water	Water + L*	1	4	4	0.209568	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	B3 raw	B3 smoothed	0	4	4	0.227077	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	B3 raw	Water + Lab	0	4	4	0.227077	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	B3 raw	Water + L*	1	4	4	0.227077	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	B3 smoothed	Water + Lab	0	4	4	0.274446	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	B3 smoothed	Water + L*	1	4	4	0.274446	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	partial_hits	ap_full	Water + Lab	Water + L*	1	4	4	0.434659	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	Water	B3 raw	0	8	8	0.209568	0.227077	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	Water	B3 smoothed	0	8	8	0.209568	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	Water	Water + Lab	0	8	8	0.209568	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	Water	Water + L*	1	8	8	0.209568	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	8	8	0.227077	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	B3 raw	Water + Lab	0	8	8	0.227077	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	B3 raw	Water + L*	1	8	8	0.227077	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	8	8	0.274446	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	8	8	0.274446	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	5	682	total_flood_hits	ap_full	Water + Lab	Water + L*	1	8	8	0.434659	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	Water	B3 raw	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	Water	B3 smoothed	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	Water	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	Water	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	B3 raw	B3 smoothed	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	B3 raw	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	B3 raw	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	B3 smoothed	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	B3 smoothed	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	units_hit	Water + Lab	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	Water	B3 raw	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	Water	B3 smoothed	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	Water	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	Water	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	B3 raw	B3 smoothed	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	B3 raw	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	B3 raw	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	B3 smoothed	Water + Lab	0	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	B3 smoothed	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	partial_hits	Water + Lab	Water + L*	1	12	12	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	Water	B3 raw	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	Water	B3 smoothed	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	Water	Water + Lab	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	Water	Water + L*	1	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	B3 raw	B3 smoothed	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	B3 raw	Water + Lab	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	B3 raw	Water + L*	1	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	B3 smoothed	Water + Lab	0	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	B3 smoothed	Water + L*	1	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	total_flood_hits	Water + Lab	Water + L*	1	12	12	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	Water	B3 raw	0	12	12	0.209568	0.227077	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	Water	B3 smoothed	0	12	12	0.209568	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	Water	Water + Lab	0	12	12	0.209568	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	Water	Water + L*	1	12	12	0.209568	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	B3 raw	B3 smoothed	0	12	12	0.227077	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	B3 raw	Water + Lab	0	12	12	0.227077	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	B3 raw	Water + L*	1	12	12	0.227077	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	B3 smoothed	Water + Lab	0	12	12	0.274446	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	B3 smoothed	Water + L*	1	12	12	0.274446	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	hits	ap_full	Water + Lab	Water + L*	1	12	12	0.434659	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	Water	B3 raw	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	Water	B3 smoothed	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	Water	Water + Lab	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	Water	Water + L*	1	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	B3 raw	B3 smoothed	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	B3 raw	Water + Lab	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	B3 raw	Water + L*	1	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	B3 smoothed	Water + Lab	0	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	B3 smoothed	Water + L*	1	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	partial_hits	Water + Lab	Water + L*	1	4	4	4	4	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	Water	B3 raw	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	Water	B3 smoothed	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	Water	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	Water	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	B3 raw	B3 smoothed	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	B3 raw	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	B3 raw	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	B3 smoothed	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	B3 smoothed	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	total_flood_hits	Water + Lab	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	Water	B3 raw	0	4	4	0.209568	0.227077	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	Water	B3 smoothed	0	4	4	0.209568	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	Water	Water + Lab	0	4	4	0.209568	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	Water	Water + L*	1	4	4	0.209568	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	B3 raw	B3 smoothed	0	4	4	0.227077	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	B3 raw	Water + Lab	0	4	4	0.227077	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	B3 raw	Water + L*	1	4	4	0.227077	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	B3 smoothed	Water + Lab	0	4	4	0.274446	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	B3 smoothed	Water + L*	1	4	4	0.274446	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	units_hit	ap_full	Water + Lab	Water + L*	1	4	4	0.434659	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	Water	B3 raw	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	Water	B3 smoothed	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	Water	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	Water	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	B3 raw	B3 smoothed	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	B3 raw	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	B3 raw	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	B3 smoothed	Water + Lab	0	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	B3 smoothed	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	total_flood_hits	Water + Lab	Water + L*	1	4	4	8	8	tied_both
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	Water	B3 raw	0	4	4	0.209568	0.227077	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	Water	B3 smoothed	0	4	4	0.209568	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	Water	Water + Lab	0	4	4	0.209568	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	Water	Water + L*	1	4	4	0.209568	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	B3 raw	B3 smoothed	0	4	4	0.227077	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	B3 raw	Water + Lab	0	4	4	0.227077	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	B3 raw	Water + L*	1	4	4	0.227077	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	B3 smoothed	Water + Lab	0	4	4	0.274446	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	B3 smoothed	Water + L*	1	4	4	0.274446	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	partial_hits	ap_full	Water + Lab	Water + L*	1	4	4	0.434659	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	Water	B3 raw	0	8	8	0.209568	0.227077	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	Water	B3 smoothed	0	8	8	0.209568	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	Water	Water + Lab	0	8	8	0.209568	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	Water	Water + L*	1	8	8	0.209568	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	B3 raw	B3 smoothed	0	8	8	0.227077	0.274446	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	B3 raw	Water + Lab	0	8	8	0.227077	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	B3 raw	Water + L*	1	8	8	0.227077	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	B3 smoothed	Water + Lab	0	8	8	0.274446	0.434659	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	B3 smoothed	Water + L*	1	8	8	0.274446	0.282163	tied_x_only
+Official excluding SteinhatcheeRiver	10	1363	total_flood_hits	ap_full	Water + Lab	Water + L*	1	8	8	0.434659	0.282163	tied_x_only

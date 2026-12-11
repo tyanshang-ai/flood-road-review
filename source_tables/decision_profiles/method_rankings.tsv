@@ -1,0 +1,121 @@
+pool	budget_percent	slots	method_set	metric	maximum	winner_count	winners	method_order
+Laura	5	92	primary_four	hits	65	1	B3 raw	B3 raw > Water = B3 smoothed = Water + Lab
+Laura	5	92	primary_four	units_hit	11	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Laura	5	92	primary_four	partial_hits	29	2	Water = B3 raw	Water = B3 raw > B3 smoothed = Water + Lab
+Laura	5	92	primary_four	total_flood_hits	36	3	B3 raw = B3 smoothed = Water + Lab	B3 raw = B3 smoothed = Water + Lab > Water
+Laura	5	92	primary_four	ap_full	0.893060	1	B3 raw	B3 raw > B3 smoothed > Water + Lab > Water
+Laura	5	92	sensitivity_five	hits	65	1	B3 raw	B3 raw > Water = B3 smoothed = Water + Lab = Water + L*
+Laura	5	92	sensitivity_five	units_hit	11	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Laura	5	92	sensitivity_five	partial_hits	29	2	Water = B3 raw	Water = B3 raw > B3 smoothed = Water + Lab = Water + L*
+Laura	5	92	sensitivity_five	total_flood_hits	36	4	B3 raw = B3 smoothed = Water + Lab = Water + L*	B3 raw = B3 smoothed = Water + Lab = Water + L* > Water
+Laura	5	92	sensitivity_five	ap_full	0.911374	1	Water + L*	Water + L* > B3 raw > B3 smoothed > Water + Lab > Water
+Laura	10	184	primary_four	hits	66	1	Water + Lab	Water + Lab > Water = B3 raw = B3 smoothed
+Laura	10	184	primary_four	units_hit	11	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Laura	10	184	primary_four	partial_hits	29	3	Water = B3 raw = B3 smoothed	Water = B3 raw = B3 smoothed > Water + Lab
+Laura	10	184	primary_four	total_flood_hits	38	1	Water + Lab	Water + Lab > Water = B3 raw = B3 smoothed
+Laura	10	184	primary_four	ap_full	0.893060	1	B3 raw	B3 raw > B3 smoothed > Water + Lab > Water
+Laura	10	184	sensitivity_five	hits	67	1	Water + L*	Water + L* > Water + Lab > Water = B3 raw = B3 smoothed
+Laura	10	184	sensitivity_five	units_hit	11	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Laura	10	184	sensitivity_five	partial_hits	29	4	Water = B3 raw = B3 smoothed = Water + L*	Water = B3 raw = B3 smoothed = Water + L* > Water + Lab
+Laura	10	184	sensitivity_five	total_flood_hits	38	2	Water + Lab = Water + L*	Water + Lab = Water + L* > Water = B3 raw = B3 smoothed
+Laura	10	184	sensitivity_five	ap_full	0.911374	1	Water + L*	Water + L* > B3 raw > B3 smoothed > Water + Lab > Water
+Ida	5	99	primary_four	hits	99	2	B3 raw = B3 smoothed	B3 raw = B3 smoothed > Water + Lab > Water
+Ida	5	99	primary_four	units_hit	20	1	B3 raw	B3 raw > B3 smoothed = Water + Lab > Water
+Ida	5	99	primary_four	partial_hits	18	1	Water	Water > B3 raw = B3 smoothed > Water + Lab
+Ida	5	99	primary_four	total_flood_hits	94	1	Water + Lab	Water + Lab > B3 raw = B3 smoothed > Water
+Ida	5	99	primary_four	ap_full	0.906703	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water
+Ida	5	99	sensitivity_five	hits	99	3	B3 raw = B3 smoothed = Water + L*	B3 raw = B3 smoothed = Water + L* > Water + Lab > Water
+Ida	5	99	sensitivity_five	units_hit	20	1	B3 raw	B3 raw > B3 smoothed = Water + Lab = Water + L* > Water
+Ida	5	99	sensitivity_five	partial_hits	18	1	Water	Water > Water + L* > B3 raw = B3 smoothed > Water + Lab
+Ida	5	99	sensitivity_five	total_flood_hits	94	1	Water + Lab	Water + Lab > B3 raw = B3 smoothed > Water + L* > Water
+Ida	5	99	sensitivity_five	ap_full	0.906703	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water + L* > Water
+Ida	10	198	primary_four	hits	197	2	B3 raw = B3 smoothed	B3 raw = B3 smoothed > Water + Lab > Water
+Ida	10	198	primary_four	units_hit	25	1	B3 raw	B3 raw > Water = Water + Lab > B3 smoothed
+Ida	10	198	primary_four	partial_hits	23	1	Water	Water > B3 raw > B3 smoothed > Water + Lab
+Ida	10	198	primary_four	total_flood_hits	187	1	B3 smoothed	B3 smoothed > Water + Lab > B3 raw > Water
+Ida	10	198	primary_four	ap_full	0.906703	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water
+Ida	10	198	sensitivity_five	hits	197	2	B3 raw = B3 smoothed	B3 raw = B3 smoothed > Water + Lab = Water + L* > Water
+Ida	10	198	sensitivity_five	units_hit	25	1	B3 raw	B3 raw > Water = Water + Lab = Water + L* > B3 smoothed
+Ida	10	198	sensitivity_five	partial_hits	23	1	Water	Water > Water + L* > B3 raw > B3 smoothed > Water + Lab
+Ida	10	198	sensitivity_five	total_flood_hits	187	1	B3 smoothed	B3 smoothed > Water + Lab > B3 raw > Water + L* > Water
+Ida	10	198	sensitivity_five	ap_full	0.906703	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water + L* > Water
+Ian	5	371	primary_four	hits	121	1	Water + Lab	Water + Lab > B3 raw > Water = B3 smoothed
+Ian	5	371	primary_four	units_hit	23	1	Water + Lab	Water + Lab > Water = B3 raw > B3 smoothed
+Ian	5	371	primary_four	partial_hits	116	1	B3 raw	B3 raw > Water = B3 smoothed = Water + Lab
+Ian	5	371	primary_four	total_flood_hits	6	1	Water + Lab	Water + Lab > Water = B3 raw = B3 smoothed
+Ian	5	371	primary_four	ap_full	0.872115	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water
+Ian	5	371	sensitivity_five	hits	121	1	Water + Lab	Water + Lab > B3 raw > Water = B3 smoothed > Water + L*
+Ian	5	371	sensitivity_five	units_hit	23	1	Water + Lab	Water + Lab > Water = B3 raw > B3 smoothed > Water + L*
+Ian	5	371	sensitivity_five	partial_hits	116	1	B3 raw	B3 raw > Water = B3 smoothed = Water + Lab > Water + L*
+Ian	5	371	sensitivity_five	total_flood_hits	6	2	Water + Lab = Water + L*	Water + Lab = Water + L* > Water = B3 raw = B3 smoothed
+Ian	5	371	sensitivity_five	ap_full	0.872115	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water > Water + L*
+Ian	10	742	primary_four	hits	124	1	B3 smoothed	B3 smoothed > B3 raw > Water = Water + Lab
+Ian	10	742	primary_four	units_hit	24	2	B3 raw = B3 smoothed	B3 raw = B3 smoothed > Water = Water + Lab
+Ian	10	742	primary_four	partial_hits	119	3	Water = B3 raw = B3 smoothed	Water = B3 raw = B3 smoothed > Water + Lab
+Ian	10	742	primary_four	total_flood_hits	6	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water
+Ian	10	742	primary_four	ap_full	0.872115	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water
+Ian	10	742	sensitivity_five	hits	124	1	B3 smoothed	B3 smoothed > B3 raw > Water = Water + Lab = Water + L*
+Ian	10	742	sensitivity_five	units_hit	24	2	B3 raw = B3 smoothed	B3 raw = B3 smoothed > Water = Water + Lab = Water + L*
+Ian	10	742	sensitivity_five	partial_hits	119	3	Water = B3 raw = B3 smoothed	Water = B3 raw = B3 smoothed > Water + Lab = Water + L*
+Ian	10	742	sensitivity_five	total_flood_hits	6	2	Water + Lab = Water + L*	Water + Lab = Water + L* > B3 smoothed > B3 raw > Water
+Ian	10	742	sensitivity_five	ap_full	0.872115	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water > Water + L*
+Harvey	5	148	primary_four	hits	145	1	Water	Water > B3 smoothed > B3 raw > Water + Lab
+Harvey	5	148	primary_four	units_hit	54	1	Water	Water > B3 raw > B3 smoothed > Water + Lab
+Harvey	5	148	primary_four	partial_hits	129	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water
+Harvey	5	148	primary_four	total_flood_hits	71	1	Water	Water > B3 raw = B3 smoothed > Water + Lab
+Harvey	5	148	primary_four	ap_full	0.951017	1	Water	Water > B3 smoothed > B3 raw > Water + Lab
+Harvey	5	148	sensitivity_five	hits	148	1	Water + L*	Water + L* > Water > B3 smoothed > B3 raw > Water + Lab
+Harvey	5	148	sensitivity_five	units_hit	54	1	Water	Water > B3 raw > Water + L* > B3 smoothed > Water + Lab
+Harvey	5	148	sensitivity_five	partial_hits	129	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water > Water + L*
+Harvey	5	148	sensitivity_five	total_flood_hits	84	1	Water + L*	Water + L* > Water > B3 raw = B3 smoothed > Water + Lab
+Harvey	5	148	sensitivity_five	ap_full	0.977830	1	Water + L*	Water + L* > Water > B3 smoothed > B3 raw > Water + Lab
+Harvey	10	296	primary_four	hits	287	1	Water	Water > Water + Lab > B3 raw > B3 smoothed
+Harvey	10	296	primary_four	units_hit	84	1	Water	Water > B3 raw > B3 smoothed > Water + Lab
+Harvey	10	296	primary_four	partial_hits	215	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water
+Harvey	10	296	primary_four	total_flood_hits	156	1	Water	Water > B3 raw > B3 smoothed > Water + Lab
+Harvey	10	296	primary_four	ap_full	0.951017	1	Water	Water > B3 smoothed > B3 raw > Water + Lab
+Harvey	10	296	sensitivity_five	hits	295	1	Water + L*	Water + L* > Water > Water + Lab > B3 raw > B3 smoothed
+Harvey	10	296	sensitivity_five	units_hit	84	1	Water	Water > B3 raw = Water + L* > B3 smoothed > Water + Lab
+Harvey	10	296	sensitivity_five	partial_hits	215	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water > Water + L*
+Harvey	10	296	sensitivity_five	total_flood_hits	177	1	Water + L*	Water + L* > Water > B3 raw > B3 smoothed > Water + Lab
+Harvey	10	296	sensitivity_five	ap_full	0.977830	1	Water + L*	Water + L* > Water > B3 smoothed > B3 raw > Water + Lab
+Official full	5	797	primary_four	hits	182	1	Water + Lab	Water + Lab > B3 smoothed > Water > B3 raw
+Official full	5	797	primary_four	units_hit	22	1	Water + Lab	Water + Lab > B3 smoothed > Water = B3 raw
+Official full	5	797	primary_four	partial_hits	73	1	Water + Lab	Water + Lab > B3 smoothed > Water = B3 raw
+Official full	5	797	primary_four	total_flood_hits	109	1	Water + Lab	Water + Lab > B3 smoothed > Water > B3 raw
+Official full	5	797	primary_four	ap_full	0.707025	1	Water	Water > B3 smoothed > Water + Lab > B3 raw
+Official full	5	797	sensitivity_five	hits	183	1	Water + L*	Water + L* > Water + Lab > B3 smoothed > Water > B3 raw
+Official full	5	797	sensitivity_five	units_hit	22	2	Water + Lab = Water + L*	Water + Lab = Water + L* > B3 smoothed > Water = B3 raw
+Official full	5	797	sensitivity_five	partial_hits	73	2	Water + Lab = Water + L*	Water + Lab = Water + L* > B3 smoothed > Water = B3 raw
+Official full	5	797	sensitivity_five	total_flood_hits	110	1	Water + L*	Water + L* > Water + Lab > B3 smoothed > Water > B3 raw
+Official full	5	797	sensitivity_five	ap_full	0.707025	1	Water	Water > B3 smoothed > Water + Lab > Water + L* > B3 raw
+Official full	10	1594	primary_four	hits	196	1	Water + Lab	Water + Lab > B3 smoothed > Water = B3 raw
+Official full	10	1594	primary_four	units_hit	23	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Official full	10	1594	primary_four	partial_hits	77	2	B3 smoothed = Water + Lab	B3 smoothed = Water + Lab > Water = B3 raw
+Official full	10	1594	primary_four	total_flood_hits	119	1	Water + Lab	Water + Lab > B3 smoothed > Water = B3 raw
+Official full	10	1594	primary_four	ap_full	0.707025	1	Water	Water > B3 smoothed > Water + Lab > B3 raw
+Official full	10	1594	sensitivity_five	hits	196	1	Water + Lab	Water + Lab > Water + L* > B3 smoothed > Water = B3 raw
+Official full	10	1594	sensitivity_five	units_hit	23	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Official full	10	1594	sensitivity_five	partial_hits	77	3	B3 smoothed = Water + Lab = Water + L*	B3 smoothed = Water + Lab = Water + L* > Water = B3 raw
+Official full	10	1594	sensitivity_five	total_flood_hits	119	1	Water + Lab	Water + Lab > Water + L* > B3 smoothed > Water = B3 raw
+Official full	10	1594	sensitivity_five	ap_full	0.707025	1	Water	Water > B3 smoothed > Water + Lab > Water + L* > B3 raw
+Official excluding SteinhatcheeRiver	5	682	primary_four	hits	12	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Official excluding SteinhatcheeRiver	5	682	primary_four	units_hit	4	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Official excluding SteinhatcheeRiver	5	682	primary_four	partial_hits	4	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Official excluding SteinhatcheeRiver	5	682	primary_four	total_flood_hits	8	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Official excluding SteinhatcheeRiver	5	682	primary_four	ap_full	0.434659	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	hits	12	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	units_hit	4	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	partial_hits	4	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	total_flood_hits	8	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Official excluding SteinhatcheeRiver	5	682	sensitivity_five	ap_full	0.434659	1	Water + Lab	Water + Lab > Water + L* > B3 smoothed > B3 raw > Water
+Official excluding SteinhatcheeRiver	10	1363	primary_four	hits	12	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Official excluding SteinhatcheeRiver	10	1363	primary_four	units_hit	4	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Official excluding SteinhatcheeRiver	10	1363	primary_four	partial_hits	4	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Official excluding SteinhatcheeRiver	10	1363	primary_four	total_flood_hits	8	4	Water = B3 raw = B3 smoothed = Water + Lab	Water = B3 raw = B3 smoothed = Water + Lab
+Official excluding SteinhatcheeRiver	10	1363	primary_four	ap_full	0.434659	1	Water + Lab	Water + Lab > B3 smoothed > B3 raw > Water
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	hits	12	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	units_hit	4	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	partial_hits	4	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	total_flood_hits	8	5	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*	Water = B3 raw = B3 smoothed = Water + Lab = Water + L*
+Official excluding SteinhatcheeRiver	10	1363	sensitivity_five	ap_full	0.434659	1	Water + Lab	Water + Lab > Water + L* > B3 smoothed > B3 raw > Water

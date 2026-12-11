@@ -1,0 +1,121 @@
+pool	budget_percent	slots	includes_lightness	method_a	method_b	delta_hits_b_minus_a	delta_units_b_minus_a	higher_coverage_method	net_extra_units	net_hits_gained_per_extra_unit	net_hits_forgone_per_extra_unit
+Laura	5	92	0	Water	B3 raw	1	0	NA	0	NA	NA
+Laura	5	92	0	Water	B3 smoothed	0	0	NA	0	NA	NA
+Laura	5	92	0	Water	Water + Lab	0	0	NA	0	NA	NA
+Laura	5	92	1	Water	Water + L*	0	0	NA	0	NA	NA
+Laura	5	92	0	B3 raw	B3 smoothed	-1	0	NA	0	NA	NA
+Laura	5	92	0	B3 raw	Water + Lab	-1	0	NA	0	NA	NA
+Laura	5	92	1	B3 raw	Water + L*	-1	0	NA	0	NA	NA
+Laura	5	92	0	B3 smoothed	Water + Lab	0	0	NA	0	NA	NA
+Laura	5	92	1	B3 smoothed	Water + L*	0	0	NA	0	NA	NA
+Laura	5	92	1	Water + Lab	Water + L*	0	0	NA	0	NA	NA
+Laura	10	184	0	Water	B3 raw	0	0	NA	0	NA	NA
+Laura	10	184	0	Water	B3 smoothed	0	0	NA	0	NA	NA
+Laura	10	184	0	Water	Water + Lab	1	0	NA	0	NA	NA
+Laura	10	184	1	Water	Water + L*	2	0	NA	0	NA	NA
+Laura	10	184	0	B3 raw	B3 smoothed	0	0	NA	0	NA	NA
+Laura	10	184	0	B3 raw	Water + Lab	1	0	NA	0	NA	NA
+Laura	10	184	1	B3 raw	Water + L*	2	0	NA	0	NA	NA
+Laura	10	184	0	B3 smoothed	Water + Lab	1	0	NA	0	NA	NA
+Laura	10	184	1	B3 smoothed	Water + L*	2	0	NA	0	NA	NA
+Laura	10	184	1	Water + Lab	Water + L*	1	0	NA	0	NA	NA
+Ida	5	99	0	Water	B3 raw	14	3	B3 raw	3	4.666667	0.000000
+Ida	5	99	0	Water	B3 smoothed	14	1	B3 smoothed	1	14.000000	0.000000
+Ida	5	99	0	Water	Water + Lab	13	1	Water + Lab	1	13.000000	0.000000
+Ida	5	99	1	Water	Water + L*	14	1	Water + L*	1	14.000000	0.000000
+Ida	5	99	0	B3 raw	B3 smoothed	0	-2	B3 raw	2	0.000000	0.000000
+Ida	5	99	0	B3 raw	Water + Lab	-1	-2	B3 raw	2	0.500000	0.000000
+Ida	5	99	1	B3 raw	Water + L*	0	-2	B3 raw	2	0.000000	0.000000
+Ida	5	99	0	B3 smoothed	Water + Lab	-1	0	NA	0	NA	NA
+Ida	5	99	1	B3 smoothed	Water + L*	0	0	NA	0	NA	NA
+Ida	5	99	1	Water + Lab	Water + L*	1	0	NA	0	NA	NA
+Ida	10	198	0	Water	B3 raw	26	1	B3 raw	1	26.000000	0.000000
+Ida	10	198	0	Water	B3 smoothed	26	-3	Water	3	0.000000	8.666667
+Ida	10	198	0	Water	Water + Lab	24	0	NA	0	NA	NA
+Ida	10	198	1	Water	Water + L*	24	0	NA	0	NA	NA
+Ida	10	198	0	B3 raw	B3 smoothed	0	-4	B3 raw	4	0.000000	0.000000
+Ida	10	198	0	B3 raw	Water + Lab	-2	-1	B3 raw	1	2.000000	0.000000
+Ida	10	198	1	B3 raw	Water + L*	-2	-1	B3 raw	1	2.000000	0.000000
+Ida	10	198	0	B3 smoothed	Water + Lab	-2	3	Water + Lab	3	0.000000	0.666667
+Ida	10	198	1	B3 smoothed	Water + L*	-2	3	Water + L*	3	0.000000	0.666667
+Ida	10	198	1	Water + Lab	Water + L*	0	0	NA	0	NA	NA
+Ian	5	371	0	Water	B3 raw	1	0	NA	0	NA	NA
+Ian	5	371	0	Water	B3 smoothed	0	-1	Water	1	0.000000	0.000000
+Ian	5	371	0	Water	Water + Lab	3	1	Water + Lab	1	3.000000	0.000000
+Ian	5	371	1	Water	Water + L*	-4	-4	Water	4	1.000000	0.000000
+Ian	5	371	0	B3 raw	B3 smoothed	-1	-1	B3 raw	1	1.000000	0.000000
+Ian	5	371	0	B3 raw	Water + Lab	2	1	Water + Lab	1	2.000000	0.000000
+Ian	5	371	1	B3 raw	Water + L*	-5	-4	B3 raw	4	1.250000	0.000000
+Ian	5	371	0	B3 smoothed	Water + Lab	3	2	Water + Lab	2	1.500000	0.000000
+Ian	5	371	1	B3 smoothed	Water + L*	-4	-3	B3 smoothed	3	1.333333	0.000000
+Ian	5	371	1	Water + Lab	Water + L*	-7	-5	Water + Lab	5	1.400000	0.000000
+Ian	10	742	0	Water	B3 raw	1	1	B3 raw	1	1.000000	0.000000
+Ian	10	742	0	Water	B3 smoothed	2	1	B3 smoothed	1	2.000000	0.000000
+Ian	10	742	0	Water	Water + Lab	0	0	NA	0	NA	NA
+Ian	10	742	1	Water	Water + L*	0	0	NA	0	NA	NA
+Ian	10	742	0	B3 raw	B3 smoothed	1	0	NA	0	NA	NA
+Ian	10	742	0	B3 raw	Water + Lab	-1	-1	B3 raw	1	1.000000	0.000000
+Ian	10	742	1	B3 raw	Water + L*	-1	-1	B3 raw	1	1.000000	0.000000
+Ian	10	742	0	B3 smoothed	Water + Lab	-2	-1	B3 smoothed	1	2.000000	0.000000
+Ian	10	742	1	B3 smoothed	Water + L*	-2	-1	B3 smoothed	1	2.000000	0.000000
+Ian	10	742	1	Water + Lab	Water + L*	0	0	NA	0	NA	NA
+Harvey	5	148	0	Water	B3 raw	-4	-1	Water	1	4.000000	0.000000
+Harvey	5	148	0	Water	B3 smoothed	-3	-11	Water	11	0.272727	0.000000
+Harvey	5	148	0	Water	Water + Lab	-5	-15	Water	15	0.333333	0.000000
+Harvey	5	148	1	Water	Water + L*	3	-4	Water	4	0.000000	0.750000
+Harvey	5	148	0	B3 raw	B3 smoothed	1	-10	B3 raw	10	0.000000	0.100000
+Harvey	5	148	0	B3 raw	Water + Lab	-1	-14	B3 raw	14	0.071429	0.000000
+Harvey	5	148	1	B3 raw	Water + L*	7	-3	B3 raw	3	0.000000	2.333333
+Harvey	5	148	0	B3 smoothed	Water + Lab	-2	-4	B3 smoothed	4	0.500000	0.000000
+Harvey	5	148	1	B3 smoothed	Water + L*	6	7	Water + L*	7	0.857143	0.000000
+Harvey	5	148	1	Water + Lab	Water + L*	8	11	Water + L*	11	0.727273	0.000000
+Harvey	10	296	0	Water	B3 raw	-12	-11	Water	11	1.090909	0.000000
+Harvey	10	296	0	Water	B3 smoothed	-14	-19	Water	19	0.736842	0.000000
+Harvey	10	296	0	Water	Water + Lab	-7	-21	Water	21	0.333333	0.000000
+Harvey	10	296	1	Water	Water + L*	8	-11	Water	11	0.000000	0.727273
+Harvey	10	296	0	B3 raw	B3 smoothed	-2	-8	B3 raw	8	0.250000	0.000000
+Harvey	10	296	0	B3 raw	Water + Lab	5	-10	B3 raw	10	0.000000	0.500000
+Harvey	10	296	1	B3 raw	Water + L*	20	0	NA	0	NA	NA
+Harvey	10	296	0	B3 smoothed	Water + Lab	7	-2	B3 smoothed	2	0.000000	3.500000
+Harvey	10	296	1	B3 smoothed	Water + L*	22	8	Water + L*	8	2.750000	0.000000
+Harvey	10	296	1	Water + Lab	Water + L*	15	10	Water + L*	10	1.500000	0.000000
+Official full	5	797	0	Water	B3 raw	-2	0	NA	0	NA	NA
+Official full	5	797	0	Water	B3 smoothed	7	1	B3 smoothed	1	7.000000	0.000000
+Official full	5	797	0	Water	Water + Lab	10	2	Water + Lab	2	5.000000	0.000000
+Official full	5	797	1	Water	Water + L*	11	2	Water + L*	2	5.500000	0.000000
+Official full	5	797	0	B3 raw	B3 smoothed	9	1	B3 smoothed	1	9.000000	0.000000
+Official full	5	797	0	B3 raw	Water + Lab	12	2	Water + Lab	2	6.000000	0.000000
+Official full	5	797	1	B3 raw	Water + L*	13	2	Water + L*	2	6.500000	0.000000
+Official full	5	797	0	B3 smoothed	Water + Lab	3	1	Water + Lab	1	3.000000	0.000000
+Official full	5	797	1	B3 smoothed	Water + L*	4	1	Water + L*	1	4.000000	0.000000
+Official full	5	797	1	Water + Lab	Water + L*	1	0	NA	0	NA	NA
+Official full	10	1594	0	Water	B3 raw	0	0	NA	0	NA	NA
+Official full	10	1594	0	Water	B3 smoothed	2	0	NA	0	NA	NA
+Official full	10	1594	0	Water	Water + Lab	6	0	NA	0	NA	NA
+Official full	10	1594	1	Water	Water + L*	4	0	NA	0	NA	NA
+Official full	10	1594	0	B3 raw	B3 smoothed	2	0	NA	0	NA	NA
+Official full	10	1594	0	B3 raw	Water + Lab	6	0	NA	0	NA	NA
+Official full	10	1594	1	B3 raw	Water + L*	4	0	NA	0	NA	NA
+Official full	10	1594	0	B3 smoothed	Water + Lab	4	0	NA	0	NA	NA
+Official full	10	1594	1	B3 smoothed	Water + L*	2	0	NA	0	NA	NA
+Official full	10	1594	1	Water + Lab	Water + L*	-2	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	0	Water	B3 raw	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	0	Water	B3 smoothed	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	0	Water	Water + Lab	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	1	Water	Water + L*	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	0	B3 raw	B3 smoothed	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	0	B3 raw	Water + Lab	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	1	B3 raw	Water + L*	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	0	B3 smoothed	Water + Lab	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	1	B3 smoothed	Water + L*	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	5	682	1	Water + Lab	Water + L*	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	0	Water	B3 raw	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	0	Water	B3 smoothed	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	0	Water	Water + Lab	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	1	Water	Water + L*	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	0	B3 raw	B3 smoothed	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	0	B3 raw	Water + Lab	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	1	B3 raw	Water + L*	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	0	B3 smoothed	Water + Lab	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	1	B3 smoothed	Water + L*	0	0	NA	0	NA	NA
+Official excluding SteinhatcheeRiver	10	1363	1	Water + Lab	Water + L*	0	0	NA	0	NA	NA

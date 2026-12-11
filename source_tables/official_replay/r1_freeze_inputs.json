@@ -1,0 +1,102 @@
+{
+  "status": "Before new pixel extraction and scoring. This official split was previously evaluated with other methods.",
+  "candidate_manifest": "v5_followup_runs/external_manifests/test_segments.csv",
+  "candidate_manifest_sha256": "4ff138f48bd0008934975de161b9efb0ad43ab1740960ffbdbd6612dd370d0a7",
+  "ordered_id_sha256_utf8_lf_final_newline": "60e02934a211aca87ee966e64d2548800fce6b6c253733890dc58c43cc8cd405",
+  "pool": {
+    "n": 15940,
+    "orthos": 12,
+    "k5": 797,
+    "k10": 1594
+  },
+  "dominant_image_sensitivity": {
+    "excluded": "20230830-SteinhatcheeRiver",
+    "n": 13625,
+    "k5": 682,
+    "k10": 1363
+  },
+  "orthos": {
+    "05-08-2020-MussettBayouFire-01": 412,
+    "05-08-2020-MussettBayouFire-NorthOf98": 341,
+    "05-08-2020-MussettBayouFire-SouthOf98-AnchorLakeDr": 194,
+    "05-08-2020-MussettBayouFire-SouthOf98-DelbertLn": 72,
+    "05-08-2020-MussettBayouFire-SouthOf98-LakeParkCove": 119,
+    "10132018-MexicoBeach": 1536,
+    "10142018-MexicoBeach": 2525,
+    "20211213-Candle-Factory-AO": 1833,
+    "20211214-Mayfield": 5307,
+    "20211215-Russelville-Middle": 587,
+    "20230830-SteinhatcheeRiver": 2315,
+    "20230831-Jena-SteinhatcheeRiverSouth": 699
+  },
+  "feature_recipe_file": "road_budget_joint_probe/round7_direct_covariance/frozen_six_for_harvey.json",
+  "feature_recipe_file_sha256": "f1c7b7c12a42f59d1f3cb4d08b6428f802b4091b7924b8e8dcf992f66db10286",
+  "weights_sha256": "9253fbb2d6a78e6599c0ca25017e219c6b927052843298518d10c7690ebdce40",
+  "standardized_four_feature_names": [
+    "water",
+    "L20",
+    "a20",
+    "b20"
+  ],
+  "water_plus_lab": {
+    "mean": [
+      -3.111596539192524,
+      56.14650996401073,
+      0.05228717224054023,
+      4.26282461924949
+    ],
+    "scale": [
+      3.2894020070795174,
+      15.429364248374446,
+      8.892770537956885,
+      10.781953978163466
+    ],
+    "coef": [
+      1.9145799481335026,
+      -1.4659432510370023,
+      0.7278740104695324,
+      1.9001942360271806
+    ],
+    "intercept": -5.178263897843251
+  },
+  "standardized_two_feature_names": [
+    "water",
+    "L20"
+  ],
+  "water_plus_lightness": {
+    "mean": [
+      -3.111596539192524,
+      56.14650996401073
+    ],
+    "scale": [
+      3.2894020070795174,
+      15.429364248374446
+    ],
+    "coef": [
+      2.477932321978326,
+      -1.1308885603939995
+    ],
+    "intercept": -4.9723823738174975
+  },
+  "lightness_fit_source": "road_budget_joint_probe/round8_color_audit/check_chroma.py::fit_source_lightness",
+  "training_orthos": [
+    "0827-B-02",
+    "1001-San-Carlos-Island",
+    "1002-Boca-Grande.5",
+    "1002-Boca-Grande.6",
+    "1002-Sanibel-Causeway-North",
+    "20210831-LA-DIV-01"
+  ],
+  "training_segments": 6369,
+  "smoothing": {
+    "alpha": 0.35,
+    "decay": 0.6,
+    "max_k": 5,
+    "group_by": [
+      "ortho",
+      "road_line"
+    ]
+  },
+  "tie_break": "descending score then ascending segment ID",
+  "primary_comparison": "Water + Lab minus Water at 5%; report raw B3, smoothed B3 and Water + L* as controls. Report 10% as a sensitivity analysis."
+}

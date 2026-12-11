@@ -1,0 +1,26 @@
+event	method	slots	empty_n	empty_pos	empty_at_5pct	positive_empty_at_5pct
+Hurricane Laura	Water	92	47	0	0	0
+Hurricane Laura	B3 raw	92	47	0	0	0
+Hurricane Laura	B3 smoothed	92	47	0	0	0
+Hurricane Laura	Water + Lab	92	47	0	0	0
+Hurricane Laura	Water + L*	92	47	0	0	0
+Hurricane Ida	Water	99	0	0	0	0
+Hurricane Ida	B3 raw	99	0	0	0	0
+Hurricane Ida	B3 smoothed	99	0	0	0	0
+Hurricane Ida	Water + Lab	99	0	0	0	0
+Hurricane Ida	Water + L*	99	0	0	0	0
+Hurricane Ian	Water	371	0	0	0	0
+Hurricane Ian	B3 raw	371	0	0	0	0
+Hurricane Ian	B3 smoothed	371	0	0	0	0
+Hurricane Ian	Water + Lab	371	0	0	0	0
+Hurricane Ian	Water + L*	371	0	0	0	0
+Hurricane Harvey	Water	148	63	15	0	0
+Hurricane Harvey	B3 raw	148	63	15	0	0
+Hurricane Harvey	B3 smoothed	148	63	15	0	0
+Hurricane Harvey	Water + Lab	148	63	15	0	0
+Hurricane Harvey	Water + L*	148	63	15	0	0
+Official full	Water	797	3	0	0	0
+Official full	B3 raw	797	3	0	0	0
+Official full	B3 smoothed	797	3	0	0	0
+Official full	Water + Lab	797	3	0	0	0
+Official full	Water + L*	797	3	0	0	0

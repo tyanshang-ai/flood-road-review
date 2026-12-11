@@ -1,0 +1,9 @@
+event	evidence_stage	budget_percent	method	n_eligible	n_units_total	slots	hits	units_hit	units_flooded_denom	partial_hits	partial_total	total_flood_hits	total_flood_total	ap_full	ap_partial_vs_nonflood	ap_total_vs_nonflood
+Laura	development_event_held_out	5	Water + L*	1837	115	92	64	11	11	28	29	36	41	0.911374	0.920766	0.840987
+Laura	development_event_held_out	10	Water + L*	1837	115	184	67	11	11	29	29	38	41	0.911374	0.920766	0.840987
+Ida	development_event_held_out	5	Water + L*	1974	122	99	99	18	46	8	100	91	406	0.882819	0.537983	0.889111
+Ida	development_event_held_out	10	Water + L*	1974	122	198	195	24	46	18	100	177	406	0.882819	0.537983	0.889111
+Ian	development_event_held_out	5	Water + L*	7413	898	371	114	18	24	108	120	6	6	0.474759	0.459029	0.105981
+Ian	development_event_held_out	10	Water + L*	7413	898	742	122	23	24	116	120	6	6	0.474759	0.459029	0.105981
+Harvey	post_hoc_source_fit	5	Water + L*	2960	333	148	148	50	117	64	318	84	785	0.977830	0.958060	0.965749
+Harvey	post_hoc_source_fit	10	Water + L*	2960	333	296	295	73	117	118	318	177	785	0.977830	0.958060	0.965749

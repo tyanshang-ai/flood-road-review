@@ -1,0 +1,145 @@
+pool	budget_percent	method_set	metric_x	metric_y	pairs	concordant	discordant	tied_x_only	tied_y_only	tied_both	tied_total	kendall_tau_b
+Laura	5	primary_four	hits	ap_full	6	3	0	3	0	0	3	0.7071067811865476
+Laura	5	primary_four	u2_hit	ap_full	6	0	0	6	0	0	6	
+Laura	5	primary_four	hits	u2_hit	6	0	0	0	3	3	6	
+Laura	5	primary_four	total_flood_hits	ap_full	6	3	0	3	0	0	3	0.7071067811865476
+Laura	5	six_with_rgb	hits	ap_full	15	12	0	3	0	0	3	0.8944271909999159
+Laura	5	six_with_rgb	u2_hit	ap_full	15	0	0	15	0	0	15	
+Laura	5	six_with_rgb	hits	u2_hit	15	0	0	0	12	3	15	
+Laura	5	six_with_rgb	total_flood_hits	ap_full	15	12	0	3	0	0	3	0.8944271909999159
+Laura	5	seven_with_rgb_and_lstar	hits	ap_full	21	14	1	6	0	0	6	0.7324670207647144
+Laura	5	seven_with_rgb_and_lstar	u2_hit	ap_full	21	0	0	21	0	0	21	
+Laura	5	seven_with_rgb_and_lstar	hits	u2_hit	21	0	0	0	15	6	21	
+Laura	5	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	15	0	6	0	0	6	0.8451542547285166
+Laura	10	primary_four	hits	ap_full	6	1	2	3	0	0	3	-0.23570226039551587
+Laura	10	primary_four	u2_hit	ap_full	6	0	0	6	0	0	6	
+Laura	10	primary_four	hits	u2_hit	6	0	0	0	3	3	6	
+Laura	10	primary_four	total_flood_hits	ap_full	6	1	2	3	0	0	3	-0.23570226039551587
+Laura	10	six_with_rgb	hits	ap_full	15	9	2	4	0	0	4	0.5449492609130661
+Laura	10	six_with_rgb	u2_hit	ap_full	15	0	0	15	0	0	15	
+Laura	10	six_with_rgb	hits	u2_hit	15	0	0	0	11	4	15	
+Laura	10	six_with_rgb	total_flood_hits	ap_full	15	9	2	4	0	0	4	0.5449492609130661
+Laura	10	seven_with_rgb_and_lstar	hits	ap_full	21	15	2	4	0	0	4	0.6880329612324521
+Laura	10	seven_with_rgb_and_lstar	u2_hit	ap_full	21	0	0	21	0	0	21	
+Laura	10	seven_with_rgb_and_lstar	hits	u2_hit	21	0	0	0	17	4	21	
+Laura	10	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	14	2	5	0	0	5	0.6546536707079772
+Ida	5	primary_four	hits	ap_full	6	3	2	1	0	0	1	0.18257418583505536
+Ida	5	primary_four	u2_hit	ap_full	6	3	2	1	0	0	1	0.18257418583505536
+Ida	5	primary_four	hits	u2_hit	6	4	0	1	1	0	2	0.8
+Ida	5	primary_four	total_flood_hits	ap_full	6	5	0	1	0	0	1	0.9128709291752769
+Ida	5	six_with_rgb	hits	ap_full	15	8	3	4	0	0	4	0.3892494720807615
+Ida	5	six_with_rgb	u2_hit	ap_full	15	8	4	3	0	0	3	0.29814239699997197
+Ida	5	six_with_rgb	hits	u2_hit	15	8	1	3	2	1	6	0.6092717958449424
+Ida	5	six_with_rgb	total_flood_hits	ap_full	15	8	6	1	0	0	1	0.13801311186847084
+Ida	5	seven_with_rgb_and_lstar	hits	ap_full	21	10	4	7	0	0	7	0.34992710611188255
+Ida	5	seven_with_rgb_and_lstar	u2_hit	ap_full	21	11	4	6	0	0	6	0.3944053188733077
+Ida	5	seven_with_rgb_and_lstar	hits	u2_hit	21	10	1	4	3	3	10	0.6210590034081188
+Ida	5	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	13	7	1	0	0	1	0.29277002188455997
+Ida	10	primary_four	hits	ap_full	6	3	2	1	0	0	1	0.18257418583505536
+Ida	10	primary_four	u2_hit	ap_full	6	2	3	1	0	0	1	-0.18257418583505536
+Ida	10	primary_four	hits	u2_hit	6	2	2	1	1	0	2	0.0
+Ida	10	primary_four	total_flood_hits	ap_full	6	5	1	0	0	0	0	0.6666666666666666
+Ida	10	six_with_rgb	hits	ap_full	15	5	4	6	0	0	6	0.08606629658238704
+Ida	10	six_with_rgb	u2_hit	ap_full	15	3	8	4	0	0	4	-0.3892494720807615
+Ida	10	six_with_rgb	hits	u2_hit	15	4	2	5	3	1	9	0.20100756305184242
+Ida	10	six_with_rgb	total_flood_hits	ap_full	15	9	6	0	0	0	0	0.2
+Ida	10	seven_with_rgb_and_lstar	hits	ap_full	21	9	5	7	0	0	7	0.23328473740792172
+Ida	10	seven_with_rgb_and_lstar	u2_hit	ap_full	21	4	10	7	0	0	7	-0.34992710611188255
+Ida	10	seven_with_rgb_and_lstar	hits	u2_hit	21	6	3	5	5	2	12	0.21428571428571427
+Ida	10	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	14	7	0	0	0	0	0.3333333333333333
+Ian	5	primary_four	hits	ap_full	6	4	1	1	0	0	1	0.5477225575051661
+Ian	5	primary_four	u2_hit	ap_full	6	3	2	1	0	0	1	0.18257418583505536
+Ian	5	primary_four	hits	u2_hit	6	4	0	1	1	0	2	0.8
+Ian	5	primary_four	total_flood_hits	ap_full	6	3	0	3	0	0	3	0.7071067811865476
+Ian	5	six_with_rgb	hits	ap_full	15	11	2	2	0	0	2	0.6445033866354896
+Ian	5	six_with_rgb	u2_hit	ap_full	15	9	3	3	0	0	3	0.4472135954999579
+Ian	5	six_with_rgb	hits	u2_hit	15	10	0	2	3	0	5	0.8006407690254357
+Ian	5	six_with_rgb	total_flood_hits	ap_full	15	6	5	4	0	0	4	0.0778498944161523
+Ian	5	seven_with_rgb_and_lstar	hits	ap_full	21	16	3	2	0	0	2	0.6508140266182866
+Ian	5	seven_with_rgb_and_lstar	u2_hit	ap_full	21	15	3	3	0	0	3	0.6172133998483676
+Ian	5	seven_with_rgb_and_lstar	hits	u2_hit	21	15	1	2	3	0	5	0.7570332986102252
+Ian	5	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	6	9	6	0	0	6	-0.1690308509457033
+Ian	10	primary_four	hits	ap_full	6	3	2	1	0	0	1	0.18257418583505536
+Ian	10	primary_four	u2_hit	ap_full	6	2	2	2	0	0	2	0.0
+Ian	10	primary_four	hits	u2_hit	6	4	0	0	1	1	2	0.8944271909999159
+Ian	10	primary_four	total_flood_hits	ap_full	6	6	0	0	0	0	0	1.0
+Ian	10	six_with_rgb	hits	ap_full	15	10	4	1	0	0	1	0.41403933560541256
+Ian	10	six_with_rgb	u2_hit	ap_full	15	8	3	4	0	0	4	0.3892494720807615
+Ian	10	six_with_rgb	hits	u2_hit	15	11	0	0	3	1	4	0.8864052604279183
+Ian	10	six_with_rgb	total_flood_hits	ap_full	15	8	4	3	0	0	3	0.29814239699997197
+Ian	10	seven_with_rgb_and_lstar	hits	ap_full	21	13	5	3	0	0	3	0.41147559989891175
+Ian	10	seven_with_rgb_and_lstar	u2_hit	ap_full	21	11	4	6	0	0	6	0.3944053188733077
+Ian	10	seven_with_rgb_and_lstar	hits	u2_hit	21	15	0	0	3	3	6	0.9128709291752769
+Ian	10	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	8	7	6	0	0	6	0.0563436169819011
+Harvey	5	primary_four	hits	ap_full	6	6	0	0	0	0	0	1.0
+Harvey	5	primary_four	u2_hit	ap_full	6	5	1	0	0	0	0	0.6666666666666666
+Harvey	5	primary_four	hits	u2_hit	6	5	1	0	0	0	0	0.6666666666666666
+Harvey	5	primary_four	total_flood_hits	ap_full	6	5	0	1	0	0	1	0.9128709291752769
+Harvey	5	six_with_rgb	hits	ap_full	15	14	1	0	0	0	0	0.8666666666666667
+Harvey	5	six_with_rgb	u2_hit	ap_full	15	12	3	0	0	0	0	0.6
+Harvey	5	six_with_rgb	hits	u2_hit	15	11	4	0	0	0	0	0.4666666666666667
+Harvey	5	six_with_rgb	total_flood_hits	ap_full	15	11	3	1	0	0	1	0.5520524474738834
+Harvey	5	seven_with_rgb_and_lstar	hits	ap_full	21	20	1	0	0	0	0	0.9047619047619048
+Harvey	5	seven_with_rgb_and_lstar	u2_hit	ap_full	21	16	5	0	0	0	0	0.5238095238095238
+Harvey	5	seven_with_rgb_and_lstar	hits	u2_hit	21	15	6	0	0	0	0	0.42857142857142855
+Harvey	5	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	17	3	1	0	0	1	0.6831300510639733
+Harvey	10	primary_four	hits	ap_full	6	3	3	0	0	0	0	0.0
+Harvey	10	primary_four	u2_hit	ap_full	6	5	1	0	0	0	0	0.6666666666666666
+Harvey	10	primary_four	hits	u2_hit	6	4	2	0	0	0	0	0.3333333333333333
+Harvey	10	primary_four	total_flood_hits	ap_full	6	5	1	0	0	0	0	0.6666666666666666
+Harvey	10	six_with_rgb	hits	ap_full	15	10	4	1	0	0	1	0.41403933560541256
+Harvey	10	six_with_rgb	u2_hit	ap_full	15	11	4	0	0	0	0	0.4666666666666667
+Harvey	10	six_with_rgb	hits	u2_hit	15	9	5	1	0	0	1	0.2760262237369417
+Harvey	10	six_with_rgb	total_flood_hits	ap_full	15	11	4	0	0	0	0	0.4666666666666667
+Harvey	10	seven_with_rgb_and_lstar	hits	ap_full	21	16	4	1	0	0	1	0.5855400437691199
+Harvey	10	seven_with_rgb_and_lstar	u2_hit	ap_full	21	15	5	1	0	0	1	0.4879500364742666
+Harvey	10	seven_with_rgb_and_lstar	hits	u2_hit	21	13	6	1	1	0	2	0.35
+Harvey	10	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	17	4	0	0	0	0	0.6190476190476191
+Official-12	5	primary_four	hits	ap_full	6	3	3	0	0	0	0	0.0
+Official-12	5	primary_four	u2_hit	ap_full	6	2	3	1	0	0	1	-0.18257418583505536
+Official-12	5	primary_four	hits	u2_hit	6	5	0	0	1	0	1	0.9128709291752769
+Official-12	5	primary_four	total_flood_hits	ap_full	6	3	3	0	0	0	0	0.0
+Official-12	5	six_with_rgb	hits	ap_full	15	11	4	0	0	0	0	0.4666666666666667
+Official-12	5	six_with_rgb	u2_hit	ap_full	15	6	5	4	0	0	4	0.0778498944161523
+Official-12	5	six_with_rgb	hits	u2_hit	15	8	3	0	4	0	4	0.3892494720807615
+Official-12	5	six_with_rgb	total_flood_hits	ap_full	15	11	4	0	0	0	0	0.4666666666666667
+Official-12	5	seven_with_rgb_and_lstar	hits	ap_full	21	13	8	0	0	0	0	0.23809523809523808
+Official-12	5	seven_with_rgb_and_lstar	u2_hit	ap_full	21	7	7	7	0	0	7	0.0
+Official-12	5	seven_with_rgb_and_lstar	hits	u2_hit	21	11	3	0	7	0	7	0.46656947481584343
+Official-12	5	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	13	8	0	0	0	0	0.23809523809523808
+Official-12	10	primary_four	hits	ap_full	6	2	3	1	0	0	1	-0.18257418583505536
+Official-12	10	primary_four	u2_hit	ap_full	6	0	0	6	0	0	6	
+Official-12	10	primary_four	hits	u2_hit	6	0	0	0	5	1	6	
+Official-12	10	primary_four	total_flood_hits	ap_full	6	2	3	1	0	0	1	-0.18257418583505536
+Official-12	10	six_with_rgb	hits	ap_full	15	9	5	1	0	0	1	0.2760262237369417
+Official-12	10	six_with_rgb	u2_hit	ap_full	15	4	1	10	0	0	10	0.3464101615137754
+Official-12	10	six_with_rgb	hits	u2_hit	15	5	0	0	9	1	10	0.5976143046671968
+Official-12	10	six_with_rgb	total_flood_hits	ap_full	15	9	5	1	0	0	1	0.2760262237369417
+Official-12	10	seven_with_rgb_and_lstar	hits	ap_full	21	11	8	2	0	0	2	0.15018785229652767
+Official-12	10	seven_with_rgb_and_lstar	u2_hit	ap_full	21	4	2	15	0	0	15	0.1781741612749496
+Official-12	10	seven_with_rgb_and_lstar	hits	u2_hit	21	6	0	0	13	2	15	0.5619514869490164
+Official-12	10	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	12	8	1	0	0	1	0.19518001458970666
+Official-12 (no Steinhatchee)	5	primary_four	hits	ap_full	6	0	0	6	0	0	6	
+Official-12 (no Steinhatchee)	5	primary_four	u2_hit	ap_full	6	0	0	6	0	0	6	
+Official-12 (no Steinhatchee)	5	primary_four	hits	u2_hit	6	0	0	0	0	6	6	
+Official-12 (no Steinhatchee)	5	primary_four	total_flood_hits	ap_full	6	0	0	6	0	0	6	
+Official-12 (no Steinhatchee)	5	six_with_rgb	hits	ap_full	15	6	3	6	0	0	6	0.25819888974716115
+Official-12 (no Steinhatchee)	5	six_with_rgb	u2_hit	ap_full	15	5	0	10	0	0	10	0.5773502691896257
+Official-12 (no Steinhatchee)	5	six_with_rgb	hits	u2_hit	15	5	0	0	4	6	10	0.7453559924999299
+Official-12 (no Steinhatchee)	5	six_with_rgb	total_flood_hits	ap_full	15	5	0	10	0	0	10	0.5773502691896257
+Official-12 (no Steinhatchee)	5	seven_with_rgb_and_lstar	hits	ap_full	21	7	4	10	0	0	10	0.19738550848793068
+Official-12 (no Steinhatchee)	5	seven_with_rgb_and_lstar	u2_hit	ap_full	21	6	0	15	0	0	15	0.5345224838248488
+Official-12 (no Steinhatchee)	5	seven_with_rgb_and_lstar	hits	u2_hit	21	6	0	0	5	10	15	0.7385489458759964
+Official-12 (no Steinhatchee)	5	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	6	0	15	0	0	15	0.5345224838248488
+Official-12 (no Steinhatchee)	10	primary_four	hits	ap_full	6	0	0	6	0	0	6	
+Official-12 (no Steinhatchee)	10	primary_four	u2_hit	ap_full	6	0	0	6	0	0	6	
+Official-12 (no Steinhatchee)	10	primary_four	hits	u2_hit	6	0	0	0	0	6	6	
+Official-12 (no Steinhatchee)	10	primary_four	total_flood_hits	ap_full	6	0	0	6	0	0	6	
+Official-12 (no Steinhatchee)	10	six_with_rgb	hits	ap_full	15	5	0	10	0	0	10	0.5773502691896257
+Official-12 (no Steinhatchee)	10	six_with_rgb	u2_hit	ap_full	15	5	0	10	0	0	10	0.5773502691896257
+Official-12 (no Steinhatchee)	10	six_with_rgb	hits	u2_hit	15	5	0	0	0	10	10	1.0
+Official-12 (no Steinhatchee)	10	six_with_rgb	total_flood_hits	ap_full	15	5	0	10	0	0	10	0.5773502691896257
+Official-12 (no Steinhatchee)	10	seven_with_rgb_and_lstar	hits	ap_full	21	6	0	15	0	0	15	0.5345224838248488
+Official-12 (no Steinhatchee)	10	seven_with_rgb_and_lstar	u2_hit	ap_full	21	6	0	15	0	0	15	0.5345224838248488
+Official-12 (no Steinhatchee)	10	seven_with_rgb_and_lstar	hits	u2_hit	21	6	0	0	0	15	15	1.0
+Official-12 (no Steinhatchee)	10	seven_with_rgb_and_lstar	total_flood_hits	ap_full	21	6	0	15	0	0	15	0.5345224838248488
